@@ -6,6 +6,7 @@ export type SourceConfig = {
   title: string;
   url: string;
   category: string;
+  subCategory?: string;
   enabled: boolean;
 };
 

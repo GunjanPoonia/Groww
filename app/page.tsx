@@ -1,7 +1,10 @@
 import { AskForm } from "../components/ask-form";
 import { LogoMark } from "../components/icons";
+import { sources } from "../lib/sources";
 
 export default function Home() {
+  const schemes = sources.filter((source) => source.category === "scheme" && source.enabled);
+
   return (
     <div className="app-shell">
       <header className="site-header">
@@ -24,7 +27,7 @@ export default function Home() {
           <p className="facts-note">Facts-only. No investment advice.</p>
         </section>
 
-        <AskForm />
+        <AskForm schemes={schemes} />
       </main>
 
       <footer className="site-footer">

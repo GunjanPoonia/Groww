@@ -2,13 +2,15 @@
 
 import { useRef, useState } from "react";
 import type { AskResponse } from "../lib/rag/types";
+import type { SourceConfig } from "../lib/sources";
 import { AnswerCard } from "./answer-card";
 import { ExampleQuestions } from "./example-questions";
 import { BookIcon, CloseIcon, SearchIcon } from "./icons";
+import { SchemeBrowser } from "./scheme-browser";
 
 type View = "empty" | "loading" | "answer" | "error";
 
-export function AskForm() {
+export function AskForm({ schemes }: { schemes: SourceConfig[] }) {
   const [question, setQuestion] = useState("");
   const [result, setResult] = useState<AskResponse | null>(null);
   const [error, setError] = useState("");
@@ -54,6 +56,14 @@ export function AskForm() {
     inputRef.current?.focus();
   }
 
+  function selectScheme(title: string): void {
+    setQuestion(`What is the exit load of ${title}?`);
+    setResult(null);
+    setError("");
+    setView("empty");
+    inputRef.current?.focus();
+  }
+
   return (
     <>
       <ExampleQuestions
@@ -62,6 +72,8 @@ export function AskForm() {
           void runQuery(value);
         }}
       />
+
+      <SchemeBrowser schemes={schemes} onSelect={selectScheme} />
 
       <section aria-label="Ask a mutual fund question" className="ask-section">
         <form
@@ -84,6 +96,7 @@ export function AskForm() {
               placeholder="Ask about expense ratio, exit load, minimum SIP, lock-in, riskometer, benchmark…"
               maxLength={500}
               autoComplete="off"
+              list="supported-schemes"
             />
             {question.length > 0 ? (
               <button type="button" className="clear-button" aria-label="Clear question" onClick={clearQuestion}>
@@ -91,6 +104,11 @@ export function AskForm() {
               </button>
             ) : null}
           </label>
+          <datalist id="supported-schemes">
+            {schemes.map((scheme) => (
+              <option key={scheme.id} value={scheme.title} />
+            ))}
+          </datalist>
           <button className="ask-button" type="submit" disabled={view === "loading"}>
             {view === "loading" ? "Asking…" : "Ask"}
           </button>
