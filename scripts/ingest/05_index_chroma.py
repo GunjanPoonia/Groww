@@ -59,11 +59,13 @@ def load_config() -> dict[str, Any]:
     if url:
         mode = "http"
         parsed = urlparse(url)
+        scheme = (parsed.scheme or "http").lower()
+        default_port = 443 if scheme == "https" else 80
         connection: dict[str, Any] = {
             "url": url,
             "host": parsed.hostname,
-            "port": parsed.port,
-            "ssl": (parsed.scheme or "http").lower() == "https",
+            "port": parsed.port or default_port,
+            "ssl": scheme == "https",
         }
     elif host and port:
         mode = "http"
