@@ -1,0 +1,37 @@
+[
+  {
+    "id": "hdfc-amc-overview",
+    "title": "HDFC Mutual Fund AMC Overview",
+    "url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "hdfc-large-cap-direct-growth",
+    "title": "HDFC Large Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+    "category": "scheme",
+    "enabled": true
+  },
+  {
+    "id": "hdfc-flexi-cap-direct-growth",
+    "title": "HDFC Flexi Cap Direct Plan Growth",
+    "url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
+    "category": "scheme",
+    "enabled": true
+  },
+  {
+    "id": "hdfc-elss-tax-saver-direct-growth",
+    "title": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
+    "url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
+    "category": "scheme",
+    "enabled": true
+  },
+  {
+    "id": "hdfc-mid-cap-direct-growth",
+    "title": "HDFC Mid Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
+    "category": "scheme",
+    "enabled": true
+  }
+]

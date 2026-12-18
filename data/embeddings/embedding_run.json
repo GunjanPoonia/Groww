@@ -1,0 +1,16 @@
+{
+  "phase": "embedding",
+  "created_at": "2026-12-18T05:41:10+00:00",
+  "source_chunks": "data/chunks/chunks.jsonl",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_file": "data/embeddings/embeddings.npy",
+  "metadata_file": "data/embeddings/embedding_metadata.jsonl",
+  "batch_size": 32,
+  "normalize_embeddings": true,
+  "vector_dim": 384,
+  "chunk_count": 160,
+  "notes": [
+    "Use the same EMBEDDING_MODEL for query-time retrieval.",
+    "Vectors are L2-normalized for cosine similarity."
+  ]
+}

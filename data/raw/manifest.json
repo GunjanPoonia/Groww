@@ -1,0 +1,90 @@
+{
+  "phase": "scrape",
+  "created_at": "2026-12-17T16:52:52+00:00",
+  "config_path": "config/sources.json",
+  "raw_dir": "data/raw",
+  "total_sources": 5,
+  "success_count": 5,
+  "failure_count": 0,
+  "notes": [
+    "Only URLs explicitly listed in config/sources.json were fetched.",
+    "No internal links were crawled or scraped."
+  ],
+  "documents": [
+    {
+      "doc_id": "hdfc-amc-overview",
+      "url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
+      "title": "HDFC Mutual Fund AMC Overview",
+      "configured_title": "HDFC Mutual Fund AMC Overview",
+      "extracted_title": "HDFC Mutual Fund - Latest MF Schemes, NAV, Performance & Returns 2026 - Groww",
+      "category": "amc",
+      "fetched_at": "2026-12-17T16:52:48+00:00",
+      "status_code": 200,
+      "html_path": "data/raw/hdfc-amc-overview.html",
+      "content_length": 250630,
+      "error": null,
+      "source_of": "config/sources.json",
+      "crawled_links": false
+    },
+    {
+      "doc_id": "hdfc-large-cap-direct-growth",
+      "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+      "title": "HDFC Large Cap Fund Direct Growth",
+      "configured_title": "HDFC Large Cap Fund Direct Growth",
+      "extracted_title": "HDFC Large Cap Fund Direct Growth - NAV, Mutual Fund Performance & Portfolio",
+      "category": "scheme",
+      "fetched_at": "2026-12-17T16:52:49+00:00",
+      "status_code": 200,
+      "html_path": "data/raw/hdfc-large-cap-direct-growth.html",
+      "content_length": 481278,
+      "error": null,
+      "source_of": "config/sources.json",
+      "crawled_links": false
+    },
+    {
+      "doc_id": "hdfc-flexi-cap-direct-growth",
+      "url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
+      "title": "HDFC Flexi Cap Direct Plan Growth",
+      "configured_title": "HDFC Flexi Cap Direct Plan Growth",
+      "extracted_title": "HDFC Flexi Cap Direct Plan Growth - NAV, Mutual Fund Performance & Portfolio",
+      "category": "scheme",
+      "fetched_at": "2026-12-17T16:52:50+00:00",
+      "status_code": 200,
+      "html_path": "data/raw/hdfc-flexi-cap-direct-growth.html",
+      "content_length": 530243,
+      "error": null,
+      "source_of": "config/sources.json",
+      "crawled_links": false
+    },
+    {
+      "doc_id": "hdfc-elss-tax-saver-direct-growth",
+      "url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
+      "title": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
+      "configured_title": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
+      "extracted_title": "HDFC ELSS Tax Saver Fund Direct Plan Growth - NAV, Mutual Fund Performance & Portfolio",
+      "category": "scheme",
+      "fetched_at": "2026-12-17T16:52:51+00:00",
+      "status_code": 200,
+      "html_path": "data/raw/hdfc-elss-tax-saver-direct-growth.html",
+      "content_length": 464170,
+      "error": null,
+      "source_of": "config/sources.json",
+      "crawled_links": false
+    },
+    {
+      "doc_id": "hdfc-mid-cap-direct-growth",
+      "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
+      "title": "HDFC Mid Cap Fund Direct Growth",
+      "configured_title": "HDFC Mid Cap Fund Direct Growth",
+      "extracted_title": "HDFC Mid Cap Fund Direct Growth - NAV, Mutual Fund Performance & Portfolio",
+      "category": "scheme",
+      "fetched_at": "2026-12-17T16:52:52+00:00",
+      "status_code": 200,
+      "html_path": "data/raw/hdfc-mid-cap-direct-growth.html",
+      "content_length": 513286,
+      "error": null,
+      "source_of": "config/sources.json",
+      "crawled_links": false
+    }
+  ]
+}

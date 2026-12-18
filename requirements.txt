@@ -1,6 +1,0 @@
-# Vercel/runtime (lightweight) deps
-groq==0.13.1
-python-dotenv==1.0.1
-PyYAML==6.0.2
-fastapi==0.115.6
-pydantic==2.10.4

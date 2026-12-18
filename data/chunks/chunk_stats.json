@@ -1,0 +1,50 @@
+{
+  "phase": "chunking",
+  "created_at": "2026-12-18T05:33:50+00:00",
+  "source_manifest": "data/processed/documents.json",
+  "chunk_file": "data/chunks/chunks.jsonl",
+  "strategy": "structure_aware_recursive_v1",
+  "chunk_size": 700,
+  "overlap": 100,
+  "total_chunks": 160,
+  "avg_chunk_chars": 602.29,
+  "min_chunk_chars": 121,
+  "max_chunk_chars": 700,
+  "per_document": [
+    {
+      "doc_id": "hdfc-amc-overview",
+      "chunk_count": 38,
+      "avg_chunk_chars": 595.26,
+      "min_chunk_chars": 121,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "hdfc-large-cap-direct-growth",
+      "chunk_count": 31,
+      "avg_chunk_chars": 584.13,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "hdfc-flexi-cap-direct-growth",
+      "chunk_count": 32,
+      "avg_chunk_chars": 609.97,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "hdfc-elss-tax-saver-direct-growth",
+      "chunk_count": 28,
+      "avg_chunk_chars": 625.11,
+      "min_chunk_chars": 140,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "hdfc-mid-cap-direct-growth",
+      "chunk_count": 31,
+      "avg_chunk_chars": 600.52,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    }
+  ]
+}

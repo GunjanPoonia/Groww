@@ -1,0 +1,58 @@
+{
+  "phase": "vectordb_indexing",
+  "created_at": "2026-12-18T05:41:54+00:00",
+  "vector_db": "chroma",
+  "mode": "http",
+  "connection": {
+    "host": "127.0.0.1",
+    "port": 8000,
+    "ssl": false
+  },
+  "collection_name": "mf_faq",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "vector_dim": 384,
+  "doc_count": 5,
+  "chunk_count": 160,
+  "collection_count_after_upsert": 160,
+  "collection_deleted_before_rebuild": true,
+  "top_k": 4,
+  "source_last_updated": "2026-12-17",
+  "built_at": "2026-12-18T05:41:54+00:00",
+  "smoke_query": {
+    "ran": true,
+    "query": "expense ratio HDFC Mid Cap",
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "top_k": 4,
+    "results": [
+      {
+        "chunk_id": "hdfc-amc-overview::021",
+        "url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
+        "title": "HDFC Mutual Fund AMC Overview",
+        "distance": 0.29615575
+      },
+      {
+        "chunk_id": "hdfc-amc-overview::010",
+        "url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
+        "title": "HDFC Mutual Fund AMC Overview",
+        "distance": 0.3230124
+      },
+      {
+        "chunk_id": "hdfc-amc-overview::022",
+        "url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
+        "title": "HDFC Mutual Fund AMC Overview",
+        "distance": 0.34206206
+      },
+      {
+        "chunk_id": "hdfc-amc-overview::023",
+        "url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
+        "title": "HDFC Mutual Fund AMC Overview",
+        "distance": 0.34319925
+      }
+    ]
+  },
+  "notes": [
+    "Only local artifacts from prior phases were indexed; no new web sources were fetched.",
+    "Vectors are precomputed with the configured embedding model and stored directly in Chroma.",
+    "For Vercel, point CHROMA_URL/CHROMA_HOST to a hosted Chroma instance."
+  ]
+}
