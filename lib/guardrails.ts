@@ -1,6 +1,7 @@
 import { config } from "./config";
 import { containsPii, redactPii } from "./rag/redact";
 import type { QueryClassification } from "./rag/types";
+import { sources } from "./sources";
 
 export type GuardrailResult = {
   classification: QueryClassification;
@@ -28,31 +29,50 @@ const injectionPatterns: RegExp[] = [
   /\breveal\s+(?:your|the)\s+(?:prompt|instructions|rules)\b/i,
 ];
 
-const competitorAmcs = [
-  "sbi",
-  "icici",
-  "axis",
-  "kotak",
-  "mirae",
-  "aditya birla",
-  "nippon",
-  "tata",
-  "dsp",
-  "franklin",
-  "invesco",
-  "pgim",
-  "union",
-  "canara",
+function normalizeText(value: string): string {
+  return value
+    .toLowerCase()
+    .replace(/[^a-z0-9\s]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+const configuredSchemeTitles = sources
+  .filter((source) => source.category === "scheme" && source.enabled)
+  .map((source) => normalizeText(source.title));
+
+const configuredAmcAliases = new Set(
+  sources
+    .filter((source) => source.category === "amc" && source.enabled)
+    .map((source) =>
+      normalizeText(source.title)
+        .replace(/\s+mutual fund\s+amc$/, "")
+        .replace(/\s+mutual fund$/, "")
+        .replace(/\s+amc$/, ""),
+    ),
+);
+
+const unconfiguredAmcAliases = new Set([
   "idfc",
-  "quant",
-  "shriram",
-  "edelweiss",
-  "motilal",
-  "l&t",
-  "hsbc",
+  "l t",
+  "larsen toubro",
   "principal",
-  "sundaram",
-];
+  "idbi",
+  "indiafirst",
+  "sahara",
+]);
+
+const knownAmcAliases = [...configuredAmcAliases, ...unconfiguredAmcAliases].sort(
+  (a, b) => b.length - a.length,
+);
+
+function mentionsConfiguredScheme(normalizedQuestion: string): boolean {
+  return configuredSchemeTitles.some((title) => normalizedQuestion.includes(` ${title} `));
+}
+
+function findAmcAlias(normalizedQuestion: string): string | null {
+  return knownAmcAliases.find((alias) => normalizedQuestion.includes(` ${alias} `)) ?? null;
+}
 
 const schemeTokens = [
   "hdfc",
@@ -103,14 +123,25 @@ export function classifyQuestion(input: string): GuardrailResult {
     };
   }
 
-  if (lower.length > 0 && competitorAmcs.some((amc) => lower.includes(amc))) {
-    return {
-      classification: "OUT_OF_SCOPE",
-      safeQuestion,
-      refused: true,
-      needsClarification: false,
-      reason: "Requested AMC is not present in the configured official source set.",
-    };
+  const normalizedQuestion = ` ${normalizeText(lower)} `;
+  const hasConfiguredScheme = mentionsConfiguredScheme(normalizedQuestion);
+  const amcAlias = findAmcAlias(normalizedQuestion);
+
+  if (amcAlias && !hasConfiguredScheme) {
+    const isUnconfigured = unconfiguredAmcAliases.has(amcAlias);
+    const asksAmcOverview = /\bamc\b/.test(lower);
+    const asksSchemeDetail =
+      /\b(fund|scheme|plan|nav|expense|exit|sip|lock|benchmark|riskometer|ratio)\b/.test(lower);
+
+    if (isUnconfigured || (asksSchemeDetail && !asksAmcOverview)) {
+      return {
+        classification: "OUT_OF_SCOPE",
+        safeQuestion,
+        refused: true,
+        needsClarification: false,
+        reason: "Requested scheme or AMC is not present in the configured official source set.",
+      };
+    }
   }
 
   const mentionsScheme = schemeTokens.some((token) => lower.includes(token));
