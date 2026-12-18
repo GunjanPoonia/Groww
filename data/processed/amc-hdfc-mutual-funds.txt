@@ -1,0 +1,805 @@
+Invest in Stocks
+Invest in stocks, ETFs, IPOs with fast orders. Track returns on your stock holdings and view real-time P&L on your positions.
+Intraday
+Monitor top intraday performers in real time
+ETF Screener
+Get the best of Mutual Funds and flexibility of Stocks
+Track upcoming and ongoing IPOs
+MTFs
+Buy now, pay later
+Stock Screener
+Filter based on RSI, PE ratio and more
+Stock Events
+Dividends, bonus, buybacks and more
+Demat Account
+Begin your stock market journey
+Share Market Today
+Live news updates from stock market
+Trade in Futures & Options
+Trade in F&O using the terminal. View charts, indicators, track your orders , P&L and watchlists in a single space
+Indices
+Track markets across the globe
+Terminal
+Track charts, orders, positions, watchlists in one place
+Option chain
+Analyse chains, view payoffs, create baskets
+Pledge
+Get extra balance for trading
+Commodities
+Trade in Crude Oil, Gold, Silver and more
+API trading
+Set up and execute trades through our API
+Invest in Mutual Funds
+Invest in direct mutual funds at zero charges via lump sump investments or SIPs
+Mutual Fund Houses
+Know about AMCs, funds, fund managers
+NFO’s
+Track all active NFOs in one place
+Mutual Funds by Groww
+Mutual funds by Groww designed for your investment goals
+Start SIP
+Build long-term wealth through disciplined monthly investing.
+Mutual Funds screener
+Filter funds based on risk, fund size and more
+Track Funds
+Import funds and track all investments in a single place
+Compare Funds
+More
+SIP calculator
+Estimate returns on a SIP
+Brokerage calculator
+Estimate charges for your trade/investment
+Margin calculator
+Estimate balance needed to buy/sell a stock
+SWP calculator
+Returns on your systematic withdrawal plan
+Pricing
+Brokerage and charges on Groww
+Blog
+Credit
+Loan against securities and Personal loan
+SWITCH TO DIRECT
+HELP
+0% COMMISSION ON GROWW
+AMC/Fund Houses
+SBI Mutual Fund
+DSP Mutual Fund
+Franklin Templeton Mutual Fund
+Mirae Asset Mutual Fund
+Tata Mutual Fund
+Edelweiss Mutual Fund
+Invesco Mutual Fund
+Sundaram Mutual Fund
+Canara Robeco Mutual Fund
+Motilal Oswal Mutual Fund
+HDFC Mutual Fund
+LIC Mutual Fund
+HSBC Mutual Fund
+PPFAS Mutual Fund
+Baroda BNP Paribas Mutual Fund
+Union Mutual Fund
+ICICI Prudential Mutual Fund
+JM Financial Mutual Fund
+Quantum Mutual Fund
+Navi Mutual Fund
+Taurus Mutual Fund
+Shriram Mutual Fund
+Groww Mutual Fund
+Kotak Mahindra Mutual Fund
+Zerodha CASE Mutual Fund
+Nippon India Mutual Fund
+Aditya Birla Sun Life Mutual Fund
+Bandhan Mutual Fund
+WhiteOak Capital Mutual Fund
+Bajaj Finserv Mutual Fund
+Mahindra Manulife Mutual Fund
+JioBlackRock Mutual Fund
+Quant Mutual Fund
+PGIM India Mutual Fund
+Helios Mutual Fund
+Abakkus Mutual Fund
+ITI Mutual Fund
+TRUST Mutual Fund
+NJ Mutual Fund
+360 ONE Mutual Fund
+Bank of India Mutual Fund
+Samco Mutual Fund
+The Wealth Company Mutual Fund
+Unifi Mutual Fund
+Axis Mutual Fund
+Capitalmind Mutual Fund
+ASK Mutual Fund
+AlphaGrep Mutual Fund
+Choice Mutual Fund
+Monarch Mutual Fund
+Carnelian Mutual Fund
+Lakshya Mutual Fund
+Nuvama Mutual Fund
+UTI Mutual Fund
+Fund Categories
+Debt
+Banking and PSU
+Floater
+Gilt with 10 year Constant Duration
+Long Duration
+Medium to Long Duration
+Money Market
+Overnight
+Short Duration
+Target Maturity
+Corporate Bond
+Low Duration
+Medium Duration
+Dynamic Bond
+Gilt
+Credit Risk
+Liquid
+Ultra Short Duration
+Gold
+Silver
+Hybrid
+Balanced Hybrid
+Best Dynamic Asset Allocation
+Equity Savings
+Multi Asset Allocation
+Aggressive Hybrid
+Conservative Hybrid
+Arbitrage
+Equity
+Multi Cap
+Flexi Cap
+International
+Large & MidCap
+Thematic
+Large Cap
+Mid Cap
+Small Cap
+ELSS
+Dividend Yield
+Sectoral
+Contra
+Value Oriented
+Others
+Infrastructure
+PSU
+Energy
+Consumption
+Banking
+Technology
+Risk
+High
+Moderate
+Low
+Duration
+Medium
+Long
+AUM
+₹10,01,290.28Cr
+No of Schemes
+AMC Age
+27 years
+HDFC Asset Management Company Ltd., or
+HDFC Mutual Fund,
+is currently the largest mutual fund and actively managed equity mutual fund in India. It is one of the most profitable asset management companies (AMC) in the country.
+The company serviced more than 75000 empanelled distribution partners through 210 branches spread across more than 200 cities in India.
+HDFC Asset Management Company Ltd. received approval to act as an AMC from SEBI back on 30 June 2000 under the registration number MF/044/00/6. It also offers portfolio management/non-binding investment advisory services since 18 September 2016 under the registration code PM /INP000000506 from SEBI.
+List of HDFC Mutual Fund in India
+Fund Name
+Category
+NAV
+Expense Ratio
+1Y Returns
+3Y Returns
+5Y Returns
+7Y Returns
+10Y Returns
+Rating
+Fund Size (in Cr)
+Exit Load
+HDFC Pharma And Healthcare Fund
+Very High
+25.61
+1.04
+46.1%
+32.8%
+₹4,311
+Exit load of 1%, if redeemed within 30 days.
+HDFC Flexi Cap Fund
+2,465.44
+0.74
+9.8%
+15.1%
+19.1%
+19.5%
+17.4%
+₹1,24,983
+Exit load of 1% if redeemed within 1 year
+HDFC Defence Fund
+32.84
+0.89
+43.1%
+30.1%
+₹12,530
+Exit load of 1%, if redeemed within 1 year.
+HDFC Mid Cap Fund
+234.30
+0.73
+5.5%
+13.4%
+22.7%
+18.1%
+₹1,09,847
+Exit load of 1% if redeemed within 1 year.
+HDFC Silver ETF FoF Fund
+24.61
+0.22
+-26.3%
+24.5%
+₹3,222
+Exit load of 1%, if redeemed within 15 days.
+HDFC Small Cap Fund
+155.97
+0.79
+-0.3%
+6.7%
+13.8%
+21.0%
+17.8%
+₹40,825
+HDFC NIFTY 50 Index Fund
+251.18
+0.29
+0.1%
+7.0%
+9.6%
+12.2%
+13.2%
+₹25,666
+Exit load of 0.25% if redeemed within 3 days
+HDFC Balanced Advantage Fund
+590.31
+0.77
+3.0%
+9.2%
+15.4%
+15.9%
+14.2%
+₹1,10,118
+Exit Load for units in excess of 15% of the investment,1% will be charged for redemption within 1 year.
+See more
+HDFC Multi Cap Fund
+20.47
+0.94
+2.7%
+9.0%
+15.8%
+₹21,151
+HDFC Focused Fund
+293.03
+0.82
+19.7%
+19.9%
+16.2%
+₹30,230
+HDFC Transportation and Logistics Fund
+21.55
+1.12
+18.0%
+23.4%
+₹2,212
+HDFC Manufacturing Fund
+12.65
+0.93
+14.1%
+₹10,597
+Exit load of 1%, if redeemed within 1 month.
+HDFC Innovation Fund
+13.04
+1.0
+28.1%
+₹3,495
+HDFC Large Cap Fund
+1,296.97
+2.6%
+7.8%
+12.8%
+13.6%
+₹41,863
+HDFC Liquid Fund
+5,669.38
+0.2
+6.6%
+6.9%
+6.5%
+5.7%
+6.0%
+₹75,878
+Exit load of 0.0070% if redeemed within 1 day, 0.0065% if redeemed within 2 days, 0.0060% if redeemed within 3 days, 0.0055% if redeemed within 4 days, 0.0050% if redeemed within 5 days, 0.0045% if redeemed within 6 days.
+View All
+Returns calculator
+Select a Fund
+HDFC Pharma And Healthcare Fund Direct Growth
+HDFC Flexi Cap Direct Plan Growth
+HDFC Defence Fund Direct Growth
+HDFC Mid Cap Fund Direct Growth
+HDFC Silver ETF FoF Direct Growth
+HDFC Small Cap Fund Direct Growth
+HDFC NIFTY 50 Index Fund Direct Growth
+HDFC Balanced Advantage Fund Direct Growth
+HDFC Multi Cap Fund Direct Growth
+HDFC Focused Fund Direct Growth
+HDFC Transportation and Logistics Fund Direct Growth
+HDFC Manufacturing Fund Direct Growth
+HDFC Innovation Fund Direct Growth
+HDFC Large Cap Fund Direct Growth
+HDFC Liquid Direct Plan Growth
+No Data Available
+Key information
+about HDFC Mutual Fund
+Mutual fund name
+Asset management company name
+AMC Incorporation Date
+10 Dec 1999
+Sponsor name
+HDFC Ltd.
+Abrdn Investment Management Limited (AIML) erstwhile (Standard Life Investments)
+Trustee organisation
+HDFC Trustee Company Ltd
+Name of trustees
+Mr. Vimal Bhandari (Chairman)
+Mr. V.Srinivasa Rangan (Director)
+Mr. Mehernosh Kapadia (Independent Director)
+Mr. Dindayal Jalan (Independent Director)
+CIO
+Head – Equities: Chirag Setalvad, Head – Fixed Income: Shobhit Mehrotra
+Mr. Navneet Munot
+CEO
+Navneet Munot(Chief Executive Officer)
+Compliance Officer
+Ms. Supriya Sapre
+Investor Service Officer
+Mr. Sameer Sakseria
+Total AUM (as of end of last quarter)
+Address
+"HDFC House", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020
+Why invest with
+Groww
+— Registered with
+SEBI, AMFI
+BSE
+— Paperless sign up on web & app
+— Expert recommendations
+— ZERO fees !
+How to invest in HDFC Mutual Funds?
+Mutual Fund investment not only provides a lot of benefits but can also help in reducing the risk by investing in diverse portfolios. If you are looking to invest in HDFC Bank Mutual funds, such an investment can be made online as well as offline. The HDFC mutual fund application via offline mode can be done by filling up an investment application form. If you prefer to do it online, the prerequisites of how can you invest in HDFC MF online is given below.
+The applicant should be an existing HDFC Bank account holder
+The applicant should be KYC Compliant
+The status of the Savings Bank Account needs to be Single or Either/Survivor
+The Account Opening Application Form needs to be signed by all the Bank Account Holders
+However, you can also invest in HDFC Mutual Funds online on Groww; the steps for which are given below:
+How to Invest in HDFC MF on Groww
+Investing in
+HDFC Bank Mutual Fund online
+is a convenient process and you can do so by following the few simple steps mentioned below:
+Step 1. Log-in to your Groww account or register if you don’t have one.
+Step 2. Upload your identity proof documents (Aadhaar, Voter ID, PAN, Passport, Driving License, Central or State Government ID card, etc.)
+Step 3. Upload your proof of address documents (any identity proof documents with your permanent address, etc.)
+Step 4. Select the investment period of your preference.
+Step 5. Choose your risk appetite - low, mid, or high.
+Step 6. Choose your preferred
+HDFC Bank Mutual Fund
+Step 7. Click on “Invest One Time” if you want to invest a lump sum amount or “Start SIP” if you want to invest via SIP.
+The
+HDFC Mutual Fund in India
+you have invested in will show in your Groww account within 3 to 4 working days.
+Let's have a closer look
+Now let us jump and check about these top
+mutual fund schemes.
+Fund Performance:
+The HDFC Pharma And Healthcare Fund comes under the Equity category of HDFC Mutual Funds.
+Minimum Investment Amount:
+Lump sum minimum amount for HDFC Pharma And Healthcare Fund is ₹100 and for SIP, it is ₹100.
+Min Investment Amt
+₹100
+₹4,311Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 15.11% & 19.14%. The HDFC Flexi Cap Fund comes under the Equity category of HDFC Mutual Funds.
+Lump sum minimum amount for HDFC Flexi Cap Fund is ₹100 and for SIP, it is ₹100.
+₹1,24,983Cr
+The HDFC Defence Fund comes under the Equity category of HDFC Mutual Funds.
+Lump sum minimum amount for HDFC Defence Fund is ₹100 and for SIP, it is ₹100.
+₹12,530Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 13.36% & 19.53%. The HDFC Mid Cap Fund comes under the Equity category of HDFC Mutual Funds.
+Lump sum minimum amount for HDFC Mid Cap Fund is ₹100 and for SIP, it is ₹100.
+₹1,09,847Cr
+The HDFC Silver ETF FoF Fund comes under the Commodities category of HDFC Mutual Funds.
+Lump sum minimum amount for HDFC Silver ETF FoF Fund is ₹100 and for SIP, it is ₹100.
+₹3,222Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 6.66% & 13.81%. The HDFC Small Cap Fund comes under the Equity category of HDFC Mutual Funds.
+Lump sum minimum amount for HDFC Small Cap Fund is ₹100 and for SIP, it is ₹100.
+₹40,825Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 7.05% & 9.57%. The HDFC NIFTY 50 Index Fund comes under the Equity category of HDFC Mutual Funds.
+Lump sum minimum amount for HDFC NIFTY 50 Index Fund is ₹100 and for SIP, it is ₹100.
+₹25,666Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 9.23% & 15.41%. The HDFC Balanced Advantage Fund comes under the Hybrid category of HDFC Mutual Funds.
+Lump sum minimum amount for HDFC Balanced Advantage Fund is ₹100 and for SIP, it is ₹100.
+₹1,10,118Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 9.02% & 15.82%. The HDFC Multi Cap Fund comes under the Equity category of HDFC Mutual Funds.
+Lump sum minimum amount for HDFC Multi Cap Fund is ₹100 and for SIP, it is ₹100.
+₹21,151Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 15.13% & 19.68%. The HDFC Focused Fund comes under the Equity category of HDFC Mutual Funds.
+Lump sum minimum amount for HDFC Focused Fund is ₹100 and for SIP, it is ₹100.
+₹30,230Cr
+The HDFC Transportation and Logistics Fund comes under the Equity category of HDFC Mutual Funds.
+Lump sum minimum amount for HDFC Transportation and Logistics Fund is ₹100 and for SIP, it is ₹100.
+₹2,212Cr
+The HDFC Manufacturing Fund comes under the Equity category of HDFC Mutual Funds.
+Lump sum minimum amount for HDFC Manufacturing Fund is ₹100 and for SIP, it is ₹100.
+₹10,597Cr
+The HDFC Innovation Fund comes under the Equity category of HDFC Mutual Funds.
+Lump sum minimum amount for HDFC Innovation Fund is ₹100 and for SIP, it is ₹100.
+₹3,495Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 7.79% & 12.84%. The HDFC Large Cap Fund comes under the Equity category of HDFC Mutual Funds.
+Lump sum minimum amount for HDFC Large Cap Fund is ₹100 and for SIP, it is ₹100.
+₹41,863Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 6.88% & 6.48%. The HDFC Liquid Fund comes under the Debt category of HDFC Mutual Funds.
+Lump sum minimum amount for HDFC Liquid Fund is ₹100 and for SIP, it is ₹100.
+₹75,878Cr
+View Mutual Funds from Other AMCs
+SEE ALL
+Explore all Mutual Funds on Groww
+AMC
+Vaishnavi Tech Park, South Tower, 3rd Floor
+Sarjapur Main Road, Bellandur, Bengaluru – 560103
+Karnataka
+Contact Us
+Download the App
+About Us
+Media & Press
+Careers
+Help & Support
+Trust & Safety
+Investor Relations
+PRODUCTS
+MTF
+ETF
+Groww Terminal
+915 Terminal
+Stock Screens
+Algo Trading
+Groww Charts
+Groww Digest
+Groww AMC
+PMS
+Bonds
+© 2016-
+2026
+Groww. All rights reserved.
+Version:
+8.3.2
+Share Market
+Funds By Groww
+Calculators
+Miscellaneous
+Top Gainers Stocks
+52 Weeks High Stocks
+Tata Motors
+NHPC
+ITC
+Wipro
+NTPC
+Top Losers Stocks
+52 Weeks Low Stocks
+IREDA
+State Bank of India
+Adani Power
+CDSL
+Cochin Shipyard
+SJVN
+Most Traded Stocks
+Stocks Market Calender
+Tata Steel
+Tata Power
+Bharat Heavy Electricals
+Indian Oil Corporation
+HUDCO
+SAIL
+Stocks Feed
+Suzlon Energy
+Zomato (Eternal)
+Yes Bank
+Infosys
+NBCC
+IRCTC
+Share Market Live Update
+FII DII Activity
+IRFC
+Bharat Electronics
+HDFC Bank
+Vedanta
+Reliance Power
+Jaiprakash Power Ventures
+Stocks Sectors
+NIFTY 50
+NIFTY Midcap 100
+NIFTY 100
+US Tech 100
+NIFTY Realty
+Nikkei index
+SENSEX
+NIFTY Smallcap 100
+NIFTY Auto
+Dow Jones Futures
+NIFTY PSU Bank
+NIFTY FMCG
+NIFTY BANK
+NIFTY MIDCAP 150
+KOSPI Index
+Dow Jones Index
+Gift Nifty
+BSE BANKEX
+India VIX
+NIFTY Pharma
+HANG SENG Index
+BSE 100
+FTSE 100 Index
+S&P 500
+NIFTY NEXT 50
+NIFTY Metal
+DAX Index
+NIFTY Fin Service
+CAC Index
+Nifty Pvt Bank
+NIFTY Bank Options
+SBI Options
+Bajaj Finance Options
+Axis Bank Options
+Hindustan Unilever Options
+NIFTY Bank Futures
+Finnifty Futures
+ITC Futures
+ICICI Bank Futures
+Biocon Futures
+Indusind Bank Futures
+Crude Oil Mini Future Price
+Gold Petal Future Price
+Silver Micro Future Price
+Nickel Future Price
+Natural Gas Mini MCX Option Chain
+Copper MCX Option Chain
+NIFTY 50 Options
+HDFC Bank Options
+Wipro Options
+DLF Options
+REC Options
+Yes Bank Futures
+Zomato Futures
+Ashok Leyland Futures
+HDFC Bank Futures
+UPL Futures
+Adani Enterprises Futures
+Gold Future Price
+Natural Gas Future Price
+Zinc Future Price
+Gold MCX Option Chain
+Gold Mini MCX Option Chain
+Commodities Expiry Calendar
+Bse Sensex Options
+Tata Steel Options
+NTPC Options
+Bajaj Auto Options
+Indusind Bank Options
+Tata Motors Futures
+Infosys Futures
+Asian Paints Futures
+Lupin Futures
+Cipla Futures
+IDFC First Bank Futures
+Gold Mini Future Price
+Natural Gas Mini Future Price
+Copper Future Price
+Crude Oil MCX Option Chain
+Silver MCX Option Chain
+Finnifty Options
+Infosys Options
+Asian Paints Options
+Coal India Options
+Ashok Leyland Options
+Tata Steel Futures
+BSE Sensex Futures
+Wipro Futures
+DLF Futures
+Bajaj Finance Futures
+Piramal Enterprises Futures
+Gold Ten Future Price
+Silver Future Price
+Aluminium Future Price
+Crude Oil Mini MCX Option Chain
+Silver Mini MCX Option Chain
+Tata Motors Options
+ITC Options
+ICICI Bank Options
+Adani Enterprises Options
+NIFTY 50 Futures
+Coal India Futures
+Axis Bank Futures
+Vedanta Futures
+Reliance Industries Futures
+Hindustan Copper Futures
+Crude Oil Future Price
+Gold Guinea Future Price
+Silver Mini Future Price
+Electricity Future Price
+Natural Gas MCX Option Chain
+Zinc MCX Option Chain
+MF Screener
+Debt Mutual Funds
+Best Multicap Mutual funds
+Best Contra Mutual funds
+Best Conservative Hybrid Mutual funds
+SBI Contra Fund
+Nippon India Nifty 500 Momentum 50 Index Fund
+Quant Mid Cap Fund
+Bank of India Small Cap Fund
+Quant Multi Asset Fund
+Nippon India
+TATA
+Bandhan
+Edelweiss
+HSBC
+Union
+Quantum
+Shriram
+Compare Mutual Funds
+Best Debt Mutual funds
+Best Large Cap Mutual funds
+Best Value Oriented Mutual funds
+Parag Parikh Flexi Cap Fund
+HDFC Mid Cap Opportunities Fund
+Motilal Oswal Nifty India Defence Index Fund
+ICICI Prudential India Opportunities Fund
+Kotak Small Cap Fund
+Canara Robeco Bluechip Equity Fund
+GrowwMF
+Motilal Oswal
+Aditya Birla
+Axis
+Bank of India
+Bajaj Finserv
+Helios
+ITI
+Trust
+MF Knowledge Centre
+Best Equity Mutual funds
+Best Small Cap Mutual funds
+Best Arbitrage Mutual funds
+Motilal Oswal Midcap Fund
+SBI Small Cap Fund
+Kotak Multicap Fund
+ICICI Prudential Infrastructure Fund
+Bandhan Nifty Alpha 50 Index Fund
+SBI
+Quant
+Mirae Asset
+DSP
+Baroda BNP Paribas
+Mahindra Manulife
+Sundaram
+Samco
+Taurus
+Best Hybrid Mutual funds
+Best ELSS Mutual funds
+Best Dividend Yield Mutual funds
+Nippon India Small Cap Fund
+Tata Small Cap Fund
+Tata Ethical Fund
+Mirae Asset ELSS Tax Saver Fund
+Quant Infrastructure Fund
+HDFC
+PPFAS
+UTI
+Kotak Mahindra
+Zerodha
+Invesco
+Navi
+PGIM
+Mutual Funds Categories
+Best MidCap Mutual funds
+Best Sectoral Mutual funds
+Best Aggressive Hybrid Mutual funds
+Quant Small Cap Fund
+SBI Magnum Children's Benefit Fund
+UTI Nifty 50 Index Fund
+JM Flexicap Fund
+HSBC Small Cap Fund
+Franklin India Multi Cap Fund
+ICICI Prudential
+LIC
+Canara Robeco
+Whiteoak
+Franklin Templeton
+360 One
+Midcap
+Index
+Bank Nifty
+Nifty IT
+Commodity
+Healthcare
+Defence
+Groww Arbitrage Fund
+Groww ELSS Tax Saver Fund
+Groww Banking & Financial Services Fund
+Groww Gold ETF FOF
+Groww Gold ETF
+Groww Short Duration Fund
+Groww Aggressive Hybrid Fund
+Groww Nifty Smallcap 250 Index Fund
+Groww Multicap Fund
+Groww Nifty India Defence ETF
+Groww Liquid Fund
+Groww Dynamic Bond Fund
+Groww Nifty Non Cyclical Consumer Index Fund
+Groww Nifty India Railways PSU Index Fund
+Groww Nifty India Railways ETF
+Groww Large Cap Fund
+Groww Overnight Fund
+Groww Nifty EV & New Age Automotive ETF FoF
+Groww Nifty 200 ETF FoF
+Groww Value Fund
+Groww Nifty Total Market Index Fund
+Groww Nifty India Defence ETF FoF
+Groww Silver ETF
+RD Calculator
+HRA Calculator
+Home Loan EMI Calculator
+Lumpsum Calculator
+FD Calculator
+Salary Calculator
+ROI Calculator
+Stock Average Calculator
+EPF Calculator
+TDS Calculator
+MF Calculator
+SSY Calculator
+Income Tax Calculator
+EMI Calculator
+Step-Up SIP Calculator
+PPF Calculator
+GST Calculator
+Car Loan EMI Calculator
+What is IPO?
+How to Apply for an IPO
+Open IPOs
+What is Grey Market Premium?
+Upcoming IPOs
+Mainboard IPOs
+Closed IPOs
+SME IPOs
+IPO Subscription Status
+IPO Allotment Status
+NFO
+Minor Demat Account
+Invest in Gold
+Corporate Bonds
+Gold Rates
+Invest in Silver
+HUF Demat Account
+Silver Rates
+Sitemap
+Glossary
+NRI Demat Account
+Others:
+NSE
+MCX
+Terms and Conditions
+Policies and Procedures
+Regulatory & Other Info
+Privacy Policy
+Disclosure
+SMART ODR
+Download Forms
+Information Security Practices
+Investor Charter and Grievance
+Bug Bounty
+Groww Pay - Terms of use
+Groww Pay - Privacy policy
+Groww IFSC

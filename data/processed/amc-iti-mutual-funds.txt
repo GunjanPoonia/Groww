@@ -1,0 +1,773 @@
+Invest in Stocks
+Invest in stocks, ETFs, IPOs with fast orders. Track returns on your stock holdings and view real-time P&L on your positions.
+Intraday
+Monitor top intraday performers in real time
+ETF Screener
+Get the best of Mutual Funds and flexibility of Stocks
+Track upcoming and ongoing IPOs
+MTFs
+Buy now, pay later
+Stock Screener
+Filter based on RSI, PE ratio and more
+Stock Events
+Dividends, bonus, buybacks and more
+Demat Account
+Begin your stock market journey
+Share Market Today
+Live news updates from stock market
+Trade in Futures & Options
+Trade in F&O using the terminal. View charts, indicators, track your orders , P&L and watchlists in a single space
+Indices
+Track markets across the globe
+Terminal
+Track charts, orders, positions, watchlists in one place
+Option chain
+Analyse chains, view payoffs, create baskets
+Pledge
+Get extra balance for trading
+Commodities
+Trade in Crude Oil, Gold, Silver and more
+API trading
+Set up and execute trades through our API
+Invest in Mutual Funds
+Invest in direct mutual funds at zero charges via lump sump investments or SIPs
+Mutual Fund Houses
+Know about AMCs, funds, fund managers
+NFO’s
+Track all active NFOs in one place
+Mutual Funds by Groww
+Mutual funds by Groww designed for your investment goals
+Start SIP
+Build long-term wealth through disciplined monthly investing.
+Mutual Funds screener
+Filter funds based on risk, fund size and more
+Track Funds
+Import funds and track all investments in a single place
+Compare Funds
+More
+SIP calculator
+Estimate returns on a SIP
+Brokerage calculator
+Estimate charges for your trade/investment
+Margin calculator
+Estimate balance needed to buy/sell a stock
+SWP calculator
+Returns on your systematic withdrawal plan
+Pricing
+Brokerage and charges on Groww
+Blog
+Credit
+Loan against securities and Personal loan
+SWITCH TO DIRECT
+HELP
+0% COMMISSION ON GROWW
+AMC/Fund Houses
+SBI Mutual Fund
+DSP Mutual Fund
+Franklin Templeton Mutual Fund
+Mirae Asset Mutual Fund
+Tata Mutual Fund
+Edelweiss Mutual Fund
+Invesco Mutual Fund
+Sundaram Mutual Fund
+Canara Robeco Mutual Fund
+Motilal Oswal Mutual Fund
+HDFC Mutual Fund
+LIC Mutual Fund
+HSBC Mutual Fund
+PPFAS Mutual Fund
+Baroda BNP Paribas Mutual Fund
+Union Mutual Fund
+ICICI Prudential Mutual Fund
+JM Financial Mutual Fund
+Quantum Mutual Fund
+Navi Mutual Fund
+Taurus Mutual Fund
+Shriram Mutual Fund
+Groww Mutual Fund
+Kotak Mahindra Mutual Fund
+Zerodha CASE Mutual Fund
+Nippon India Mutual Fund
+Aditya Birla Sun Life Mutual Fund
+Bandhan Mutual Fund
+WhiteOak Capital Mutual Fund
+Bajaj Finserv Mutual Fund
+Mahindra Manulife Mutual Fund
+JioBlackRock Mutual Fund
+Quant Mutual Fund
+PGIM India Mutual Fund
+Helios Mutual Fund
+Abakkus Mutual Fund
+ITI Mutual Fund
+TRUST Mutual Fund
+NJ Mutual Fund
+360 ONE Mutual Fund
+Bank of India Mutual Fund
+Samco Mutual Fund
+The Wealth Company Mutual Fund
+Unifi Mutual Fund
+Axis Mutual Fund
+Capitalmind Mutual Fund
+ASK Mutual Fund
+AlphaGrep Mutual Fund
+Choice Mutual Fund
+Monarch Mutual Fund
+Carnelian Mutual Fund
+Lakshya Mutual Fund
+Nuvama Mutual Fund
+UTI Mutual Fund
+Fund Categories
+Debt
+Banking and PSU
+Floater
+Gilt with 10 year Constant Duration
+Long Duration
+Medium to Long Duration
+Money Market
+Overnight
+Short Duration
+Target Maturity
+Corporate Bond
+Low Duration
+Medium Duration
+Dynamic Bond
+Gilt
+Credit Risk
+Liquid
+Ultra Short Duration
+Gold
+Silver
+Hybrid
+Balanced Hybrid
+Best Dynamic Asset Allocation
+Equity Savings
+Multi Asset Allocation
+Aggressive Hybrid
+Conservative Hybrid
+Arbitrage
+Equity
+Multi Cap
+Flexi Cap
+International
+Large & MidCap
+Thematic
+Large Cap
+Mid Cap
+Small Cap
+ELSS
+Dividend Yield
+Sectoral
+Contra
+Value Oriented
+Others
+Infrastructure
+PSU
+Energy
+Consumption
+Banking
+Technology
+Risk
+High
+Moderate
+Low
+Duration
+Medium
+Long
+AUM
+₹13,592.03Cr
+No of Schemes
+AMC Age
+8 years
+was established in 2018 to offer the best investment solutions to investors for wealth generation over the long-term. It boasts of thoughtful and investor-centric investment solutions backed by a highly experienced team of researchers and investment managers. With a team of one of the best equity and credit researchers, as well as investment managers, ITI AMC runs a unique investment philosophy and strategies that are well-positioned to generate returns in the long-run. Being the latest entrant allows the AMC to offer products that can help investors benefit from our evolving economy. The promoter of the AMC is the Investment Trust of India Ltd. The Mutual Fund has around 29 branches in India with more than 196 employees.
+The AMC is a part of the ITI Group of Companies which is an emerging conglomerate offering various financial services like equity research (retail and institutional), equity broking (retail and institutional), investment banking, asset-based lending, alternative investment funds, etc.
+List of ITI Mutual Fund in India
+Fund Name
+Category
+NAV
+Expense Ratio
+1Y Returns
+3Y Returns
+5Y Returns
+7Y Returns
+10Y Returns
+Rating
+Fund Size (in Cr)
+Exit Load
+ITI Small Cap Fund
+Very High
+39.26
+0.84
+28.3%
+19.1%
+20.4%
+₹3,936
+Exit load of 0.50%, if redeemed within 3 months.
+ITI Flexi Cap Fund
+22.86
+0.89
+21.1%
+17.0%
+₹1,884
+ITI Pharma and Healthcare Fund
+22.46
+0.85
+32.2%
+21.8%
+18.2%
+₹293
+ITI Multi Cap Fund
+32.00
+14.7%
+17.3%
+15.9%
+₹1,658
+ITI Mid Cap Fund
+25.27
+7.0%
+13.9%
+₹1,509
+ITI Focused Fund
+17.88
+0.96
+10.2%
+₹651
+ITI Large & Mid Cap Fund
+10.74
+1.05
+11.2%
+₹717
+Exit load of 0.50%, if redeemed within 3 months
+ITI Diviniti Equity Long Short Fund
+948.18
+-5.2%
+₹239
+No exit load on 10% of units redeemed within 6 months. Beyond 10% within 6 months, a 0.50% load applies. After 6 months, no exit load applies.
+See more
+ITI Multi Asset Allocation Fund
+10.02
+1.35
+₹157
+ITI Banking and Financial Services Fund
+18.26
+1.08
+6.1%
+12.7%
+₹404
+ITI Bharat Consumption Fund
+12.88
+0.95
+11.8%
+₹379
+ITI Value Fund
+18.66
+1.3
+1.1%
+8.3%
+13.7%
+₹357
+ITI ELSS Tax Saver Fund
+28.72
+6.0%
+10.9%
+14.6%
+15.4%
+₹452
+ITI Large Cap Fund
+20.79
+0.92
+5.6%
+9.2%
+₹387
+ITI Balanced Advantage Fund
+16.85
+1.58
+2.3%
+7.6%
+8.0%
+₹321
+Exit Load for units in excess of 10% of the investment,0.50% will be charged for redemption within 3 months.
+View All
+Returns calculator
+Select a Fund
+ITI Small Cap Fund Direct Growth
+ITI Flexi Cap Fund Direct Growth
+ITI Pharma and Healthcare Fund Direct Growth
+ITI Multi Cap Fund Direct Growth
+ITI Mid Cap Fund Direct Growth
+ITI Focused Fund Direct Growth
+ITI Large & Mid Cap Fund Direct Growth
+ITI Diviniti Equity Long Short Fund Direct Growth
+ITI Multi Asset Allocation Fund Direct Growth
+ITI Banking and Financial Services Fund Direct Growth
+ITI Bharat Consumption Fund Direct Growth
+ITI Value Fund Direct Growth
+ITI ELSS Tax Saver Fund Direct Growth
+ITI Large Cap Fund Direct Growth
+ITI Balanced Advantage Fund Direct Growth
+No Data Available
+Key information
+about ITI Mutual Fund
+Mutual fund name
+Asset management company name
+AMC Setup Date
+14 May 2018
+AMC Incorporation Date
+Sponsor name
+The Investment Trust of India Limited
+Fortune Credit Capital Limited
+Trustee organisation
+ITI Mutual Fund Trustee Private Ltd.
+Name of trustees
+Mr. Sudhir Valia
+Mr. T.P. Ostwal
+Ms. Priti Savla
+Mr. Naushad Panjwani
+Mr. Hitesh Thakkar
+CEO
+Jatinder Pal Singh(Chief Executive Officer)
+Compliance Officer
+Ms. Nisha Sanjeev
+Investor Service Officer
+Ms. Nimisha Keny
+Total AUM (as of end of last quarter)
+Address
+ITI Asset Mangement Limited,ITI House, Building no. 36,Dr. R. K. Shirodkar Marg, Parel, Mumbai 400012
+Why invest with
+Groww
+— Registered with
+SEBI, AMFI
+BSE
+— Paperless sign up on web & app
+— Expert recommendations
+— ZERO fees !
+How can you invest in ITI Mutual Funds?
+You can invest in
+online by following the steps below:
+Follow these steps to avail the fund:
+Step 1: Log in to your Groww account. If you do not have a Groww account, you can register for one.
+Step 2: If you are someone who has never invested in mutual funds before, you will have to furnish a few details as part of the KYC process. This includes, sharing your PAN, Aadhaar details, bank account details to link your bank to your investments etc. Onboarding on Groww is completely paperless and with smart integrations like Digilocker and Aadhaar based esign, it wouldn’t take you more than 5 minutes to get started.
+Step 3: Once the onboarding is complete, you can start investing! Under the ‘Explore’ section, go to mutual funds and search for your desired
+. All you have to do is start typing the name of the funds on the ‘search mutual funds and stocks’ bar.
+Step 4: Once the name of your desired
+scheme comes up, tap on it. This will open the mutual fund’s page. Here you can see all the details of the mutual fund such as past returns generated by the scheme, fund strategy and objectives as well as details of the fund manager among other things.
+Step 5: Once you have seen the details of the mutual fund, click on the 'Monthly SIP' option and enter the instalment amount and the SIP date. You can also click on ‘One-time’ payment as well.
+Step 6:Then, click on ‘Invest Now’ to invest in the mutual fund after selecting the date of the monthly instalment.
+Step 7: There are several methods through which you can make the payment for your SIP account. These methods include payment through UPI Apps, Net Banking, Bank transfer or by manually entering the UPI id.
+Step 8: Then, tap on ‘Confirm & Pay’. Congratulations! You will get a message confirming your investment.
+Let's have a closer look
+Now let us jump and check about these top
+mutual fund schemes.
+Fund Performance:
+The fund's annualized returns for the past 3 years & 5 years has been around 19.15% & 20.37%. The ITI Small Cap Fund comes under the Equity category of ITI Mutual Funds.
+Minimum Investment Amount:
+Lump sum minimum amount for ITI Small Cap Fund is ₹5,000 and for SIP, it is ₹500.
+Min Investment Amt
+₹5,000
+₹3,936Cr
+The ITI Flexi Cap Fund comes under the Equity category of ITI Mutual Funds.
+Lump sum minimum amount for ITI Flexi Cap Fund is ₹5,000 and for SIP, it is ₹500.
+₹1,884Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 21.76% & 18.24%. The ITI Pharma and Healthcare Fund comes under the Equity category of ITI Mutual Funds.
+Lump sum minimum amount for ITI Pharma and Healthcare Fund is ₹5,000 and for SIP, it is ₹500.
+₹293Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 14.72% & 17.33%. The ITI Multi Cap Fund comes under the Equity category of ITI Mutual Funds.
+Lump sum minimum amount for ITI Multi Cap Fund is ₹1,000 and for SIP, it is ₹500.
+₹1,000
+₹1,658Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 13.87% & 17.01%. The ITI Mid Cap Fund comes under the Equity category of ITI Mutual Funds.
+Lump sum minimum amount for ITI Mid Cap Fund is ₹5,000 and for SIP, it is ₹500.
+₹1,509Cr
+The ITI Focused Fund comes under the Equity category of ITI Mutual Funds.
+Lump sum minimum amount for ITI Focused Fund is ₹5,000 and for SIP, it is ₹500.
+₹651Cr
+The ITI Large & Mid Cap Fund comes under the Equity category of ITI Mutual Funds.
+Lump sum minimum amount for ITI Large & Mid Cap Fund is ₹5,000 and for SIP, it is ₹500.
+₹717Cr
+The ITI Diviniti Equity Long Short Fund comes under the Equity category of ITI Mutual Funds.
+Lump sum minimum amount for ITI Diviniti Equity Long Short Fund is ₹10,00,000 and for SIP, it is ₹5,000.
+₹10,00,000
+₹239Cr
+The ITI Multi Asset Allocation Fund comes under the Hybrid category of ITI Mutual Funds.
+Lump sum minimum amount for ITI Multi Asset Allocation Fund is ₹5,000 and for SIP, it is ₹500.
+₹157Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 11.24% & 12.68%. The ITI Banking and Financial Services Fund comes under the Equity category of ITI Mutual Funds.
+Lump sum minimum amount for ITI Banking and Financial Services Fund is ₹5,000 and for SIP, it is ₹500.
+₹404Cr
+The ITI Bharat Consumption Fund comes under the Equity category of ITI Mutual Funds.
+Lump sum minimum amount for ITI Bharat Consumption Fund is ₹5,000 and for SIP, it is ₹500.
+₹379Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 8.27% & 13.72%. The ITI Value Fund comes under the Equity category of ITI Mutual Funds.
+Lump sum minimum amount for ITI Value Fund is ₹5,000 and for SIP, it is ₹500.
+₹357Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 10.89% & 14.61%. The ITI ELSS Tax Saver Fund comes under the Equity category of ITI Mutual Funds.
+Lump sum minimum amount for ITI ELSS Tax Saver Fund is ₹500 and for SIP, it is ₹500.
+₹500
+₹452Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 9.19% & 10.94%. The ITI Large Cap Fund comes under the Equity category of ITI Mutual Funds.
+Lump sum minimum amount for ITI Large Cap Fund is ₹5,000 and for SIP, it is ₹500.
+₹387Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 7.6% & 7.98%. The ITI Balanced Advantage Fund comes under the Hybrid category of ITI Mutual Funds.
+Lump sum minimum amount for ITI Balanced Advantage Fund is ₹5,000 and for SIP, it is ₹500.
+₹321Cr
+View Mutual Funds from Other AMCs
+SEE ALL
+Explore all Mutual Funds on Groww
+AMC
+Vaishnavi Tech Park, South Tower, 3rd Floor
+Sarjapur Main Road, Bellandur, Bengaluru – 560103
+Karnataka
+Contact Us
+Download the App
+About Us
+Media & Press
+Careers
+Help & Support
+Trust & Safety
+Investor Relations
+PRODUCTS
+MTF
+ETF
+Groww Terminal
+915 Terminal
+Stock Screens
+Algo Trading
+Groww Charts
+Groww Digest
+Groww AMC
+PMS
+Bonds
+© 2016-
+2026
+Groww. All rights reserved.
+Version:
+8.3.2
+Share Market
+Funds By Groww
+Calculators
+Miscellaneous
+Top Gainers Stocks
+52 Weeks High Stocks
+Tata Motors
+NHPC
+ITC
+Wipro
+NTPC
+Top Losers Stocks
+52 Weeks Low Stocks
+IREDA
+State Bank of India
+Adani Power
+CDSL
+Cochin Shipyard
+SJVN
+Most Traded Stocks
+Stocks Market Calender
+Tata Steel
+Tata Power
+Bharat Heavy Electricals
+Indian Oil Corporation
+HUDCO
+SAIL
+Stocks Feed
+Suzlon Energy
+Zomato (Eternal)
+Yes Bank
+Infosys
+NBCC
+IRCTC
+Share Market Live Update
+FII DII Activity
+IRFC
+Bharat Electronics
+HDFC Bank
+Vedanta
+Reliance Power
+Jaiprakash Power Ventures
+Stocks Sectors
+NIFTY 50
+NIFTY Midcap 100
+NIFTY 100
+US Tech 100
+NIFTY Realty
+Nikkei index
+SENSEX
+NIFTY Smallcap 100
+NIFTY Auto
+Dow Jones Futures
+NIFTY PSU Bank
+NIFTY FMCG
+NIFTY BANK
+NIFTY MIDCAP 150
+KOSPI Index
+Dow Jones Index
+Gift Nifty
+BSE BANKEX
+India VIX
+NIFTY Pharma
+HANG SENG Index
+BSE 100
+FTSE 100 Index
+S&P 500
+NIFTY NEXT 50
+NIFTY Metal
+DAX Index
+NIFTY Fin Service
+CAC Index
+Nifty Pvt Bank
+NIFTY Bank Options
+SBI Options
+Bajaj Finance Options
+Axis Bank Options
+Hindustan Unilever Options
+NIFTY Bank Futures
+Finnifty Futures
+ITC Futures
+ICICI Bank Futures
+Biocon Futures
+Indusind Bank Futures
+Crude Oil Mini Future Price
+Gold Petal Future Price
+Silver Micro Future Price
+Nickel Future Price
+Natural Gas Mini MCX Option Chain
+Copper MCX Option Chain
+NIFTY 50 Options
+HDFC Bank Options
+Wipro Options
+DLF Options
+REC Options
+Yes Bank Futures
+Zomato Futures
+Ashok Leyland Futures
+HDFC Bank Futures
+UPL Futures
+Adani Enterprises Futures
+Gold Future Price
+Natural Gas Future Price
+Zinc Future Price
+Gold MCX Option Chain
+Gold Mini MCX Option Chain
+Commodities Expiry Calendar
+Bse Sensex Options
+Tata Steel Options
+NTPC Options
+Bajaj Auto Options
+Indusind Bank Options
+Tata Motors Futures
+Infosys Futures
+Asian Paints Futures
+Lupin Futures
+Cipla Futures
+IDFC First Bank Futures
+Gold Mini Future Price
+Natural Gas Mini Future Price
+Copper Future Price
+Crude Oil MCX Option Chain
+Silver MCX Option Chain
+Finnifty Options
+Infosys Options
+Asian Paints Options
+Coal India Options
+Ashok Leyland Options
+Tata Steel Futures
+BSE Sensex Futures
+Wipro Futures
+DLF Futures
+Bajaj Finance Futures
+Piramal Enterprises Futures
+Gold Ten Future Price
+Silver Future Price
+Aluminium Future Price
+Crude Oil Mini MCX Option Chain
+Silver Mini MCX Option Chain
+Tata Motors Options
+ITC Options
+ICICI Bank Options
+Adani Enterprises Options
+NIFTY 50 Futures
+Coal India Futures
+Axis Bank Futures
+Vedanta Futures
+Reliance Industries Futures
+Hindustan Copper Futures
+Crude Oil Future Price
+Gold Guinea Future Price
+Silver Mini Future Price
+Electricity Future Price
+Natural Gas MCX Option Chain
+Zinc MCX Option Chain
+MF Screener
+Debt Mutual Funds
+Best Multicap Mutual funds
+Best Contra Mutual funds
+Best Conservative Hybrid Mutual funds
+SBI Contra Fund
+Nippon India Nifty 500 Momentum 50 Index Fund
+HDFC Balanced Advantage Fund
+Quant Mid Cap Fund
+Bank of India Small Cap Fund
+Quant Multi Asset Fund
+Nippon India
+TATA
+Bandhan
+Edelweiss
+HSBC
+Union
+Quantum
+Shriram
+Compare Mutual Funds
+Best Debt Mutual funds
+Best Large Cap Mutual funds
+Best Value Oriented Mutual funds
+Parag Parikh Flexi Cap Fund
+HDFC Mid Cap Opportunities Fund
+Motilal Oswal Nifty India Defence Index Fund
+ICICI Prudential India Opportunities Fund
+Kotak Small Cap Fund
+Canara Robeco Bluechip Equity Fund
+GrowwMF
+Motilal Oswal
+Aditya Birla
+Axis
+Bank of India
+Bajaj Finserv
+Helios
+ITI
+Trust
+MF Knowledge Centre
+Best Equity Mutual funds
+Best Small Cap Mutual funds
+Best Arbitrage Mutual funds
+Motilal Oswal Midcap Fund
+SBI Small Cap Fund
+HDFC Small Cap Fund
+Kotak Multicap Fund
+ICICI Prudential Infrastructure Fund
+Bandhan Nifty Alpha 50 Index Fund
+SBI
+Quant
+Mirae Asset
+DSP
+Baroda BNP Paribas
+Mahindra Manulife
+Sundaram
+Samco
+Taurus
+Best Hybrid Mutual funds
+Best ELSS Mutual funds
+Best Dividend Yield Mutual funds
+Nippon India Small Cap Fund
+HDFC Flexi Cap Fund
+Tata Small Cap Fund
+Tata Ethical Fund
+Mirae Asset ELSS Tax Saver Fund
+Quant Infrastructure Fund
+HDFC
+PPFAS
+UTI
+Kotak Mahindra
+Zerodha
+Invesco
+Navi
+PGIM
+Mutual Funds Categories
+Best MidCap Mutual funds
+Best Sectoral Mutual funds
+Best Aggressive Hybrid Mutual funds
+Quant Small Cap Fund
+SBI Magnum Children's Benefit Fund
+UTI Nifty 50 Index Fund
+JM Flexicap Fund
+HSBC Small Cap Fund
+Franklin India Multi Cap Fund
+ICICI Prudential
+LIC
+Canara Robeco
+Whiteoak
+Franklin Templeton
+360 One
+Midcap
+Index
+Bank Nifty
+Nifty IT
+Commodity
+Healthcare
+Defence
+Groww Arbitrage Fund
+Groww ELSS Tax Saver Fund
+Groww Banking & Financial Services Fund
+Groww Gold ETF FOF
+Groww Gold ETF
+Groww Short Duration Fund
+Groww Aggressive Hybrid Fund
+Groww Nifty Smallcap 250 Index Fund
+Groww Multicap Fund
+Groww Nifty India Defence ETF
+Groww Liquid Fund
+Groww Dynamic Bond Fund
+Groww Nifty Non Cyclical Consumer Index Fund
+Groww Nifty India Railways PSU Index Fund
+Groww Nifty India Railways ETF
+Groww Large Cap Fund
+Groww Overnight Fund
+Groww Nifty EV & New Age Automotive ETF FoF
+Groww Nifty 200 ETF FoF
+Groww Value Fund
+Groww Nifty Total Market Index Fund
+Groww Nifty India Defence ETF FoF
+Groww Silver ETF
+RD Calculator
+HRA Calculator
+Home Loan EMI Calculator
+Lumpsum Calculator
+FD Calculator
+Salary Calculator
+ROI Calculator
+Stock Average Calculator
+EPF Calculator
+TDS Calculator
+MF Calculator
+SSY Calculator
+Income Tax Calculator
+EMI Calculator
+Step-Up SIP Calculator
+PPF Calculator
+GST Calculator
+Car Loan EMI Calculator
+What is IPO?
+How to Apply for an IPO
+Open IPOs
+What is Grey Market Premium?
+Upcoming IPOs
+Mainboard IPOs
+Closed IPOs
+SME IPOs
+IPO Subscription Status
+IPO Allotment Status
+NFO
+Minor Demat Account
+Invest in Gold
+Corporate Bonds
+Gold Rates
+Invest in Silver
+HUF Demat Account
+Silver Rates
+Sitemap
+Glossary
+NRI Demat Account
+Others:
+NSE
+MCX
+Terms and Conditions
+Policies and Procedures
+Regulatory & Other Info
+Privacy Policy
+Disclosure
+SMART ODR
+Download Forms
+Information Security Practices
+Investor Charter and Grievance
+Bug Bounty
+Groww Pay - Terms of use
+Groww Pay - Privacy policy
+Groww IFSC

@@ -1,0 +1,833 @@
+Invest in Stocks
+Invest in stocks, ETFs, IPOs with fast orders. Track returns on your stock holdings and view real-time P&L on your positions.
+Intraday
+Monitor top intraday performers in real time
+ETF Screener
+Get the best of Mutual Funds and flexibility of Stocks
+Track upcoming and ongoing IPOs
+MTFs
+Buy now, pay later
+Stock Screener
+Filter based on RSI, PE ratio and more
+Stock Events
+Dividends, bonus, buybacks and more
+Demat Account
+Begin your stock market journey
+Share Market Today
+Live news updates from stock market
+Trade in Futures & Options
+Trade in F&O using the terminal. View charts, indicators, track your orders , P&L and watchlists in a single space
+Indices
+Track markets across the globe
+Terminal
+Track charts, orders, positions, watchlists in one place
+Option chain
+Analyse chains, view payoffs, create baskets
+Pledge
+Get extra balance for trading
+Commodities
+Trade in Crude Oil, Gold, Silver and more
+API trading
+Set up and execute trades through our API
+Invest in Mutual Funds
+Invest in direct mutual funds at zero charges via lump sump investments or SIPs
+Mutual Fund Houses
+Know about AMCs, funds, fund managers
+NFO’s
+Track all active NFOs in one place
+Mutual Funds by Groww
+Mutual funds by Groww designed for your investment goals
+Start SIP
+Build long-term wealth through disciplined monthly investing.
+Mutual Funds screener
+Filter funds based on risk, fund size and more
+Track Funds
+Import funds and track all investments in a single place
+Compare Funds
+More
+SIP calculator
+Estimate returns on a SIP
+Brokerage calculator
+Estimate charges for your trade/investment
+Margin calculator
+Estimate balance needed to buy/sell a stock
+SWP calculator
+Returns on your systematic withdrawal plan
+Pricing
+Brokerage and charges on Groww
+Blog
+Credit
+Loan against securities and Personal loan
++11.80
+3Y annualised
++0.81
+NAV: 17 Dec '26
+₹309.50
+Min. for SIP
+₹1,000
+Fund size (AUM)
+₹35,265.52 Cr
+Expense ratio
+0.92%
+Rating
+Return calculator
+Monthly investment
+₹5,000
+Over the past
+Total investment
+Would've become
+Historic returns
+Returns
+1 year
+₹60,000
+₹64,274
+7.12
+3 years
+₹1,80,000
+₹2,01,176
+11.76
+5 years
+₹3,00,000
+₹4,43,660
+47.89
+10 years
+₹6,00,000
+₹21,57,349
+259.56
+Holdings (
+115
+Name
+Sector
+Instruments
+Assets
+Aegis Logistics Ltd
+Energy & Utilities
+Equity
+5.31%
+HFCL Ltd
+Technology
+4.90%
+RBL Bank Ltd
+Financial
+4.71%
+Nippon India Silver ETF - Growth
+Unspecified
+Mutual Fund
+4.52%
+Adani Enterprises Ltd
+Materials
+4.00%
+Adani Power Ltd
+3.66%
+Sona BLW Precision Forgings Ltd
+Consumer Discretionary
+3.47%
+Anand Rathi Wealth Ltd
+3.28%
+Jio Platforms Ltd
+2.87%
+Sun TV Network Ltd
+2.67%
+Adani Green Energy Ltd
+2.63%
+DEWAN HOUSING FINANCE CORP. LTD. EQ
+2.60%
+Welspun Corp Ltd
+Industrials
+2.38%
+Aster DM Healthcare Ltd
+Healthcare
+2.31%
+Arvind Ltd
+2.18%
+Capri Global Capital Ltd
+2.11%
+Manappuram Finance Ltd
+2.03%
+Poly Medicure Ltd
+1.96%
+Welspun India Ltd
+1.82%
+Indegene Ltd.
+1.75%
+Pfizer Ltd
+1.74%
+The Karnataka Bank Ltd
+1.60%
+Quant Silver ETF-Growth
+1.41%
+Usha Martin Ltd
+1.37%
+Welspun Enterprises Ltd
+1.36%
+Repo
+1.35%
+Bikaji Foods International Ltd
+Consumer Staples
+1.31%
+Samvardhana Motherson International Ltd
+1.30%
+Ventive Hospitality Ltd.
+1.29%
+Zydus Wellness Ltd
+1.16%
+Strides Pharma Science Ltd
+1.09%
+Divi's Laboratories Ltd.
+Futures
+1.05%
+EPL Ltd
+1.04%
+HEXAWARE TECHNOLOGIES LIMITED EQ NEW FV RS.2/-
+Bayer CropScience Ltd
+0.99%
+Orchid Pharma Ltd
+0.94%
+Aditya Birla Lifestyle Brands Ltd
+0.90%
+Black Box Ltd
+0.89%
+Marathon Nextgen Realty Ltd
+Real Estate
+0.85%
+Just Dial Ltd
+0.75%
+Keystone Realtors Ltd
+0.71%
+NCC Ltd
+0.63%
+LIC Housing Finance Ltd
+0.57%
+Nitin Spinners Ltd
+0.56%
+JM Financial Ltd
+0.53%
+IRB Infrastructure Developers Ltd
+0.52%
+Gujarat Themis Biosyn Ltd
+0.51%
+Angel One Ltd
+0.50%
+TVS Srichakra Ltd
+Aurobindo Pharma Ltd
+0.47%
+Sansera Engineering Ltd
+0.45%
+ITC Ltd
+0.44%
+Zinka Logistics Solutions Ltd.
+Graphite India Ltd
+0.41%
+AFCONS INFRASTRUCTURE LIMITED EQ
+Gabriel India Ltd
+0.37%
+Glenmark Life Sciences Ltd
+0.36%
+NBCC India Ltd
+0.35%
+Lloyds Metals and Energy Ltd
+0.34%
+Zetwerk Manufacturing Businesses Ltd.
+Juniper Hotels Ltd.
+0.33%
+Emami Ltd
+0.32%
+Apeejay Surrendra Park Hotels Ltd.
+0.31%
+Ethos Ltd
+0.30%
+Redington Ltd
+Max Estates Ltd
+0.29%
+Sonata Software Ltd
+0.28%
+Indoco Remedies Ltd
+0.27%
+Gujarat State Fertilizers & Chemicals Ltd
+0.25%
+KPR Mills Ltd
+0.24%
+KPIT Technologies Ltd
+0.23%
+SP Apparels Ltd
+0.22%
+Info Edge (India) Ltd
+Aditya Birla Fashion and Retail Ltd
+0.20%
+Castrol India Ltd
+0.19%
+Sumitomo Chemical India Ltd
+0.16%
+Bata India Ltd
+0.15%
+Bharti Airtel Ltd
+Tata Consultancy Services Ltd
+0.14%
+91 DTB (24-DEC-2026)
+Treasury Bills
+Prime Securities Ltd
+Aequs Ltd.
+91 DAYS TBILL RED 10-12-2026
+Indiabulls Real Estate Ltd
+0.12%
+91 Days Treasury Bill 25-Feb-2027
+0.11%
+Ravindra Energy Ltd
+0.10%
+Oriental Hotels Ltd
+91 DTB (17-DEC-2026)
+Orissa Minerals Development Company Ltd
+Capacite Infraprojects Ltd
+0.09%
+Texmaco Infrastructure & Holdings Ltd
+Bharat Heavy Electricals Ltd
+0.08%
+Intellect Design Arena Ltd
+91 Days Treasury Bill 03-Dec-2026
+Sula Vineyards Ltd
+0.07%
+Rishabh Instruments Ltd.
+Sudarshan Chemical Industries Ltd
+0.06%
+Newgen Software Technologies Ltd
+Sanofi India Ltd
+Mahindra Holidays & Resorts India Ltd
+Sai Silks (Kalamandir) Ltd.
+"GOVERNMENT OF INDIA 38046 091 DAYS TBILL 18FB27 FV RS 100"
+0.05%
+PTC India Ltd
+SFC Environmental Technologies Ltd.
+0.04%
+Vishnu Prakash R Punglia Ltd.
+Safari Industries (India) Ltd
+0.03%
+Gillette India Ltd
+Best Agrolife Ltd
+Digitide Solutions Ltd
+Punjab Alkalies & Chemicals Ltd
+0.02%
+Prabha Energy Ltd
+Kalyani Steels Ltd
+0.01%
+Om Infra Ltd
+0.00%
+Net Payables
+-0.20%
+Anand Rathi Wealth Ltd.
+-0.77%
+Minimum investments
+Min. for 1st investment
+Min. for 2nd investment
+Understand terms
+Annualised returns
+Average of the yearly returns of a mutual fund over a given period.
+Absolute returns
+The total return of a mutual fund over a given period.
+Returns and rankings
+10Y
+All
+Fund returns
++11.8%
++18.2%
++20.2%
++17.1%
+Category average (
+Equity Small Cap
++12.7%
++15.3%
++18.4%
++20.0%
+Rank (
+A fee payable to a mutual fund house for managing your mutual fund investments. It is the total percentage of a company's fund assets used for administrative, management, advertising, and other expenses.
+Tax
+A percentage of your capital gains payable to the government upon exiting your mutual fund investments. Taxation is categorized as long-term capital gains (LTCG) and short-term capital gains (STCG) depending on your holding period and the type of fund.
+Exit load
+A fee payable to a mutual fund house for exiting a fund (fully or partially) before the completion of a specified period from the date of investment.
+Stamp duty
+A form of tax payable for the purchase or sale of an asset or security.
+01 Jan 2013
+Exit load of 1% if redeemed within 1 year
+Exit load, stamp duty and tax
+Stamp duty on investment:
+0.005% (from July 1st, 2020)
+from July 1st 2020
+Tax implication
+If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.
+Compare similar funds
+Fund Size(Cr)
+Invesco India Small Cap Fund Direct Growth
++29.26%
++20.94%
+19,297.84
+ITI Small Cap Fund Direct Growth
++28.25%
++19.15%
+3,936.31
+Bandhan Small Cap Fund Direct Growth
++12.80%
++18.09%
+38,707.51
+Quant Small Cap Fund Direct Plan Growth
++13.84%
++11.80%
+35,265.52
+Nippon India Small Cap Fund Direct Growth
++12.02%
++11.01%
+82,507.19
+Compare
+Fund management
+Education
+Mr. Pattani is an ACA
+Experience
+Prior to joining Quant Mutual Fund, he has worked with boutique PMS firm.
+Also manages these schemes
+Quant Aggressive Hybrid Fund Direct Growth
+Quant Multi Asset Allocation Fund Direct Growth
+Quant Multi Cap Fund Direct Growth
+Quant Large and Mid Cap Fund Direct Growth
+Quant Infrastructure Fund Direct Growth
+Quant Focused Fund Direct Growth
+Quant Mid Cap Fund Direct Growth
+Quant Flexi Cap Fund Direct Growth
+Quant ELSS Tax Saver Fund Direct Growth
+Quant ESG Integration Strategy Fund Direct Growth
+Quant Quantamental Fund Direct Growth
+Quant Value Fund Direct Growth
+Quant Large Cap Fund Direct Growth
+Quant Dynamic Asset Allocation Fund Direct Growth
+Quant Business Cycle Fund Direct Growth
+Quant BFSI Fund Direct Growth
+Quant Healthcare Fund Direct Growth
+Quant Manufacturing Fund Direct Growth
+Quant Teck Fund Direct Growth
+Quant Momentum Fund Direct Growth
+Quant Commodities Fund Direct Growth
+Quant Consumption Fund Direct Growth
+Quant PSU Fund Direct Growth
+Quant Equity Savings Fund Direct Growth
+Quant Income Plus Arbitrage Active FoF Direct Growth
+Quant Diversified Equity All Cap Active FOF Direct Growth
+CFA Level III, BSc (Hons) in Economics, MSc in Behavioural & Experimental Economics
+She is working with Quant Mutual fund as Research Analyst for the past 15 months, specializing in investment research.
+Bachelor of Computer Science, MBA from IME Pune.
+Prior to joining Quant Mutual Fund, he was working with Investec Capital and Kotak Securities,
+Quant Arbitrage Fund Direct Growth
+Quant Nifty Midcap 150 Index Fund Direct Growth
+Quant Nifty 50 Index Fund Direct Growth
+Quant Nifty 100 Index Fund Direct Growth
+Quant Silver ETF FoF Direct Growth
+Quant Nifty Next 50 Index Fund Direct Growth
+qsif Equity Long Short Fund Direct Plan Growth
+qsif Hybrid Long Short Fund Direct Plan Growth
+qsif Equity Ex Top 100 Long Short Fund Direct Plan Growth
+qsif Active Asset Allocator Long Short Fund Direct Growth
+qsif Sector Rotation Long Short Fund Direct Growth
+Mr. Sharma is a Commerce Graduate and PGDBA (Finance) from Symbiosis, Pune.
+He has total work experience of 17 years including 13 years of experience in the financial market. He specializes in identifying crucial inflexion points in securities.
+Quant Liquid Direct Fund Growth
+Quant Overnight Fund Direct Growth
+Quant Gilt Fund Direct Growth
+Quant Money Market Fund Direct Growth
+Mr. Tandon has done MBA (Finance)
+Prior to joining Quant Mutual Fund, he has worked with ICICI Securities as Vice President, The Economic Times and IDBI AMC.
+Mr. Pande has done CFA and MBA
+Prior to joining Quant Mutual Fund he has worked with Infosys Finacle. Began his career in equity research in 2011.
+B.M.S, CFA L1
+Yug is an investment professional with over 2 years of experience in dealing related activities
+About
+Quant Small Cap Fund Direct Plan Growth is a Equity Mutual Fund Scheme launched by Quant Mutual Fund. This scheme was made available to investors on 15 Apr 1996. Varun Pattani is the Current Fund Manager of Quant Small Cap Fund Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹1,05,800 Cr and the Latest NAV as of 17 Dec 2026 is ₹309.50.
+The Quant Small Cap Fund Direct Plan Growth is rated Very High risk. Minimum SIP Investment is set to ₹1,000. Minimum Lumpsum Investment is ₹5,000. Exit load of 1% if redeemed within 1 year
+Investment Objective
+The scheme seeks to generate capital appreciation by investing in a well-diversified portfolio of small cap companies.
+Fund benchmark
+NIFTY Smallcap 250 Total Return Index
+Scheme Information Document(SID)
+Fund house
+Quant Mutual Fund
+Rank (total assets)
+#58 in India
+Total AUM
+₹1,05,799.81 Cr
+Date of Incorporation
+15 Apr 1996
+Phone
+022-62955000
+E-mail
+Website
+http://www.quantmutual.com
+Launch Date
+Address
+6th Floor, Sea Breeze Building,Appa Saheb Marathe Marg,Prabhadevi, Mumbai 400025
+Custodian
+HDFC Bank
+Registrar & Transfer Agent
+KFin Tech
+Email
+[email protected]
+www.karvymfs.com
+Karvy House, No. 46, 8-2-609/K, Avenue 4, Street No.1 Banjara Hills,
+Vaishnavi Tech Park, South Tower, 3rd Floor
+Sarjapur Main Road, Bellandur, Bengaluru – 560103
+Karnataka
+Contact Us
+Download the App
+GROWW
+About Us
+Media & Press
+Careers
+Help & Support
+Trust & Safety
+Investor Relations
+PRODUCTS
+MTF
+ETF
+Groww Terminal
+915 Terminal
+Stock Screens
+Algo Trading
+Groww Charts
+Groww Digest
+Groww AMC
+PMS
+Bonds
+© 2016-
+2026
+Groww. All rights reserved.
+Version:
+8.3.2
+Share Market
+Funds By Groww
+Calculators
+Miscellaneous
+Top Gainers Stocks
+52 Weeks High Stocks
+Tata Motors
+NHPC
+ITC
+Wipro
+BSE
+NTPC
+Top Losers Stocks
+52 Weeks Low Stocks
+IREDA
+State Bank of India
+Adani Power
+CDSL
+Cochin Shipyard
+SJVN
+Most Traded Stocks
+Stocks Market Calender
+Tata Steel
+Tata Power
+Bharat Heavy Electricals
+Indian Oil Corporation
+HUDCO
+SAIL
+Stocks Feed
+Suzlon Energy
+Zomato (Eternal)
+Yes Bank
+Infosys
+NBCC
+IRCTC
+Share Market Live Update
+FII DII Activity
+IRFC
+Bharat Electronics
+Vedanta
+Reliance Power
+Jaiprakash Power Ventures
+Stocks Sectors
+NIFTY 50
+NIFTY Midcap 100
+NIFTY 100
+US Tech 100
+NIFTY Realty
+Nikkei index
+SENSEX
+NIFTY Smallcap 100
+NIFTY Auto
+Dow Jones Futures
+NIFTY PSU Bank
+NIFTY FMCG
+NIFTY BANK
+NIFTY MIDCAP 150
+KOSPI Index
+Dow Jones Index
+Gift Nifty
+BSE BANKEX
+India VIX
+NIFTY Pharma
+HANG SENG Index
+BSE 100
+FTSE 100 Index
+S&P 500
+NIFTY NEXT 50
+NIFTY Metal
+DAX Index
+NIFTY Fin Service
+CAC Index
+Nifty Pvt Bank
+NIFTY Bank Options
+SBI Options
+Bajaj Finance Options
+Axis Bank Options
+Hindustan Unilever Options
+NIFTY Bank Futures
+Finnifty Futures
+ITC Futures
+ICICI Bank Futures
+Biocon Futures
+Indusind Bank Futures
+Crude Oil Mini Future Price
+Gold Petal Future Price
+Silver Micro Future Price
+Nickel Future Price
+Natural Gas Mini MCX Option Chain
+Copper MCX Option Chain
+NIFTY 50 Options
+HDFC Bank Options
+Wipro Options
+DLF Options
+REC Options
+Yes Bank Futures
+Zomato Futures
+Ashok Leyland Futures
+HDFC Bank Futures
+UPL Futures
+Adani Enterprises Futures
+Gold Future Price
+Natural Gas Future Price
+Zinc Future Price
+Gold MCX Option Chain
+Gold Mini MCX Option Chain
+Commodities Expiry Calendar
+Bse Sensex Options
+Tata Steel Options
+NTPC Options
+Bajaj Auto Options
+Indusind Bank Options
+Tata Motors Futures
+Infosys Futures
+Asian Paints Futures
+Lupin Futures
+Cipla Futures
+IDFC First Bank Futures
+Gold Mini Future Price
+Natural Gas Mini Future Price
+Copper Future Price
+Crude Oil MCX Option Chain
+Silver MCX Option Chain
+Finnifty Options
+Infosys Options
+Asian Paints Options
+Coal India Options
+Ashok Leyland Options
+Tata Steel Futures
+BSE Sensex Futures
+Wipro Futures
+DLF Futures
+Bajaj Finance Futures
+Piramal Enterprises Futures
+Gold Ten Future Price
+Silver Future Price
+Aluminium Future Price
+Crude Oil Mini MCX Option Chain
+Silver Mini MCX Option Chain
+Tata Motors Options
+ITC Options
+ICICI Bank Options
+Adani Enterprises Options
+NIFTY 50 Futures
+Coal India Futures
+Axis Bank Futures
+Vedanta Futures
+Reliance Industries Futures
+Hindustan Copper Futures
+Crude Oil Future Price
+Gold Guinea Future Price
+Silver Mini Future Price
+Electricity Future Price
+Natural Gas MCX Option Chain
+Zinc MCX Option Chain
+MF Screener
+Debt Mutual Funds
+Best Multicap Mutual funds
+Best Contra Mutual funds
+Best Conservative Hybrid Mutual funds
+SBI Contra Fund
+Nippon India Nifty 500 Momentum 50 Index Fund
+HDFC Balanced Advantage Fund
+Quant Mid Cap Fund
+Bank of India Small Cap Fund
+Quant Multi Asset Fund
+Nippon India
+TATA
+Bandhan
+Edelweiss
+HSBC
+Union
+Quantum
+Shriram
+Compare Mutual Funds
+Best Debt Mutual funds
+Best Large Cap Mutual funds
+Best Value Oriented Mutual funds
+Parag Parikh Flexi Cap Fund
+HDFC Mid Cap Opportunities Fund
+Motilal Oswal Nifty India Defence Index Fund
+ICICI Prudential India Opportunities Fund
+Kotak Small Cap Fund
+Canara Robeco Bluechip Equity Fund
+GrowwMF
+Motilal Oswal
+Aditya Birla
+Axis
+Bank of India
+Bajaj Finserv
+Helios
+ITI
+Trust
+MF Knowledge Centre
+Best Equity Mutual funds
+Best Small Cap Mutual funds
+Best Arbitrage Mutual funds
+Motilal Oswal Midcap Fund
+SBI Small Cap Fund
+HDFC Small Cap Fund
+Kotak Multicap Fund
+ICICI Prudential Infrastructure Fund
+Bandhan Nifty Alpha 50 Index Fund
+SBI
+Quant
+Mirae Asset
+DSP
+Baroda BNP Paribas
+Mahindra Manulife
+Sundaram
+Samco
+Taurus
+Best Hybrid Mutual funds
+Best ELSS Mutual funds
+Best Dividend Yield Mutual funds
+Nippon India Small Cap Fund
+HDFC Flexi Cap Fund
+Tata Small Cap Fund
+Tata Ethical Fund
+Mirae Asset ELSS Tax Saver Fund
+Quant Infrastructure Fund
+HDFC
+PPFAS
+UTI
+Kotak Mahindra
+Zerodha
+Invesco
+Navi
+PGIM
+Mutual Funds Categories
+Best MidCap Mutual funds
+Best Sectoral Mutual funds
+Best Aggressive Hybrid Mutual funds
+Quant Small Cap Fund
+SBI Magnum Children's Benefit Fund
+UTI Nifty 50 Index Fund
+JM Flexicap Fund
+HSBC Small Cap Fund
+Franklin India Multi Cap Fund
+ICICI Prudential
+LIC
+Canara Robeco
+Whiteoak
+Franklin Templeton
+360 One
+International
+Silver
+Midcap
+Liquid
+Debt
+Index
+Bank Nifty
+Nifty IT
+Commodity
+Gold
+Defence
+Groww Arbitrage Fund
+Groww ELSS Tax Saver Fund
+Groww Banking & Financial Services Fund
+Groww Gold ETF FOF
+Groww Gold ETF
+Groww Short Duration Fund
+Groww Aggressive Hybrid Fund
+Groww Nifty Smallcap 250 Index Fund
+Groww Multicap Fund
+Groww Nifty India Defence ETF
+Groww Liquid Fund
+Groww Dynamic Bond Fund
+Groww Nifty Non Cyclical Consumer Index Fund
+Groww Nifty India Railways PSU Index Fund
+Groww Nifty India Railways ETF
+Groww Large Cap Fund
+Groww Overnight Fund
+Groww Nifty EV & New Age Automotive ETF FoF
+Groww Nifty 200 ETF FoF
+Groww Value Fund
+Groww Nifty Total Market Index Fund
+Groww Nifty India Defence ETF FoF
+Groww Silver ETF
+RD Calculator
+HRA Calculator
+Home Loan EMI Calculator
+Lumpsum Calculator
+FD Calculator
+Salary Calculator
+ROI Calculator
+Stock Average Calculator
+EPF Calculator
+TDS Calculator
+MF Calculator
+SSY Calculator
+Income Tax Calculator
+EMI Calculator
+Step-Up SIP Calculator
+PPF Calculator
+GST Calculator
+Car Loan EMI Calculator
+What is IPO?
+How to Apply for an IPO
+Open IPOs
+What is Grey Market Premium?
+Upcoming IPOs
+Mainboard IPOs
+Closed IPOs
+SME IPOs
+IPO Subscription Status
+IPO Allotment Status
+NFO
+Minor Demat Account
+Invest in Gold
+Corporate Bonds
+Gold Rates
+Invest in Silver
+HUF Demat Account
+Silver Rates
+Sitemap
+Glossary
+NRI Demat Account
+Others:
+NSE
+MCX
+Terms and Conditions
+Policies and Procedures
+Regulatory & Other Info
+Privacy Policy
+Disclosure
+SMART ODR
+Download Forms
+Information Security Practices
+Investor Charter and Grievance
+Bug Bounty
+Groww Pay - Terms of use
+Groww Pay - Privacy policy
+Groww IFSC
+Others

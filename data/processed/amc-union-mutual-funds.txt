@@ -1,0 +1,794 @@
+Invest in Stocks
+Invest in stocks, ETFs, IPOs with fast orders. Track returns on your stock holdings and view real-time P&L on your positions.
+Intraday
+Monitor top intraday performers in real time
+ETF Screener
+Get the best of Mutual Funds and flexibility of Stocks
+Track upcoming and ongoing IPOs
+MTFs
+Buy now, pay later
+Stock Screener
+Filter based on RSI, PE ratio and more
+Stock Events
+Dividends, bonus, buybacks and more
+Demat Account
+Begin your stock market journey
+Share Market Today
+Live news updates from stock market
+Trade in Futures & Options
+Trade in F&O using the terminal. View charts, indicators, track your orders , P&L and watchlists in a single space
+Indices
+Track markets across the globe
+Terminal
+Track charts, orders, positions, watchlists in one place
+Option chain
+Analyse chains, view payoffs, create baskets
+Pledge
+Get extra balance for trading
+Commodities
+Trade in Crude Oil, Gold, Silver and more
+API trading
+Set up and execute trades through our API
+Invest in Mutual Funds
+Invest in direct mutual funds at zero charges via lump sump investments or SIPs
+Mutual Fund Houses
+Know about AMCs, funds, fund managers
+NFO’s
+Track all active NFOs in one place
+Mutual Funds by Groww
+Mutual funds by Groww designed for your investment goals
+Start SIP
+Build long-term wealth through disciplined monthly investing.
+Mutual Funds screener
+Filter funds based on risk, fund size and more
+Track Funds
+Import funds and track all investments in a single place
+Compare Funds
+More
+SIP calculator
+Estimate returns on a SIP
+Brokerage calculator
+Estimate charges for your trade/investment
+Margin calculator
+Estimate balance needed to buy/sell a stock
+SWP calculator
+Returns on your systematic withdrawal plan
+Pricing
+Brokerage and charges on Groww
+Blog
+Credit
+Loan against securities and Personal loan
+SWITCH TO DIRECT
+HELP
+0% COMMISSION ON GROWW
+AMC/Fund Houses
+SBI Mutual Fund
+DSP Mutual Fund
+Franklin Templeton Mutual Fund
+Mirae Asset Mutual Fund
+Tata Mutual Fund
+Edelweiss Mutual Fund
+Invesco Mutual Fund
+Sundaram Mutual Fund
+Canara Robeco Mutual Fund
+Motilal Oswal Mutual Fund
+HDFC Mutual Fund
+LIC Mutual Fund
+HSBC Mutual Fund
+PPFAS Mutual Fund
+Baroda BNP Paribas Mutual Fund
+Union Mutual Fund
+ICICI Prudential Mutual Fund
+JM Financial Mutual Fund
+Quantum Mutual Fund
+Navi Mutual Fund
+Taurus Mutual Fund
+Shriram Mutual Fund
+Groww Mutual Fund
+Kotak Mahindra Mutual Fund
+Zerodha CASE Mutual Fund
+Nippon India Mutual Fund
+Aditya Birla Sun Life Mutual Fund
+Bandhan Mutual Fund
+WhiteOak Capital Mutual Fund
+Bajaj Finserv Mutual Fund
+Mahindra Manulife Mutual Fund
+JioBlackRock Mutual Fund
+Quant Mutual Fund
+PGIM India Mutual Fund
+Helios Mutual Fund
+Abakkus Mutual Fund
+ITI Mutual Fund
+TRUST Mutual Fund
+NJ Mutual Fund
+360 ONE Mutual Fund
+Bank of India Mutual Fund
+Samco Mutual Fund
+The Wealth Company Mutual Fund
+Unifi Mutual Fund
+Axis Mutual Fund
+Capitalmind Mutual Fund
+ASK Mutual Fund
+AlphaGrep Mutual Fund
+Choice Mutual Fund
+Monarch Mutual Fund
+Carnelian Mutual Fund
+Lakshya Mutual Fund
+Nuvama Mutual Fund
+UTI Mutual Fund
+Fund Categories
+Debt
+Banking and PSU
+Floater
+Gilt with 10 year Constant Duration
+Long Duration
+Medium to Long Duration
+Money Market
+Overnight
+Short Duration
+Target Maturity
+Corporate Bond
+Low Duration
+Medium Duration
+Dynamic Bond
+Gilt
+Credit Risk
+Liquid
+Ultra Short Duration
+Gold
+Silver
+Hybrid
+Balanced Hybrid
+Best Dynamic Asset Allocation
+Equity Savings
+Multi Asset Allocation
+Aggressive Hybrid
+Conservative Hybrid
+Arbitrage
+Equity
+Multi Cap
+Flexi Cap
+International
+Large & MidCap
+Thematic
+Large Cap
+Mid Cap
+Small Cap
+ELSS
+Dividend Yield
+Sectoral
+Contra
+Value Oriented
+Others
+Infrastructure
+PSU
+Energy
+Consumption
+Banking
+Technology
+Risk
+High
+Moderate
+Low
+Duration
+Medium
+Long
+AUM
+₹27,961.46Cr
+No of Schemes
+AMC Age
+16 years
+Union Mutual Fund, the investment wing of Union Bank of India, is one of the key drivers of the asset management sector in India for over a decade. The vision of the company is to provide opportunities to investors so that they can achieve sustainable prosperity by investing responsibly in the capital markets.
+The AMC was set up on December 30, 2009, with the aim to formulate a robust asset management portfolio in India. They already had access to the extensive client base of Union Bank of India, which they capitalised on extensively.
+The AMC was set up in collaboration with KBC Asset Management NV, a Belgium-based AMC. It was initially known as
+Union KBC Mutual Fund
+. Union Bank always held the majority stake in the company while KBC controlled a 49% share.
+The partnership ended in 2016 when KBC pulled out of the agreement and Union Bank of India purchased their shares, making Union Mutual Fund their wholly owned subsidy.
+Subsequently, in 2017, Dai-ichi Life, a major financial services company from Japan, acquired 39.62% stake at the AMC. Although no changes have been made to the existing structure of the AMC, Dai-ichi would appoint one nominee to its Board of Directors.
+About Sponsors
+Currently, Union Mutual Fund is jointly sponsored by the Union Bank of India and Dai-ichi Life.
+Union Bank of India
+Union Bank of India (UBI) is one of the most significant government-owned banks in the country, which will complete a hundred years of existence in 2019. It was inaugurated by none other than Mahatma Gandhi on November 11, 1919. Even before Indian independence, UBI was a significant financial institution in the country entirely run by Indians. At the time of Independence, it had four offices.
+UBI grew in leaps and bounds after Independence. It was nationalised in 1969 under the Indira Gandhi regime. At the time, they had 240 branches spread across the country.
+UBI went on an acquisition spree post its nationalisation. They acquired Belgaum Bank in 1975, Miraj State Bank in 1985 and Sikkim Bank in 1999, after a request from Reserve bank of India.
+They also kept expanding their operations and even went international in 2007 when they opened a branch office in Abu Dhabi. Currently, it has branches at three other international locations, Sydney, Antwerp and Hong Kong.
+Dai-ichi Life
+Dai-ichi Life is one of the top three insurance companies in Japan, with interests in several other financial services. The company was founded in 1902 and has emerged as one of the largest companies in Japan, with estimated total assets of over $347 billion.
+They have substantial shares at several companies including the Tokyu Corporation and Union KBC Mutual Funds.
+List of Union Mutual Fund in India
+Fund Name
+Category
+NAV
+Expense Ratio
+1Y Returns
+3Y Returns
+5Y Returns
+7Y Returns
+10Y Returns
+Rating
+Fund Size (in Cr)
+Exit Load
+Union Small Cap Fund
+Very High
+69.61
+1.0
+31.4%
+15.4%
+18.1%
+25.2%
+18.9%
+₹2,896
+Exit load of 1%, if redeemed within 15 days.
+Union Multicap Fund
+19.37
+1.32
+16.4%
+13.8%
+₹1,675
+Exit load of 1%, if redeemed within 15 days
+Union Innovation & Opportunities Fund
+17.97
+0.93
+24.0%
+19.3%
+₹1,425
+Exit load of 1%, if redeemed within 1 year.
+Union Midcap Fund
+58.33
+1.07
+12.7%
+14.4%
+15.5%
+₹2,036
+Union Active Momentum Fund
+10.60
+2.59
+26.0%
+₹568
+1% for redemption within 1 Year
+Union Liquid Fund
+2,785.79
+0.07
+6.6%
+6.9%
+6.5%
+5.8%
+5.7%
+₹6,631
+Exit load of 0.0070% if redeemed within 1 day, 0.0065% if redeemed within 2 days, 0.0060% if redeemed within 3 days, 0.0055% if redeemed within 4 days, 0.0050% if redeemed within 5 days, 0.0045% if redeemed within 6 days.
+See more
+Union Flexi Cap Fund
+63.73
+1.41
+10.8%
+10.7%
+12.2%
+16.6%
+15.2%
+₹2,575
+Union Money Market Fund
+1,392.12
+0.17
+6.8%
+7.2%
+₹860
+Union Large & Midcap Fund
+31.27
+12.8%
+12.1%
+17.6%
+₹1,066
+Union Children's Fund
+13.61
+1.35
+5.3%
+₹99
+Union Diversified Equity All Cap Active FoF Fund
+11.42
+0.66
+16.5%
+₹199
+Union Multi Asset Allocation Fund
+12.58
+1.28
+₹1,018
+Union Retirement Fund
+18.13
+1.27
+9.0%
+11.3%
+₹225
+Union Arthaya Equity Long Short Fund
+10.63
+₹149
+Union ELSS Tax Saver Fund
+75.90
+1.65
+6.0%
+9.4%
+11.7%
+16.1%
+14.3%
+₹877
+View All
+Returns calculator
+Select a Fund
+Union Small Cap Fund Direct Growth
+Union Multicap Fund Direct Growth
+Union Innovation & Opportunities Fund Direct Growth
+Union Midcap Fund Direct Growth
+Union Active Momentum Fund Direct Growth
+Union Liquid Fund Direct Growth
+Union Flexi Cap Fund Direct Growth
+Union Money Market Fund Direct Growth
+Union Large & Midcap Fund Direct Growth
+Union Children's Fund Direct Growth
+Union Diversified Equity All Cap Active FoF Direct Growth
+Union Multi Asset Allocation Fund Direct Growth
+Union Retirement Fund Direct Growth
+Union Arthaya Equity Long Short Fund Direct Growth
+Union ELSS Tax Saver Fund Direct Growth
+No Data Available
+Key information
+about Union Mutual Fund
+Mutual fund name
+Asset management company name
+AMC Setup Date
+23 Mar 2011
+AMC Incorporation Date
+30 Dec 2009
+Sponsor name
+Union Bank of India & Dai-ichi Life Holdings
+Inc.
+Trustee organisation
+Union Trustee Company Pvt.Ltd.
+Chairman
+Rajkiran Rai G.
+G. Pradeepkumar
+CEO
+Rajkamal Tiwari(Chief Executive Officer)
+CIO
+Harshad Patwardhan(Chief Investment Officer)
+Compliance Officer
+Padmaja Shirke
+Investor Service Officer
+Joseph Idichandy
+Total AUM (as of end of last quarter)
+Address
+Unit 503, 5th Floor,Leela Business Park, Andheri Kurla Road,Andheri (East) Mumbai 400059
+Why invest with
+Groww
+— Registered with
+SEBI, AMFI
+BSE
+— Paperless sign up on web & app
+— Expert recommendations
+— ZERO fees !
+How can you invest in Union Mutual Funds?
+Investing in Union KBC Mutual Funds is an online procedure, which makes it completely transparent and hassle-free. There is no place for ambiguity in the process, which ensures that your transactions are secure.
+To invest in Union KBC Mutual Fund online, follow the steps mentioned below.
+Step 1: Go to the Groww website and register your account there. If you are an existing user, you just need to log in.
+Step 2: Submit your KYC documents to prove your identity. Government-issued documents such as Voter ID card, Passport, Driving License, Aadhaar, etc. are all valid KYC documents.
+Step 3: Upload supporting documents for your proof of address. Apart from your KYC documents, you can also use your Ration card and utility bills such as electricity or telephone bill for the purpose.
+Step 4: From the choice of available options, choose whether you want to make a short term, midterm or long term investment.
+Step 5: Select the amount of risk you are comfortable with. It can be low, medium or high.
+Step 6: From the list of available choices, make a suitable investment after thoroughly tallying the funds against your requirements.
+Step 7: Click on ‘Start SIP’ or ‘Invest One Time’ as per your preference. The first option will open a SIP portfolio in your name, while the latter allows you to make a one-time investment.
+Done correctly, this entire procedure should take no more than a few minutes of your time. It’s a straightforward process, and the result is instantaneous. Once you have made the investment, it shall reflect on your Groww account in the next 3 to 4 business days.
+Let's have a closer look
+Now let us jump and check about these top
+mutual fund schemes.
+Fund Performance:
+The fund's annualized returns for the past 3 years & 5 years has been around 15.39% & 18.06%. The Union Small Cap Fund comes under the Equity category of Union Mutual Funds.
+Minimum Investment Amount:
+Lump sum minimum amount for Union Small Cap Fund is ₹1,000 and for SIP, it is ₹500.
+Min Investment Amt
+₹1,000
+₹2,896Cr
+The Union Multicap Fund comes under the Equity category of Union Mutual Funds.
+Lump sum minimum amount for Union Multicap Fund is ₹1,000 and for SIP, it is ₹500.
+₹1,675Cr
+The Union Innovation & Opportunities Fund comes under the Equity category of Union Mutual Funds.
+Lump sum minimum amount for Union Innovation & Opportunities Fund is ₹1,000 and for SIP, it is ₹500.
+₹1,425Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 14.44% & 15.52%. The Union Midcap Fund comes under the Equity category of Union Mutual Funds.
+Lump sum minimum amount for Union Midcap Fund is ₹1,000 and for SIP, it is ₹500.
+₹2,036Cr
+The Union Active Momentum Fund comes under the Equity category of Union Mutual Funds.
+Lump sum minimum amount for Union Active Momentum Fund is ₹1,000 and for SIP, it is ₹500.
+₹568Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 6.92% & 6.53%. The Union Liquid Fund comes under the Debt category of Union Mutual Funds.
+Lump sum minimum amount for Union Liquid Fund is ₹5,000 and for SIP, it is ₹500.
+₹5,000
+₹6,631Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 10.72% & 12.19%. The Union Flexi Cap Fund comes under the Equity category of Union Mutual Funds.
+Lump sum minimum amount for Union Flexi Cap Fund is ₹1,000 and for SIP, it is ₹500.
+₹2,575Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 7.17% & 6.62%. The Union Money Market Fund comes under the Debt category of Union Mutual Funds.
+Lump sum minimum amount for Union Money Market Fund is ₹5,000 and for SIP, it is ₹500.
+₹860Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 12.1% & 12.67%. The Union Large & Midcap Fund comes under the Equity category of Union Mutual Funds.
+Lump sum minimum amount for Union Large & Midcap Fund is ₹1,000 and for SIP, it is ₹500.
+₹1,066Cr
+The Union Children's Fund comes under the Equity category of Union Mutual Funds.
+Lump sum minimum amount for Union Children's Fund is ₹1,000 and for SIP, it is ₹500.
+₹99Cr
+The Union Diversified Equity All Cap Active FoF Fund comes under the Equity category of Union Mutual Funds.
+Lump sum minimum amount for Union Diversified Equity All Cap Active FoF Fund is ₹1,000 and for SIP, it is ₹500.
+₹199Cr
+The Union Multi Asset Allocation Fund comes under the Hybrid category of Union Mutual Funds.
+Lump sum minimum amount for Union Multi Asset Allocation Fund is ₹1,000 and for SIP, it is ₹500.
+₹1,018Cr
+The Union Retirement Fund comes under the Equity category of Union Mutual Funds.
+Lump sum minimum amount for Union Retirement Fund is ₹1,000 and for SIP, it is ₹500.
+₹225Cr
+The Union Arthaya Equity Long Short Fund comes under the Equity category of Union Mutual Funds.
+Lump sum minimum amount for Union Arthaya Equity Long Short Fund is ₹10,00,000 and for SIP, it is ₹10,000.
+₹10,00,000
+₹149Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 9.39% & 11.72%. The Union ELSS Tax Saver Fund comes under the Equity category of Union Mutual Funds.
+Lump sum minimum amount for Union ELSS Tax Saver Fund is ₹500 and for SIP, it is ₹500.
+₹500
+₹877Cr
+View Mutual Funds from Other AMCs
+SEE ALL
+Explore all Mutual Funds on Groww
+AMC
+Vaishnavi Tech Park, South Tower, 3rd Floor
+Sarjapur Main Road, Bellandur, Bengaluru – 560103
+Karnataka
+Contact Us
+Download the App
+About Us
+Media & Press
+Careers
+Help & Support
+Trust & Safety
+Investor Relations
+PRODUCTS
+MTF
+ETF
+Groww Terminal
+915 Terminal
+Stock Screens
+Algo Trading
+Groww Charts
+Groww Digest
+Groww AMC
+PMS
+Bonds
+© 2016-
+2026
+Groww. All rights reserved.
+Version:
+8.3.2
+Share Market
+Funds By Groww
+Calculators
+Miscellaneous
+Top Gainers Stocks
+52 Weeks High Stocks
+Tata Motors
+NHPC
+ITC
+Wipro
+NTPC
+Top Losers Stocks
+52 Weeks Low Stocks
+IREDA
+State Bank of India
+Adani Power
+CDSL
+Cochin Shipyard
+SJVN
+Most Traded Stocks
+Stocks Market Calender
+Tata Steel
+Tata Power
+Bharat Heavy Electricals
+Indian Oil Corporation
+HUDCO
+SAIL
+Stocks Feed
+Suzlon Energy
+Zomato (Eternal)
+Yes Bank
+Infosys
+NBCC
+IRCTC
+Share Market Live Update
+FII DII Activity
+IRFC
+Bharat Electronics
+HDFC Bank
+Vedanta
+Reliance Power
+Jaiprakash Power Ventures
+Stocks Sectors
+NIFTY 50
+NIFTY Midcap 100
+NIFTY 100
+US Tech 100
+NIFTY Realty
+Nikkei index
+SENSEX
+NIFTY Smallcap 100
+NIFTY Auto
+Dow Jones Futures
+NIFTY PSU Bank
+NIFTY FMCG
+NIFTY BANK
+NIFTY MIDCAP 150
+KOSPI Index
+Dow Jones Index
+Gift Nifty
+BSE BANKEX
+India VIX
+NIFTY Pharma
+HANG SENG Index
+BSE 100
+FTSE 100 Index
+S&P 500
+NIFTY NEXT 50
+NIFTY Metal
+DAX Index
+NIFTY Fin Service
+CAC Index
+Nifty Pvt Bank
+NIFTY Bank Options
+SBI Options
+Bajaj Finance Options
+Axis Bank Options
+Hindustan Unilever Options
+NIFTY Bank Futures
+Finnifty Futures
+ITC Futures
+ICICI Bank Futures
+Biocon Futures
+Indusind Bank Futures
+Crude Oil Mini Future Price
+Gold Petal Future Price
+Silver Micro Future Price
+Nickel Future Price
+Natural Gas Mini MCX Option Chain
+Copper MCX Option Chain
+NIFTY 50 Options
+HDFC Bank Options
+Wipro Options
+DLF Options
+REC Options
+Yes Bank Futures
+Zomato Futures
+Ashok Leyland Futures
+HDFC Bank Futures
+UPL Futures
+Adani Enterprises Futures
+Gold Future Price
+Natural Gas Future Price
+Zinc Future Price
+Gold MCX Option Chain
+Gold Mini MCX Option Chain
+Commodities Expiry Calendar
+Bse Sensex Options
+Tata Steel Options
+NTPC Options
+Bajaj Auto Options
+Indusind Bank Options
+Tata Motors Futures
+Infosys Futures
+Asian Paints Futures
+Lupin Futures
+Cipla Futures
+IDFC First Bank Futures
+Gold Mini Future Price
+Natural Gas Mini Future Price
+Copper Future Price
+Crude Oil MCX Option Chain
+Silver MCX Option Chain
+Finnifty Options
+Infosys Options
+Asian Paints Options
+Coal India Options
+Ashok Leyland Options
+Tata Steel Futures
+BSE Sensex Futures
+Wipro Futures
+DLF Futures
+Bajaj Finance Futures
+Piramal Enterprises Futures
+Gold Ten Future Price
+Silver Future Price
+Aluminium Future Price
+Crude Oil Mini MCX Option Chain
+Silver Mini MCX Option Chain
+Tata Motors Options
+ITC Options
+ICICI Bank Options
+Adani Enterprises Options
+NIFTY 50 Futures
+Coal India Futures
+Axis Bank Futures
+Vedanta Futures
+Reliance Industries Futures
+Hindustan Copper Futures
+Crude Oil Future Price
+Gold Guinea Future Price
+Silver Mini Future Price
+Electricity Future Price
+Natural Gas MCX Option Chain
+Zinc MCX Option Chain
+MF Screener
+Debt Mutual Funds
+Best Multicap Mutual funds
+Best Contra Mutual funds
+Best Conservative Hybrid Mutual funds
+SBI Contra Fund
+Nippon India Nifty 500 Momentum 50 Index Fund
+HDFC Balanced Advantage Fund
+Quant Mid Cap Fund
+Bank of India Small Cap Fund
+Quant Multi Asset Fund
+Nippon India
+TATA
+Bandhan
+Edelweiss
+HSBC
+Union
+Quantum
+Shriram
+Compare Mutual Funds
+Best Debt Mutual funds
+Best Large Cap Mutual funds
+Best Value Oriented Mutual funds
+Parag Parikh Flexi Cap Fund
+HDFC Mid Cap Opportunities Fund
+Motilal Oswal Nifty India Defence Index Fund
+ICICI Prudential India Opportunities Fund
+Kotak Small Cap Fund
+Canara Robeco Bluechip Equity Fund
+GrowwMF
+Motilal Oswal
+Aditya Birla
+Axis
+Bank of India
+Bajaj Finserv
+Helios
+ITI
+Trust
+MF Knowledge Centre
+Best Equity Mutual funds
+Best Small Cap Mutual funds
+Best Arbitrage Mutual funds
+Motilal Oswal Midcap Fund
+SBI Small Cap Fund
+HDFC Small Cap Fund
+Kotak Multicap Fund
+ICICI Prudential Infrastructure Fund
+Bandhan Nifty Alpha 50 Index Fund
+SBI
+Quant
+Mirae Asset
+DSP
+Baroda BNP Paribas
+Mahindra Manulife
+Sundaram
+Samco
+Taurus
+Best Hybrid Mutual funds
+Best ELSS Mutual funds
+Best Dividend Yield Mutual funds
+Nippon India Small Cap Fund
+HDFC Flexi Cap Fund
+Tata Small Cap Fund
+Tata Ethical Fund
+Mirae Asset ELSS Tax Saver Fund
+Quant Infrastructure Fund
+HDFC
+PPFAS
+UTI
+Kotak Mahindra
+Zerodha
+Invesco
+Navi
+PGIM
+Mutual Funds Categories
+Best MidCap Mutual funds
+Best Sectoral Mutual funds
+Best Aggressive Hybrid Mutual funds
+Quant Small Cap Fund
+SBI Magnum Children's Benefit Fund
+UTI Nifty 50 Index Fund
+JM Flexicap Fund
+HSBC Small Cap Fund
+Franklin India Multi Cap Fund
+ICICI Prudential
+LIC
+Canara Robeco
+Whiteoak
+Franklin Templeton
+360 One
+Midcap
+Index
+Bank Nifty
+Nifty IT
+Commodity
+Healthcare
+Defence
+Groww Arbitrage Fund
+Groww ELSS Tax Saver Fund
+Groww Banking & Financial Services Fund
+Groww Gold ETF FOF
+Groww Gold ETF
+Groww Short Duration Fund
+Groww Aggressive Hybrid Fund
+Groww Nifty Smallcap 250 Index Fund
+Groww Multicap Fund
+Groww Nifty India Defence ETF
+Groww Liquid Fund
+Groww Dynamic Bond Fund
+Groww Nifty Non Cyclical Consumer Index Fund
+Groww Nifty India Railways PSU Index Fund
+Groww Nifty India Railways ETF
+Groww Large Cap Fund
+Groww Overnight Fund
+Groww Nifty EV & New Age Automotive ETF FoF
+Groww Nifty 200 ETF FoF
+Groww Value Fund
+Groww Nifty Total Market Index Fund
+Groww Nifty India Defence ETF FoF
+Groww Silver ETF
+RD Calculator
+HRA Calculator
+Home Loan EMI Calculator
+Lumpsum Calculator
+FD Calculator
+Salary Calculator
+ROI Calculator
+Stock Average Calculator
+EPF Calculator
+TDS Calculator
+MF Calculator
+SSY Calculator
+Income Tax Calculator
+EMI Calculator
+Step-Up SIP Calculator
+PPF Calculator
+GST Calculator
+Car Loan EMI Calculator
+What is IPO?
+How to Apply for an IPO
+Open IPOs
+What is Grey Market Premium?
+Upcoming IPOs
+Mainboard IPOs
+Closed IPOs
+SME IPOs
+IPO Subscription Status
+IPO Allotment Status
+NFO
+Minor Demat Account
+Invest in Gold
+Corporate Bonds
+Gold Rates
+Invest in Silver
+HUF Demat Account
+Silver Rates
+Sitemap
+Glossary
+NRI Demat Account
+Others:
+NSE
+MCX
+Terms and Conditions
+Policies and Procedures
+Regulatory & Other Info
+Privacy Policy
+Disclosure
+SMART ODR
+Download Forms
+Information Security Practices
+Investor Charter and Grievance
+Bug Bounty
+Groww Pay - Terms of use
+Groww Pay - Privacy policy
+Groww IFSC

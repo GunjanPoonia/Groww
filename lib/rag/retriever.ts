@@ -1,7 +1,7 @@
 import { embedQuery } from "../embeddings/client";
 import { config } from "../config";
 import { logEvent } from "../logger";
-import { canonicalUrl, sources } from "../sources";
+import { canonicalUrl, sources, type SourceConfig } from "../sources";
 import { keywordScore } from "./scoring";
 import type { RetrievedChunk, RetrievalResult, SourceCitation } from "./types";
 import { queryChunks } from "../vector/chroma";
@@ -9,6 +9,25 @@ import { queryChunks } from "../vector/chroma";
 const ignoredTitleWords = new Set([
   "fund", "direct", "growth", "plan", "hdfc", "mutual", "scheme", "overview", "the",
 ]);
+
+function normalizeMatchText(value: string): string {
+  return value
+    .toLowerCase()
+    .replace(/[^a-z0-9\s]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function exactSourceFromQuestion(question: string): SourceConfig | null {
+  const normalizedQuestion = ` ${normalizeMatchText(question)} `;
+  return (
+    sources
+      .filter((source) => source.category === "scheme" && source.enabled)
+      .map((source) => ({ source, title: normalizeMatchText(source.title) }))
+      .filter(({ title }) => title.length > 0 && normalizedQuestion.includes(` ${title} `))
+      .sort((a, b) => b.title.length - a.title.length)[0]?.source ?? null
+  );
+}
 
 function schemeMatchScore(question: string, title: string): number {
   const lowerQuestion = question.toLowerCase();
@@ -20,7 +39,17 @@ function schemeMatchScore(question: string, title: string): number {
     .reduce((score, word) => score + (lowerQuestion.includes(word) ? 1 : 0), 0);
 }
 
-function preferNamedScheme(question: string, chunks: RetrievedChunk[]): RetrievedChunk[] {
+function preferNamedScheme(
+  question: string,
+  chunks: RetrievedChunk[],
+  exactSource: SourceConfig | null,
+): RetrievedChunk[] {
+  if (exactSource) {
+    const targetUrl = canonicalUrl(exactSource.url);
+    const preferred = chunks.filter((chunk) => canonicalUrl(chunk.url) === targetUrl);
+    if (preferred.length > 0) return preferred;
+  }
+
   const scores = sources.map((source) => ({
     url: canonicalUrl(source.url),
     score: schemeMatchScore(question, source.title),
@@ -47,8 +76,26 @@ function rerankByQuestion(question: string, chunks: RetrievedChunk[]): Retrieved
 
 export async function retrieve(question: string): Promise<RetrievalResult> {
   const embedding = await embedQuery(question);
-  const allChunks = await queryChunks(embedding);
-  const chunks = preferNamedScheme(question, rerankByQuestion(question, allChunks));
+  const exactSource = exactSourceFromQuestion(question);
+  let allChunks: RetrievedChunk[] = [];
+
+  if (exactSource) {
+    try {
+      allChunks = await queryChunks(embedding, { doc_id: exactSource.id });
+    } catch (error) {
+      logEvent("retrieval", {
+        event: "filtered_query_failed",
+        docId: exactSource.id,
+        message: error instanceof Error ? error.message : String(error),
+      });
+    }
+  }
+
+  if (allChunks.length === 0) {
+    allChunks = await queryChunks(embedding);
+  }
+
+  const chunks = preferNamedScheme(question, rerankByQuestion(question, allChunks), exactSource);
 
   let selectedSource: SourceCitation | null = null;
   let selectedChunks: RetrievedChunk[] = [];

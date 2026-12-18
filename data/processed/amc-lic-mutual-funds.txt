@@ -1,0 +1,797 @@
+Invest in Stocks
+Invest in stocks, ETFs, IPOs with fast orders. Track returns on your stock holdings and view real-time P&L on your positions.
+Intraday
+Monitor top intraday performers in real time
+ETF Screener
+Get the best of Mutual Funds and flexibility of Stocks
+Track upcoming and ongoing IPOs
+MTFs
+Buy now, pay later
+Stock Screener
+Filter based on RSI, PE ratio and more
+Stock Events
+Dividends, bonus, buybacks and more
+Demat Account
+Begin your stock market journey
+Share Market Today
+Live news updates from stock market
+Trade in Futures & Options
+Trade in F&O using the terminal. View charts, indicators, track your orders , P&L and watchlists in a single space
+Indices
+Track markets across the globe
+Terminal
+Track charts, orders, positions, watchlists in one place
+Option chain
+Analyse chains, view payoffs, create baskets
+Pledge
+Get extra balance for trading
+Commodities
+Trade in Crude Oil, Gold, Silver and more
+API trading
+Set up and execute trades through our API
+Invest in Mutual Funds
+Invest in direct mutual funds at zero charges via lump sump investments or SIPs
+Mutual Fund Houses
+Know about AMCs, funds, fund managers
+NFO’s
+Track all active NFOs in one place
+Mutual Funds by Groww
+Mutual funds by Groww designed for your investment goals
+Start SIP
+Build long-term wealth through disciplined monthly investing.
+Mutual Funds screener
+Filter funds based on risk, fund size and more
+Track Funds
+Import funds and track all investments in a single place
+Compare Funds
+More
+SIP calculator
+Estimate returns on a SIP
+Brokerage calculator
+Estimate charges for your trade/investment
+Margin calculator
+Estimate balance needed to buy/sell a stock
+SWP calculator
+Returns on your systematic withdrawal plan
+Pricing
+Brokerage and charges on Groww
+Blog
+Credit
+Loan against securities and Personal loan
+SWITCH TO DIRECT
+HELP
+0% COMMISSION ON GROWW
+AMC/Fund Houses
+SBI Mutual Fund
+DSP Mutual Fund
+Franklin Templeton Mutual Fund
+Mirae Asset Mutual Fund
+Tata Mutual Fund
+Edelweiss Mutual Fund
+Invesco Mutual Fund
+Sundaram Mutual Fund
+Canara Robeco Mutual Fund
+Motilal Oswal Mutual Fund
+HDFC Mutual Fund
+LIC Mutual Fund
+HSBC Mutual Fund
+PPFAS Mutual Fund
+Baroda BNP Paribas Mutual Fund
+Union Mutual Fund
+ICICI Prudential Mutual Fund
+JM Financial Mutual Fund
+Quantum Mutual Fund
+Navi Mutual Fund
+Taurus Mutual Fund
+Shriram Mutual Fund
+Groww Mutual Fund
+Kotak Mahindra Mutual Fund
+Zerodha CASE Mutual Fund
+Nippon India Mutual Fund
+Aditya Birla Sun Life Mutual Fund
+Bandhan Mutual Fund
+WhiteOak Capital Mutual Fund
+Bajaj Finserv Mutual Fund
+Mahindra Manulife Mutual Fund
+JioBlackRock Mutual Fund
+Quant Mutual Fund
+PGIM India Mutual Fund
+Helios Mutual Fund
+Abakkus Mutual Fund
+ITI Mutual Fund
+TRUST Mutual Fund
+NJ Mutual Fund
+360 ONE Mutual Fund
+Bank of India Mutual Fund
+Samco Mutual Fund
+The Wealth Company Mutual Fund
+Unifi Mutual Fund
+Axis Mutual Fund
+Capitalmind Mutual Fund
+ASK Mutual Fund
+AlphaGrep Mutual Fund
+Choice Mutual Fund
+Monarch Mutual Fund
+Carnelian Mutual Fund
+Lakshya Mutual Fund
+Nuvama Mutual Fund
+UTI Mutual Fund
+Fund Categories
+Debt
+Banking and PSU
+Floater
+Gilt with 10 year Constant Duration
+Long Duration
+Medium to Long Duration
+Money Market
+Overnight
+Short Duration
+Target Maturity
+Corporate Bond
+Low Duration
+Medium Duration
+Dynamic Bond
+Gilt
+Credit Risk
+Liquid
+Ultra Short Duration
+Gold
+Silver
+Hybrid
+Balanced Hybrid
+Best Dynamic Asset Allocation
+Equity Savings
+Multi Asset Allocation
+Aggressive Hybrid
+Conservative Hybrid
+Arbitrage
+Equity
+Multi Cap
+Flexi Cap
+International
+Large & MidCap
+Thematic
+Large Cap
+Mid Cap
+Small Cap
+ELSS
+Dividend Yield
+Sectoral
+Contra
+Value Oriented
+Others
+Infrastructure
+PSU
+Energy
+Consumption
+Banking
+Technology
+Risk
+High
+Moderate
+Low
+Duration
+Medium
+Long
+AUM
+₹48,367.54Cr
+No of Schemes
+AMC Age
+32 years
+One of the most recognised and trusted players in the asset management market,
+is an associate company of Life Insurance Corporation of India. The AMC was established on April 1989 and had maintained an above average CRISIL rating and high investor affiliation for the past 30 years.
+List of LIC Mutual Fund in India
+Fund Name
+Category
+NAV
+Expense Ratio
+1Y Returns
+3Y Returns
+5Y Returns
+7Y Returns
+10Y Returns
+Rating
+Fund Size (in Cr)
+Exit Load
+LIC MF Infrastructure Fund
+Very High
+64.13
+1.24
+15.0%
+19.3%
+21.9%
+21.7%
+18.8%
+₹1,197
+Exit Load for units in excess of 12% of the investment,1% will be charged for redemption within 90 days.
+See more
+LIC MF Healthcare Fund
+42.07
+1.45
+32.8%
+24.3%
+17.4%
+₹106
+Exit Load for units in excess of 12% of the investment,1% will be charged for redemption within 90 days.
+LIC MF Small Cap Fund
+40.38
+1.36
+24.7%
+15.4%
+16.9%
+23.2%
+₹887
+Exit Load for units in excess of 12% of the investment,1% will be charged for redemption within 12 months.
+LIC MF Liquid Fund
+5,242.08
+0.13
+6.6%
+6.9%
+6.5%
+5.8%
+6.1%
+₹14,115
+Exit load of 0.0070% if redeemed within 1 day, 0.0065% if redeemed within 2 days, 0.0060% if redeemed within 3 days, 0.0055% if redeemed within 4 days, 0.0050% if redeemed within 5 days, 0.0045% if redeemed within 6 days.
+LIC MF Multi Cap Fund
+20.54
+0.88
+14.0%
+16.0%
+₹2,420
+Exit Load for units in excess of 12% of the investment,1% will be charged for redemption within 12 months.
+LIC MF Nifty Next 50 Index Fund
+59.84
+0.35
+7.9%
+12.5%
+12.6%
+13.4%
+₹117
+LIC MF Children's Fund
+38.79
+2.13
+7.2%
+8.7%
+10.2%
+9.1%
+₹16
+LIC MF Dividend Yield Fund
+36.79
+1.02
+10.1%
+14.9%
+15.8%
+18.9%
+₹783
+Exit Load for units in excess of 12% of the investment,1% will be charged for redemption within 12 months.
+LIC MF Manufacturing Fund
+11.99
+1.48
+19.1%
+₹767
+Exit Load for units in excess of 12% of the investment,1% will be charged for redemption within 90 days.
+LIC MF Value Fund
+32.45
+1.81
+23.9%
+₹425
+Exit Load for units in excess of 12% of the investment,1% will be charged for redemption within 12 months.
+LIC MF Technology Fund
+11.87
+1.07
+₹102
+Exit Load for units in excess of 12% of the investment,1% will be charged for redemption within 90 days.
+LIC MF Flexi Cap Fund
+125.10
+1.69
+13.0%
+11.3%
+12.0%
+14.2%
+₹1,125
+Exit Load for units in excess of 12% of the investment,1% will be charged for redemption within 3 months.
+LIC MF Large & Mid Cap Fund
+46.67
+1.31
+5.1%
+11.0%
+12.1%
+15.3%
+₹3,155
+Exit Load for units in excess of 12% of the investment,1% will be charged for redemption within 3 months.
+LIC MF Nifty 50 Index Fund
+153.74
+0.56
+-0.1%
+9.4%
+12.9%
+₹399
+Exit load of 0.25%, if redeemed within 7 days.
+LIC MF Multi Asset Allocation Fund
+12.47
+2.6%
+₹972
+Exit Load for units in excess of 12% of the investment,1% will be charged for redemption within 3 months.
+View All
+Returns calculator
+Select a Fund
+LIC MF Infrastructure Fund Direct Growth
+LIC MF Healthcare Fund Direct Growth
+LIC MF Small Cap Fund Direct Growth
+LIC MF Liquid Fund Direct Growth
+LIC MF Multi Cap Fund Direct Growth
+LIC MF Nifty Next 50 Index Fund Direct Growth
+LIC MF Children's Fund Direct Growth
+LIC MF Dividend Yield Fund Direct Growth
+LIC MF Manufacturing Fund Direct Growth
+LIC MF Value Fund Direct Growth
+LIC MF Technology Fund Direct Growth
+LIC MF Flexi Cap Fund Direct Growth
+LIC MF Large & Mid Cap Fund Direct Growth
+LIC MF Nifty 50 Index Fund Direct Growth
+LIC MF Multi Asset Allocation Fund Direct Growth
+No Data Available
+Key information
+about LIC Mutual Fund
+Mutual fund name
+Asset management company name
+AMC Setup Date
+20 Apr 1989
+AMC Incorporation Date
+20 Apr 1994
+Sponsor name
+Life Insurance Corporation of India
+Trustee organisation
+LIC Mutual Fund Trustee Company Pvt. Ltd.
+Chairman
+Mr. V. K. Chopra
+Shri Raj Kumar
+CEO
+Ravi Kumar Jha(Chief Executive Officer)
+CIO
+Marzban Irani(Chief Investment Officer-Debt)
+Compliance Officer
+Mr. Mayank Arora
+Investor Service Officer
+Mrs. Sonali Pandit
+Total AUM (as of end of last quarter)
+Address
+Industrial Assurance BuildingGround Floor, Opp. Churchgate Station Mumbai 400020
+Why invest with
+Groww
+— Registered with
+SEBI, AMFI
+BSE
+— Paperless sign up on web & app
+— Expert recommendations
+— ZERO fees !
+How can you invest in LIC Mutual Funds?
+LIC of India Mutual Fund
+offers its customers a hassle-free and quick online investment process. The steps are mentioned below:
+Step 1. Existing customers can log-in to their Groww account. New investors can register to utilise the facility of the service.
+Step 2. Customers will be asked to upload a Government sanctioned identity proof, like Aadhaar, Voter ID, Passport, PAN, etc.
+Step 3. They will also have to submit documents serving as proof of address. It is necessary under the KYC guidelines.
+Step 4. After the necessary details are submitted, investors can select a preferred investment period from the available options.
+Step 5. Select the investment plans as per risk appetite. They can choose between low, mid, or high-risk investments.
+Step 6. Select your choice of the
+best LIC Mutual Fund
+as the preferred investment option.
+Step 7. Now, the applicant will have the opportunity to select whether they want to invest via SIP through the “Start SIP” option or invest a lump sum amount through “Invest One Time” option.
+The purchased
+LIC new mutual fund
+will reflect in an investor’s Groww account within 3 to 4 business days.
+Top Fund Managers
+Let's have a closer look
+Now let us jump and check about these top
+mutual fund schemes.
+Fund Performance:
+The fund's annualized returns for the past 3 years & 5 years has been around 19.3% & 21.86%. The LIC MF Infrastructure Fund comes under the Equity category of LIC Mutual Funds.
+Minimum Investment Amount:
+Lump sum minimum amount for LIC MF Infrastructure Fund is ₹5,000 and for SIP, it is ₹200.
+Min Investment Amt
+₹5,000
+₹1,197Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 24.31% & 17.38%. The LIC MF Healthcare Fund comes under the Equity category of LIC Mutual Funds.
+Lump sum minimum amount for LIC MF Healthcare Fund is ₹5,000 and for SIP, it is ₹200.
+₹106Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 15.37% & 16.88%. The LIC MF Small Cap Fund comes under the Equity category of LIC Mutual Funds.
+Lump sum minimum amount for LIC MF Small Cap Fund is ₹5,000 and for SIP, it is ₹200.
+₹887Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 6.89% & 6.49%. The LIC MF Liquid Fund comes under the Debt category of LIC Mutual Funds.
+Lump sum minimum amount for LIC MF Liquid Fund is ₹5,000 and for SIP, it is ₹200.
+₹14,115Cr
+The LIC MF Multi Cap Fund comes under the Equity category of LIC Mutual Funds.
+Lump sum minimum amount for LIC MF Multi Cap Fund is ₹5,000 and for SIP, it is ₹200.
+₹2,420Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 12.46% & 12.57%. The LIC MF Nifty Next 50 Index Fund comes under the Equity category of LIC Mutual Funds.
+Lump sum minimum amount for LIC MF Nifty Next 50 Index Fund is ₹5,000 and for SIP, it is ₹200.
+₹117Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 6.9% & 8.71%. The LIC MF Children's Fund comes under the Equity category of LIC Mutual Funds.
+₹16Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 14.92% & 15.75%. The LIC MF Dividend Yield Fund comes under the Equity category of LIC Mutual Funds.
+Lump sum minimum amount for LIC MF Dividend Yield Fund is ₹5,000 and for SIP, it is ₹200.
+₹783Cr
+The LIC MF Manufacturing Fund comes under the Equity category of LIC Mutual Funds.
+Lump sum minimum amount for LIC MF Manufacturing Fund is ₹5,000 and for SIP, it is ₹200.
+₹767Cr
+The LIC MF Value Fund comes under the Equity category of LIC Mutual Funds.
+Lump sum minimum amount for LIC MF Value Fund is ₹5,000 and for SIP, it is ₹200.
+₹425Cr
+The LIC MF Technology Fund comes under the Equity category of LIC Mutual Funds.
+Lump sum minimum amount for LIC MF Technology Fund is ₹1,000 and for SIP, it is ₹200.
+₹1,000
+₹102Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 11.29% & 11.99%. The LIC MF Flexi Cap Fund comes under the Equity category of LIC Mutual Funds.
+Lump sum minimum amount for LIC MF Flexi Cap Fund is ₹5,000 and for SIP, it is ₹200.
+₹1,125Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 11% & 12.07%. The LIC MF Large & Mid Cap Fund comes under the Equity category of LIC Mutual Funds.
+Lump sum minimum amount for LIC MF Large & Mid Cap Fund is ₹5,000 and for SIP, it is ₹200.
+₹3,155Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 6.89% & 9.44%. The LIC MF Nifty 50 Index Fund comes under the Equity category of LIC Mutual Funds.
+Lump sum minimum amount for LIC MF Nifty 50 Index Fund is ₹5,000 and for SIP, it is ₹200.
+₹399Cr
+The LIC MF Multi Asset Allocation Fund comes under the Hybrid category of LIC Mutual Funds.
+Lump sum minimum amount for LIC MF Multi Asset Allocation Fund is ₹5,000 and for SIP, it is ₹200.
+₹972Cr
+View Mutual Funds from Other AMCs
+SEE ALL
+Explore all Mutual Funds on Groww
+AMC
+Vaishnavi Tech Park, South Tower, 3rd Floor
+Sarjapur Main Road, Bellandur, Bengaluru – 560103
+Karnataka
+Contact Us
+Download the App
+About Us
+Media & Press
+Careers
+Help & Support
+Trust & Safety
+Investor Relations
+PRODUCTS
+MTF
+ETF
+Groww Terminal
+915 Terminal
+Stock Screens
+Algo Trading
+Groww Charts
+Groww Digest
+Groww AMC
+PMS
+Bonds
+© 2016-
+2026
+Groww. All rights reserved.
+Version:
+8.3.2
+Share Market
+Funds By Groww
+Calculators
+Miscellaneous
+Top Gainers Stocks
+52 Weeks High Stocks
+Tata Motors
+NHPC
+ITC
+Wipro
+NTPC
+Top Losers Stocks
+52 Weeks Low Stocks
+IREDA
+State Bank of India
+Adani Power
+CDSL
+Cochin Shipyard
+SJVN
+Most Traded Stocks
+Stocks Market Calender
+Tata Steel
+Tata Power
+Bharat Heavy Electricals
+Indian Oil Corporation
+HUDCO
+SAIL
+Stocks Feed
+Suzlon Energy
+Zomato (Eternal)
+Yes Bank
+Infosys
+NBCC
+IRCTC
+Share Market Live Update
+FII DII Activity
+IRFC
+Bharat Electronics
+HDFC Bank
+Vedanta
+Reliance Power
+Jaiprakash Power Ventures
+Stocks Sectors
+NIFTY 50
+NIFTY Midcap 100
+NIFTY 100
+US Tech 100
+NIFTY Realty
+Nikkei index
+SENSEX
+NIFTY Smallcap 100
+NIFTY Auto
+Dow Jones Futures
+NIFTY PSU Bank
+NIFTY FMCG
+NIFTY BANK
+NIFTY MIDCAP 150
+KOSPI Index
+Dow Jones Index
+Gift Nifty
+BSE BANKEX
+India VIX
+NIFTY Pharma
+HANG SENG Index
+BSE 100
+FTSE 100 Index
+S&P 500
+NIFTY NEXT 50
+NIFTY Metal
+DAX Index
+NIFTY Fin Service
+CAC Index
+Nifty Pvt Bank
+NIFTY Bank Options
+SBI Options
+Bajaj Finance Options
+Axis Bank Options
+Hindustan Unilever Options
+NIFTY Bank Futures
+Finnifty Futures
+ITC Futures
+ICICI Bank Futures
+Biocon Futures
+Indusind Bank Futures
+Crude Oil Mini Future Price
+Gold Petal Future Price
+Silver Micro Future Price
+Nickel Future Price
+Natural Gas Mini MCX Option Chain
+Copper MCX Option Chain
+NIFTY 50 Options
+HDFC Bank Options
+Wipro Options
+DLF Options
+REC Options
+Yes Bank Futures
+Zomato Futures
+Ashok Leyland Futures
+HDFC Bank Futures
+UPL Futures
+Adani Enterprises Futures
+Gold Future Price
+Natural Gas Future Price
+Zinc Future Price
+Gold MCX Option Chain
+Gold Mini MCX Option Chain
+Commodities Expiry Calendar
+Bse Sensex Options
+Tata Steel Options
+NTPC Options
+Bajaj Auto Options
+Indusind Bank Options
+Tata Motors Futures
+Infosys Futures
+Asian Paints Futures
+Lupin Futures
+Cipla Futures
+IDFC First Bank Futures
+Gold Mini Future Price
+Natural Gas Mini Future Price
+Copper Future Price
+Crude Oil MCX Option Chain
+Silver MCX Option Chain
+Finnifty Options
+Infosys Options
+Asian Paints Options
+Coal India Options
+Ashok Leyland Options
+Tata Steel Futures
+BSE Sensex Futures
+Wipro Futures
+DLF Futures
+Bajaj Finance Futures
+Piramal Enterprises Futures
+Gold Ten Future Price
+Silver Future Price
+Aluminium Future Price
+Crude Oil Mini MCX Option Chain
+Silver Mini MCX Option Chain
+Tata Motors Options
+ITC Options
+ICICI Bank Options
+Adani Enterprises Options
+NIFTY 50 Futures
+Coal India Futures
+Axis Bank Futures
+Vedanta Futures
+Reliance Industries Futures
+Hindustan Copper Futures
+Crude Oil Future Price
+Gold Guinea Future Price
+Silver Mini Future Price
+Electricity Future Price
+Natural Gas MCX Option Chain
+Zinc MCX Option Chain
+MF Screener
+Debt Mutual Funds
+Best Multicap Mutual funds
+Best Contra Mutual funds
+Best Conservative Hybrid Mutual funds
+SBI Contra Fund
+Nippon India Nifty 500 Momentum 50 Index Fund
+HDFC Balanced Advantage Fund
+Quant Mid Cap Fund
+Bank of India Small Cap Fund
+Quant Multi Asset Fund
+Nippon India
+TATA
+Bandhan
+Edelweiss
+HSBC
+Union
+Quantum
+Shriram
+Compare Mutual Funds
+Best Debt Mutual funds
+Best Large Cap Mutual funds
+Best Value Oriented Mutual funds
+Parag Parikh Flexi Cap Fund
+HDFC Mid Cap Opportunities Fund
+Motilal Oswal Nifty India Defence Index Fund
+ICICI Prudential India Opportunities Fund
+Kotak Small Cap Fund
+Canara Robeco Bluechip Equity Fund
+GrowwMF
+Motilal Oswal
+Aditya Birla
+Axis
+Bank of India
+Bajaj Finserv
+Helios
+ITI
+Trust
+MF Knowledge Centre
+Best Equity Mutual funds
+Best Small Cap Mutual funds
+Best Arbitrage Mutual funds
+Motilal Oswal Midcap Fund
+SBI Small Cap Fund
+HDFC Small Cap Fund
+Kotak Multicap Fund
+ICICI Prudential Infrastructure Fund
+Bandhan Nifty Alpha 50 Index Fund
+SBI
+Quant
+Mirae Asset
+DSP
+Baroda BNP Paribas
+Mahindra Manulife
+Sundaram
+Samco
+Taurus
+Best Hybrid Mutual funds
+Best ELSS Mutual funds
+Best Dividend Yield Mutual funds
+Nippon India Small Cap Fund
+HDFC Flexi Cap Fund
+Tata Small Cap Fund
+Tata Ethical Fund
+Mirae Asset ELSS Tax Saver Fund
+Quant Infrastructure Fund
+HDFC
+PPFAS
+UTI
+Kotak Mahindra
+Zerodha
+Invesco
+Navi
+PGIM
+Mutual Funds Categories
+Best MidCap Mutual funds
+Best Sectoral Mutual funds
+Best Aggressive Hybrid Mutual funds
+Quant Small Cap Fund
+SBI Magnum Children's Benefit Fund
+UTI Nifty 50 Index Fund
+JM Flexicap Fund
+HSBC Small Cap Fund
+Franklin India Multi Cap Fund
+ICICI Prudential
+LIC
+Canara Robeco
+Whiteoak
+Franklin Templeton
+360 One
+Midcap
+Index
+Bank Nifty
+Nifty IT
+Commodity
+Healthcare
+Defence
+Groww Arbitrage Fund
+Groww ELSS Tax Saver Fund
+Groww Banking & Financial Services Fund
+Groww Gold ETF FOF
+Groww Gold ETF
+Groww Short Duration Fund
+Groww Aggressive Hybrid Fund
+Groww Nifty Smallcap 250 Index Fund
+Groww Multicap Fund
+Groww Nifty India Defence ETF
+Groww Liquid Fund
+Groww Dynamic Bond Fund
+Groww Nifty Non Cyclical Consumer Index Fund
+Groww Nifty India Railways PSU Index Fund
+Groww Nifty India Railways ETF
+Groww Large Cap Fund
+Groww Overnight Fund
+Groww Nifty EV & New Age Automotive ETF FoF
+Groww Nifty 200 ETF FoF
+Groww Value Fund
+Groww Nifty Total Market Index Fund
+Groww Nifty India Defence ETF FoF
+Groww Silver ETF
+RD Calculator
+HRA Calculator
+Home Loan EMI Calculator
+Lumpsum Calculator
+FD Calculator
+Salary Calculator
+ROI Calculator
+Stock Average Calculator
+EPF Calculator
+TDS Calculator
+MF Calculator
+SSY Calculator
+Income Tax Calculator
+EMI Calculator
+Step-Up SIP Calculator
+PPF Calculator
+GST Calculator
+Car Loan EMI Calculator
+What is IPO?
+How to Apply for an IPO
+Open IPOs
+What is Grey Market Premium?
+Upcoming IPOs
+Mainboard IPOs
+Closed IPOs
+SME IPOs
+IPO Subscription Status
+IPO Allotment Status
+NFO
+Minor Demat Account
+Invest in Gold
+Corporate Bonds
+Gold Rates
+Invest in Silver
+HUF Demat Account
+Silver Rates
+Sitemap
+Glossary
+NRI Demat Account
+Others:
+NSE
+MCX
+Terms and Conditions
+Policies and Procedures
+Regulatory & Other Info
+Privacy Policy
+Disclosure
+SMART ODR
+Download Forms
+Information Security Practices
+Investor Charter and Grievance
+Bug Bounty
+Groww Pay - Terms of use
+Groww Pay - Privacy policy
+Groww IFSC

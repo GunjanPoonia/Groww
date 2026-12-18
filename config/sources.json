@@ -1,37 +1,1027 @@
 [
   {
-    "id": "hdfc-amc-overview",
-    "title": "HDFC Mutual Fund AMC Overview",
+    "id": "amc-360-one-mutual-funds",
+    "title": "360 One Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/360-one-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-abakkus-mutual-funds",
+    "title": "Abakkus Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/abakkus-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-aditya-birla-sun-life-mutual-funds",
+    "title": "Aditya Birla SUN Life Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/aditya-birla-sun-life-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-alphagrep-mutual-funds",
+    "title": "Alphagrep Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/alphagrep-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-ask-mutual-funds",
+    "title": "Ask Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/ask-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-axis-mutual-funds",
+    "title": "Axis Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/axis-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-bajaj-finserv-mutual-funds",
+    "title": "Bajaj Finserv Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/bajaj-finserv-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-bandhan-mutual-funds",
+    "title": "Bandhan Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/bandhan-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-bank-of-india-mutual-funds",
+    "title": "Bank OF India Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/bank-of-india-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-baroda-bnp-paribas-mutual-funds",
+    "title": "Baroda BNP Paribas Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/baroda-bnp-paribas-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-canara-robeco-mutual-funds",
+    "title": "Canara Robeco Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/canara-robeco-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-capitalmind-mutual-funds",
+    "title": "Capitalmind Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/capitalmind-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-carnelian-mutual-funds",
+    "title": "Carnelian Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/carnelian-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-choice-mutual-funds",
+    "title": "Choice Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/choice-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-dsp-mutual-funds",
+    "title": "DSP Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/dsp-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-edelweiss-mutual-funds",
+    "title": "Edelweiss Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/edelweiss-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-franklin-templeton-mutual-funds",
+    "title": "Franklin Templeton Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/franklin-templeton-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-groww-mutual-funds",
+    "title": "Groww Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/groww-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-hdfc-mutual-funds",
+    "title": "HDFC Mutual Fund AMC",
     "url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
     "category": "amc",
     "enabled": true
   },
   {
-    "id": "hdfc-large-cap-direct-growth",
-    "title": "HDFC Large Cap Fund Direct Growth",
-    "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-    "category": "scheme",
+    "id": "amc-helios-mutual-funds",
+    "title": "Helios Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/helios-mutual-funds",
+    "category": "amc",
     "enabled": true
   },
   {
-    "id": "hdfc-flexi-cap-direct-growth",
-    "title": "HDFC Flexi Cap Direct Plan Growth",
-    "url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
-    "category": "scheme",
+    "id": "amc-hsbc-mutual-funds",
+    "title": "HSBC Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/hsbc-mutual-funds",
+    "category": "amc",
     "enabled": true
   },
   {
-    "id": "hdfc-elss-tax-saver-direct-growth",
-    "title": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
-    "url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
-    "category": "scheme",
+    "id": "amc-icici-prudential-mutual-funds",
+    "title": "ICICI Prudential Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/icici-prudential-mutual-funds",
+    "category": "amc",
     "enabled": true
   },
   {
-    "id": "hdfc-mid-cap-direct-growth",
+    "id": "amc-invesco-mutual-funds",
+    "title": "Invesco Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/invesco-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-iti-mutual-funds",
+    "title": "ITI Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/iti-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-jioblackrock-mutual-funds",
+    "title": "JioBlackRock Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/jioblackrock-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-jm-financial-mutual-funds",
+    "title": "JM Financial Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/jm-financial-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-kotak-mahindra-mutual-funds",
+    "title": "Kotak Mahindra Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/kotak-mahindra-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-lakshya-mutual-funds",
+    "title": "Lakshya Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/lakshya-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-lic-mutual-funds",
+    "title": "LIC Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/lic-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-mahindra-manulife-mutual-funds",
+    "title": "Mahindra Manulife Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/mahindra-manulife-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-mirae-asset-mutual-funds",
+    "title": "Mirae Asset Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/mirae-asset-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-monarch-mutual-funds",
+    "title": "Monarch Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/monarch-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-motilal-oswal-mutual-funds",
+    "title": "Motilal Oswal Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/motilal-oswal-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-navi-mutual-funds",
+    "title": "Navi Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/navi-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-nippon-india-mutual-funds",
+    "title": "Nippon India Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/nippon-india-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-nj-mutual-funds",
+    "title": "NJ Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/nj-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-nuvama-mutual-funds",
+    "title": "Nuvama Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/nuvama-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-pgim-india-mutual-funds",
+    "title": "PGIM India Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/pgim-india-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-ppfas-mutual-funds",
+    "title": "PPFAS Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/ppfas-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-quant-mutual-funds",
+    "title": "Quant Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/quant-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-quantum-mutual-funds",
+    "title": "Quantum Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/quantum-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-samco-mutual-funds",
+    "title": "Samco Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/samco-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-sbi-mutual-funds",
+    "title": "SBI Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/sbi-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-shriram-mutual-funds",
+    "title": "Shriram Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/shriram-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-sundaram-mutual-funds",
+    "title": "Sundaram Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/sundaram-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-tata-mutual-funds",
+    "title": "Tata Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/tata-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-taurus-mutual-funds",
+    "title": "Taurus Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/taurus-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-the-wealth-company-mutual-funds",
+    "title": "The Wealth Company Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/the-wealth-company-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-trust-mutual-funds",
+    "title": "Trust Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/trust-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-unifi-mutual-funds",
+    "title": "Unifi Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/unifi-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-union-mutual-funds",
+    "title": "Union Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/union-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-uti-mutual-funds",
+    "title": "UTI Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/uti-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-whiteoak-capital-mutual-funds",
+    "title": "Whiteoak Capital Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/whiteoak-capital-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-zerodha-case-mutual-funds",
+    "title": "Zerodha Case Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/zerodha-case-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "amc-zerodha-mutual-funds",
+    "title": "Zerodha Mutual Fund AMC",
+    "url": "https://groww.in/mutual-funds/amc/zerodha-mutual-funds",
+    "category": "amc",
+    "enabled": true
+  },
+  {
+    "id": "scheme-bandhan-small-cap-fund-direct-growth",
+    "title": "Bandhan Small Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/bandhan-small-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "small-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-invesco-india-small-cap-fund-direct-growth",
+    "title": "Invesco India Small Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/invesco-india-small-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "small-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-nippon-india-small-cap-fund-direct-growth",
+    "title": "Nippon India Small Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/nippon-india-small-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "small-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-quant-small-cap-fund-direct-plan-growth",
+    "title": "Quant Small Cap Fund Direct Plan Growth",
+    "url": "https://groww.in/mutual-funds/quant-small-cap-fund-direct-plan-growth",
+    "category": "scheme",
+    "subCategory": "small-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-groww-small-cap-fund-direct-growth",
+    "title": "Groww Small Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/groww-small-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "small-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-axis-small-cap-fund-direct-growth",
+    "title": "Axis Small Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/axis-small-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "small-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-motilal-oswal-small-cap-fund-direct-growth",
+    "title": "Motilal Oswal Small Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/motilal-oswal-small-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "small-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-tata-small-cap-fund-direct-growth",
+    "title": "Tata Small Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/tata-small-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "small-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-bank-of-india-small-cap-fund-direct-growth",
+    "title": "Bank Of India Small Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/bank-of-india-small-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "small-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-iti-small-cap-fund-direct-growth",
+    "title": "ITI Small Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/iti-small-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "small-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-hdfc-small-cap-fund-direct-growth",
+    "title": "HDFC Small Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "small-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-trustmf-small-cap-fund-direct-growth",
+    "title": "Trustmf Small Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/trustmf-small-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "small-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-canara-robeco-small-cap-fund-direct-growth",
+    "title": "Canara Robeco Small Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/canara-robeco-small-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "small-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-jioblackrock-nifty-smallcap-250-index-fund-direct-growth",
+    "title": "JioBlackRock Nifty Small Cap 250 Index Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/jioblackrock-nifty-smallcap-250-index-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "small-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-hsbc-small-cap-fund-direct-growth",
+    "title": "Hsbc Small Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/hsbc-small-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "small-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-groww-nifty-smallcap-250-index-fund-direct-growth",
+    "title": "Groww Nifty Small Cap 250 Index Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/groww-nifty-smallcap-250-index-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "small-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-invesco-india-mid-cap-fund-direct-growth",
+    "title": "Invesco India Mid Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/invesco-india-mid-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "mid-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-motilal-oswal-most-focused-midcap-30-fund-direct-growth",
+    "title": "Motilal Oswal Most Focused Mid Cap 30 Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/motilal-oswal-most-focused-midcap-30-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "mid-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-hdfc-mid-cap-fund-direct-growth",
     "title": "HDFC Mid Cap Fund Direct Growth",
     "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
     "category": "scheme",
+    "subCategory": "mid-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-nippon-india-growth-mid-cap-fund-direct-growth",
+    "title": "Nippon India Growth Mid Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/nippon-india-growth-mid-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "mid-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-hsbc-midcap-fund-direct-growth",
+    "title": "Hsbc Mid Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/hsbc-midcap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "mid-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-whiteoak-capital-mid-cap-fund-direct-growth",
+    "title": "Whiteoak Capital Mid Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/whiteoak-capital-mid-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "mid-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-motilal-oswal-nifty-midcap-150-index-fund-direct-growth",
+    "title": "Motilal Oswal Nifty Mid Cap 150 Index Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/motilal-oswal-nifty-midcap-150-index-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "mid-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-kotak-mid-cap-fund-direct-growth",
+    "title": "Kotak Mid Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/kotak-mid-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "mid-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-sbi-mid-cap-direct-plan-growth",
+    "title": "SBI Mid Cap Direct Plan Growth",
+    "url": "https://groww.in/mutual-funds/sbi-mid-cap-direct-plan-growth",
+    "category": "scheme",
+    "subCategory": "mid-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-quant-mid-cap-fund-direct-growth",
+    "title": "Quant Mid Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/quant-mid-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "mid-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-axis-midcap-fund-direct-growth",
+    "title": "Axis Mid Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/axis-midcap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "mid-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-icici-prudential-mid-cap-direct-plan-growth",
+    "title": "ICICI Prudential Mid Cap Direct Plan Growth",
+    "url": "https://groww.in/mutual-funds/icici-prudential-mid-cap-direct-plan-growth",
+    "category": "scheme",
+    "subCategory": "mid-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-pgim-india-midcap-fund-direct-growth",
+    "title": "PGIM India Mid Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/pgim-india-midcap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "mid-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-nippon-india-nifty-midcap-150-index-fund-direct-growth",
+    "title": "Nippon India Nifty Mid Cap 150 Index Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/nippon-india-nifty-midcap-150-index-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "mid-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-hdfc-mid-cap-opportunities-fund-direct-growth",
+    "title": "HDFC Mid Cap Opportunities Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/hdfc-mid-cap-opportunities-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "mid-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-kotak-midcap-fund-direct-growth",
+    "title": "Kotak Mid Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/kotak-midcap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "mid-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-sbi-small-midcap-fund-direct-growth",
+    "title": "SBI Small Mid Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/sbi-small-midcap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "mid-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-nippon-india-large-cap-fund-direct-growth",
+    "title": "Nippon India Large Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/nippon-india-large-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "large-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-icici-prudential-large-cap-fund-direct-growth",
+    "title": "ICICI Prudential Large Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/icici-prudential-large-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "large-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-sbi-nifty-next-50-index-fund-direct-growth",
+    "title": "SBI Nifty Next 50 Index Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/sbi-nifty-next-50-index-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "large-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-uti-nifty-next-50-index-fund-direct-growth",
+    "title": "UTI Nifty Next 50 Index Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/uti-nifty-next-50-index-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "large-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-hdfc-nifty-50-index-fund-direct-growth",
+    "title": "HDFC Nifty 50 Index Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/hdfc-nifty-50-index-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "large-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-navi-nifty-50-index-fund-direct-growth",
+    "title": "Navi Nifty 50 Index Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/navi-nifty-50-index-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "large-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-sbi-large-cap-direct-plan-growth",
+    "title": "SBI Large Cap Direct Plan Growth",
+    "url": "https://groww.in/mutual-funds/sbi-large-cap-direct-plan-growth",
+    "category": "scheme",
+    "subCategory": "large-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-icici-prudential-nifty-next-50-index-fund-direct-growth",
+    "title": "ICICI Prudential Nifty Next 50 Index Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/icici-prudential-nifty-next-50-index-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "large-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-invesco-india-large-cap-fund-direct-growth",
+    "title": "Invesco India Large Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/invesco-india-large-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "large-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-kotak-nifty-next-50-index-fund-direct-growth",
+    "title": "Kotak Nifty Next 50 Index Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/kotak-nifty-next-50-index-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "large-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-axis-large-cap-fund-direct-growth",
+    "title": "Axis Large Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/axis-large-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "large-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-parag-parikh-large-cap-fund-direct-growth",
+    "title": "Parag Parikh Large Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/parag-parikh-large-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "large-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-jioblackrock-nifty-50-index-fund-direct-growth",
+    "title": "JioBlackRock Nifty 50 Index Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/jioblackrock-nifty-50-index-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "large-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-nippon-india-nifty-500-momentum-50-index-fund-direct-growth",
+    "title": "Nippon India Nifty 500 Momentum 50 Index Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/nippon-india-nifty-500-momentum-50-index-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "large-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-canara-robeco-large-cap-fund-direct-growth",
+    "title": "Canara Robeco Large Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/canara-robeco-large-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "large-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-groww-large-cap-fund-direct-growth",
+    "title": "Groww Large Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/groww-large-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "large-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-jioblackrock-flexi-cap-fund-direct-growth",
+    "title": "JioBlackRock Flexi Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/jioblackrock-flexi-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "flexi-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-icici-prudential-flexi-cap-fund-direct-growth",
+    "title": "ICICI Prudential Flexi Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/icici-prudential-flexi-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "flexi-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-iti-flexi-cap-fund-direct-growth",
+    "title": "ITI Flexi Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/iti-flexi-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "flexi-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-bank-of-india-flexi-cap-fund-direct-growth",
+    "title": "Bank Of India Flexi Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/bank-of-india-flexi-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "flexi-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-jm-flexi-cap-fund-direct-growth",
+    "title": "JM Flexi Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/jm-flexi-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "flexi-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-invesco-india-flexi-cap-fund-direct-growth",
+    "title": "Invesco India Flexi Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/invesco-india-flexi-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "flexi-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-motilal-oswal-most-focused-multicap-35-fund-direct-growth",
+    "title": "Motilal Oswal Most Focused Multicap 35 Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/motilal-oswal-most-focused-multicap-35-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "flexi-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-helios-flexi-cap-fund-direct-growth",
+    "title": "Helios Flexi Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/helios-flexi-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "flexi-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-quant-flexi-cap-fund-direct-growth",
+    "title": "Quant Flexi Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/quant-flexi-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "flexi-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-sbi-flexicap-fund-direct-growth",
+    "title": "SBI Flexi Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/sbi-flexicap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "flexi-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-bajaj-finserv-flexi-cap-fund-direct-growth",
+    "title": "Bajaj Finserv Flexi Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/bajaj-finserv-flexi-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "flexi-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-kotak-multicap-fund-direct-growth",
+    "title": "Kotak Multicap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/kotak-multicap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "flexi-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-franklin-india-multi-cap-fund-direct-growth",
+    "title": "Franklin India Multi Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/franklin-india-multi-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "flexi-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-groww-multicap-fund-direct-growth",
+    "title": "Groww Multicap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/groww-multicap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "flexi-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-quant-elss-tax-saver-fund-direct-growth",
+    "title": "Quant ELSS Tax Saver Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/quant-elss-tax-saver-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "elss",
+    "enabled": true
+  },
+  {
+    "id": "scheme-sbi-elss-tax-saver-fund-direct-growth",
+    "title": "SBI ELSS Tax Saver Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/sbi-elss-tax-saver-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "elss",
+    "enabled": true
+  },
+  {
+    "id": "scheme-mirae-asset-elss-tax-saver-fund-direct-growth",
+    "title": "Mirae Asset ELSS Tax Saver Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/mirae-asset-elss-tax-saver-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "elss",
+    "enabled": true
+  },
+  {
+    "id": "scheme-parag-parikh-elss-tax-saver-fund-direct-growth",
+    "title": "Parag Parikh ELSS Tax Saver Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/parag-parikh-elss-tax-saver-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "elss",
+    "enabled": true
+  },
+  {
+    "id": "scheme-hdfc-elss-tax-saver-fund-direct-plan-growth",
+    "title": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
+    "url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
+    "category": "scheme",
+    "subCategory": "elss",
+    "enabled": true
+  },
+  {
+    "id": "scheme-axis-elss-tax-saver-direct-growth",
+    "title": "Axis ELSS Tax Saver Direct Growth",
+    "url": "https://groww.in/mutual-funds/axis-elss-tax-saver-direct-growth",
+    "category": "scheme",
+    "subCategory": "elss",
+    "enabled": true
+  },
+  {
+    "id": "scheme-bandhan-elss-tax-saver-fund-direct-plan-growth",
+    "title": "Bandhan ELSS Tax Saver Fund Direct Plan Growth",
+    "url": "https://groww.in/mutual-funds/bandhan-elss-tax-saver-fund-direct-plan-growth",
+    "category": "scheme",
+    "subCategory": "elss",
+    "enabled": true
+  },
+  {
+    "id": "scheme-dsp-elss-tax-saver-fund-direct-plan-growth",
+    "title": "DSP ELSS Tax Saver Fund Direct Plan Growth",
+    "url": "https://groww.in/mutual-funds/dsp-elss-tax-saver-fund-direct-plan-growth",
+    "category": "scheme",
+    "subCategory": "elss",
+    "enabled": true
+  },
+  {
+    "id": "scheme-canara-robeco-elss-tax-saver-fund-direct-growth",
+    "title": "Canara Robeco ELSS Tax Saver Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/canara-robeco-elss-tax-saver-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "elss",
+    "enabled": true
+  },
+  {
+    "id": "scheme-tata-elss-tax-saver-fund-direct-growth",
+    "title": "Tata ELSS Tax Saver Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/tata-elss-tax-saver-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "elss",
+    "enabled": true
+  },
+  {
+    "id": "scheme-kotak-taxsaver-direct-growth",
+    "title": "Kotak Tax Saver Direct Growth",
+    "url": "https://groww.in/mutual-funds/kotak-taxsaver-direct-growth",
+    "category": "scheme",
+    "subCategory": "elss",
+    "enabled": true
+  },
+  {
+    "id": "scheme-aditya-birla-sun-life-elss-tax-saver-direct-growth",
+    "title": "Aditya Birla Sun Life ELSS Tax Saver Direct Growth",
+    "url": "https://groww.in/mutual-funds/aditya-birla-sun-life-elss-tax-saver-direct-growth",
+    "category": "scheme",
+    "subCategory": "elss",
+    "enabled": true
+  },
+  {
+    "id": "scheme-zerodha-case-elss-tax-saver-nifty-large-midcap-250-index-fund-direct-growth",
+    "title": "Zerodha Case ELSS Tax Saver Nifty Large Mid Cap 250 Index Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/zerodha-case-elss-tax-saver-nifty-large-midcap-250-index-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "elss",
+    "enabled": true
+  },
+  {
+    "id": "scheme-nippon-india-elss-tax-saver-fund-direct-growth",
+    "title": "Nippon India ELSS Tax Saver Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/nippon-india-elss-tax-saver-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "elss",
+    "enabled": true
+  },
+  {
+    "id": "scheme-groww-elss-tax-saver-fund-direct-growth",
+    "title": "Groww ELSS Tax Saver Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/groww-elss-tax-saver-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "elss",
+    "enabled": true
+  },
+  {
+    "id": "scheme-hdfc-large-cap-fund-direct-growth",
+    "title": "HDFC Large Cap Fund Direct Growth",
+    "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "large-cap",
+    "enabled": true
+  },
+  {
+    "id": "scheme-hdfc-flexi-cap-direct-plan-growth",
+    "title": "HDFC Flexi Cap Direct Plan Growth",
+    "url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
+    "category": "scheme",
+    "subCategory": "flexi-cap",
     "enabled": true
   }
 ]

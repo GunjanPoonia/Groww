@@ -15,6 +15,8 @@ type ChromaQueryResponse = {
   distances?: unknown;
 };
 
+export type ChromaWhere = Record<string, string | number | boolean>;
+
 function baseUrl(): string {
   if (config.chromaUrl) return config.chromaUrl.replace(/\/+$/, "");
   return `http://${config.chromaHost}:${config.chromaPort}`;
@@ -83,13 +85,18 @@ function metadataValue(value: unknown): string | number | boolean {
   return String(value);
 }
 
-async function runQuery(collection: ChromaCollection, embedding: number[]): Promise<ChromaQueryResponse> {
+async function runQuery(
+  collection: ChromaCollection,
+  embedding: number[],
+  where?: ChromaWhere,
+): Promise<ChromaQueryResponse> {
   const id = collection.id ?? collection.name ?? config.chromaCollectionName;
   const candidateCount = Math.max(config.topK * 20, 80);
   const body = JSON.stringify({
     query_embeddings: [embedding],
     n_results: candidateCount,
     include: ["documents", "metadatas", "distances"],
+    ...(where ? { where } : {}),
   });
 
   const v2Url = `${baseUrl()}${v2DatabasePath()}/collections/${encodeURIComponent(id)}/query`;
@@ -105,9 +112,12 @@ async function runQuery(collection: ChromaCollection, embedding: number[]): Prom
   );
 }
 
-export async function queryChunks(embedding: number[]): Promise<RetrievedChunk[]> {
+export async function queryChunks(
+  embedding: number[],
+  where?: ChromaWhere,
+): Promise<RetrievedChunk[]> {
   const collection = await resolveCollection();
-  const response = await runQuery(collection, embedding);
+  const response = await runQuery(collection, embedding, where);
 
   const ids = firstList(response.ids);
   const documents = firstList(response.documents);

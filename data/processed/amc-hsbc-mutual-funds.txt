@@ -1,0 +1,800 @@
+Invest in Stocks
+Invest in stocks, ETFs, IPOs with fast orders. Track returns on your stock holdings and view real-time P&L on your positions.
+Intraday
+Monitor top intraday performers in real time
+ETF Screener
+Get the best of Mutual Funds and flexibility of Stocks
+Track upcoming and ongoing IPOs
+MTFs
+Buy now, pay later
+Stock Screener
+Filter based on RSI, PE ratio and more
+Stock Events
+Dividends, bonus, buybacks and more
+Demat Account
+Begin your stock market journey
+Share Market Today
+Live news updates from stock market
+Trade in Futures & Options
+Trade in F&O using the terminal. View charts, indicators, track your orders , P&L and watchlists in a single space
+Indices
+Track markets across the globe
+Terminal
+Track charts, orders, positions, watchlists in one place
+Option chain
+Analyse chains, view payoffs, create baskets
+Pledge
+Get extra balance for trading
+Commodities
+Trade in Crude Oil, Gold, Silver and more
+API trading
+Set up and execute trades through our API
+Invest in Mutual Funds
+Invest in direct mutual funds at zero charges via lump sump investments or SIPs
+Mutual Fund Houses
+Know about AMCs, funds, fund managers
+NFO’s
+Track all active NFOs in one place
+Mutual Funds by Groww
+Mutual funds by Groww designed for your investment goals
+Start SIP
+Build long-term wealth through disciplined monthly investing.
+Mutual Funds screener
+Filter funds based on risk, fund size and more
+Track Funds
+Import funds and track all investments in a single place
+Compare Funds
+More
+SIP calculator
+Estimate returns on a SIP
+Brokerage calculator
+Estimate charges for your trade/investment
+Margin calculator
+Estimate balance needed to buy/sell a stock
+SWP calculator
+Returns on your systematic withdrawal plan
+Pricing
+Brokerage and charges on Groww
+Blog
+Credit
+Loan against securities and Personal loan
+SWITCH TO DIRECT
+HELP
+0% COMMISSION ON GROWW
+AMC/Fund Houses
+SBI Mutual Fund
+DSP Mutual Fund
+Franklin Templeton Mutual Fund
+Mirae Asset Mutual Fund
+Tata Mutual Fund
+Edelweiss Mutual Fund
+Invesco Mutual Fund
+Sundaram Mutual Fund
+Canara Robeco Mutual Fund
+Motilal Oswal Mutual Fund
+HDFC Mutual Fund
+LIC Mutual Fund
+HSBC Mutual Fund
+PPFAS Mutual Fund
+Baroda BNP Paribas Mutual Fund
+Union Mutual Fund
+ICICI Prudential Mutual Fund
+JM Financial Mutual Fund
+Quantum Mutual Fund
+Navi Mutual Fund
+Taurus Mutual Fund
+Shriram Mutual Fund
+Groww Mutual Fund
+Kotak Mahindra Mutual Fund
+Zerodha CASE Mutual Fund
+Nippon India Mutual Fund
+Aditya Birla Sun Life Mutual Fund
+Bandhan Mutual Fund
+WhiteOak Capital Mutual Fund
+Bajaj Finserv Mutual Fund
+Mahindra Manulife Mutual Fund
+JioBlackRock Mutual Fund
+Quant Mutual Fund
+PGIM India Mutual Fund
+Helios Mutual Fund
+Abakkus Mutual Fund
+ITI Mutual Fund
+TRUST Mutual Fund
+NJ Mutual Fund
+360 ONE Mutual Fund
+Bank of India Mutual Fund
+Samco Mutual Fund
+The Wealth Company Mutual Fund
+Unifi Mutual Fund
+Axis Mutual Fund
+Capitalmind Mutual Fund
+ASK Mutual Fund
+AlphaGrep Mutual Fund
+Choice Mutual Fund
+Monarch Mutual Fund
+Carnelian Mutual Fund
+Lakshya Mutual Fund
+Nuvama Mutual Fund
+UTI Mutual Fund
+Fund Categories
+Debt
+Banking and PSU
+Floater
+Gilt with 10 year Constant Duration
+Long Duration
+Medium to Long Duration
+Money Market
+Overnight
+Short Duration
+Target Maturity
+Corporate Bond
+Low Duration
+Medium Duration
+Dynamic Bond
+Gilt
+Credit Risk
+Liquid
+Ultra Short Duration
+Gold
+Silver
+Hybrid
+Balanced Hybrid
+Best Dynamic Asset Allocation
+Equity Savings
+Multi Asset Allocation
+Aggressive Hybrid
+Conservative Hybrid
+Arbitrage
+Equity
+Multi Cap
+Flexi Cap
+International
+Large & MidCap
+Thematic
+Large Cap
+Mid Cap
+Small Cap
+ELSS
+Dividend Yield
+Sectoral
+Contra
+Value Oriented
+Others
+Infrastructure
+PSU
+Energy
+Consumption
+Banking
+Technology
+Risk
+High
+Moderate
+Low
+Duration
+Medium
+Long
+AUM
+₹1,58,911.23Cr
+No of Schemes
+AMC Age
+24 years
+Part of HSBC Securities and Capital Markets (India) Private Limited,
+HSBC Mutual Funds
+is one of the leading AMCs in the investment market of the country. Being a part of the 7th largest bank in the world, it offers international quality investment options and services to prospective investors across the nation.
+serves more than 1 million customers through its 1000 plus offices spread all over India. It operates with a total corpus of Rs. 109825.42 Crore as of 2024, and offers more than 103 different types of schemes under three types of options, equity, debt, and product add-on funds.
+An abbreviation of the Hong Kong and Shanghai Banking Corporation, the HSBC empire is over 100 years old and was established by Sir Thomas Sutherland in 1886. It is the world’s 7th largest bank in terms of total assets and revenues. Although it is owned by the British, it has an unbeatable track record in wealth and asset management in South Asia too, besides retail and corporate banking.
+Given the unpredictable atmosphere in Hong Kong over the ‘One Nation Two System’ norm, HSBC was though to face stiff resistance in entering the Mutual Funds business in India. That, however, did not happen because of their excellent track record in almost every department of banking.
+The HSBC empire has more than 100 million active customers all over the world in every continent except the Polar regions. It has a total market capitalisation of more than £102.7 billion as of the end of 2018. It is the second largest company which is listed on London’s Stock Exchange behind only Royal Dutch Shell.
+These figures are sufficient to prove the antecedents of their Mutual Funds business. All their businesses in this sector in India are controlled by their wholly-owned subsidiary, the HSBC Asset Management (India) Private Limited.
+HSBC’s India business is one of their biggest assets and it has bigger plans for further growth in South East Asia too.
+HSBC’s Mutual Fund house was set up in accordance with the Indian Trusts Act of 1882. Its registration number for the Securities and Exchange Board of India (Mutual Funds) under SEBI’s guidelines is MF/046/02/5 (dated May 27, 2002).
+List of HSBC Mutual Fund in India
+Fund Name
+Category
+NAV
+Expense Ratio
+1Y Returns
+3Y Returns
+5Y Returns
+7Y Returns
+10Y Returns
+Rating
+Fund Size (in Cr)
+Exit Load
+HSBC Midcap Fund
+Very High
+550.48
+1.06
+23.5%
+19.6%
+20.1%
+21.7%
+18.2%
+₹18,512
+Exit load for units in excess of 10% of the investment, 1% will be charged for redemption within 1 year.
+See more
+HSBC Small Cap Fund
+104.52
+0.76
+22.2%
+11.5%
+16.9%
+23.7%
+19.0%
+₹19,099
+Exit load for units in excess of 10% of the investment,1% will be charged for redemption within 1 year.
+HSBC Global Emerging Markets Fund
+29.80
+0.74
+3.8%
+17.4%
+6.8%
+8.9%
+9.7%
+₹405
+Exit load of 1% if redeemed within 1 year
+HSBC Multi Cap Fund
+21.98
+0.79
+13.1%
+14.3%
+₹7,028
+Exit Load for units in excess of 10% of the investment,1% will be charged for redemption within 1 year.
+HSBC Asia Pacific (Ex Japan) Dividend Yield Fund
+33.03
+0.82
+18.0%
+9.9%
+10.5%
+11.4%
+₹75
+HSBC Flexi Cap Fund
+272.81
+1.24
+11.8%
+13.8%
+15.2%
+16.4%
+14.8%
+₹6,166
+Exit load for units in excess of 10% of the investment,1% will be charged for redemption within 1 year.
+HSBC Large and Mid Cap Fund
+34.83
+1.27
+18.4%
+16.7%
+₹6,571
+Exit load for units in excess of 10% of the investment,1% will be charged for redemption within 1 year.
+HSBC India Export Opportunities Fund
+12.88
+1.0
+27.2%
+₹1,376
+Exit Load for units in excess of 10% of the investment,1% will be charged for redemption within 1 year.
+HSBC Equity Savings Fund
+42.73
+1.32
+12.6%
+12.4%
+11.7%
+₹1,730
+Exit load for units in excess of 0.50% of the investment,1% will be charged for redemption within 1 month.
+HSBC Value Fund
+131.16
+0.88
+4.4%
+16.6%
+19.3%
+₹16,072
+Exit load for units in excess of 10% of the investment,1% will be charged for redemption within 1 year.
+HSBC Brazil Fund
+9.25
+0.92
+-8.8%
+2.2%
+7.3%
+-1.5%
+3.4%
+₹262
+HSBC Multi Asset Allocation Fund
+14.73
+₹3,363
+Exit Load for units in excess of 10% of the investment,1% will be charged for redemption within 1 year.
+HSBC Consumption Fund
+16.68
+0.84
+14.6%
+₹1,815
+Exit Load for units in excess of 10% of the investment,1% will be charged for redemption within 90 days.
+HSBC Credit Risk Fund
+38.19
+6.0%
+9.1%
+8.3%
+7.5%
+₹435
+Exit Load for units in excess of 10% of the investment,1% will be charged for redemption within 1 Year.
+HSBC ELSS Tax Saver Fund
+161.69
+1.19
+10.1%
+14.1%
+14.0%
+15.8%
+14.5%
+₹4,220
+View All
+Returns calculator
+Select a Fund
+HSBC Midcap Fund Direct Growth
+HSBC Small Cap Fund Direct Growth
+HSBC Global Emerging Markets Direct Plan Growth
+HSBC Multi Cap Fund Direct Growth
+HSBC Asia Pacific (Ex Japan) Dividend Yield Fund Direct Growth
+HSBC Flexi Cap Fund Direct Growth
+HSBC Large and Mid Cap Fund Direct Growth
+HSBC India Export Opportunities Fund Direct Growth
+HSBC Equity Savings Fund Direct Growth
+HSBC Value Fund Direct Growth
+HSBC Brazil Direct Plan Growth
+HSBC Multi Asset Allocation Fund Direct Growth
+HSBC Consumption Fund Direct Growth
+HSBC Credit Risk Fund Direct Growth
+HSBC ELSS Tax Saver Fund Direct Growth
+No Data Available
+Key information
+about HSBC Mutual Fund
+Mutual fund name
+Asset management company name
+AMC Setup Date
+27 May 2002
+AMC Incorporation Date
+Sponsor name
+HSBC Securities and Capital Markets (India) Private Limited
+Trustee organisation
+HSBC Trustees (India) Private Limited
+CIO
+Venugopal Manghat(Chief Investment Officer-Equity), Shriram Ramanathan(Chief Investment Officer-Debt)
+Mr. Kailash Kulkarni
+CEO
+Kailash Kulkarni(Chief Executive Officer)
+Compliance Officer
+Mr. Sumesh Kumar
+Total AUM (as of end of last quarter)
+Address
+9-11th Floor,NESCO - IT Park Bldg. 3,Western Express Highway, Goregaon East, Mumbai 400063
+Why invest with
+Groww
+— Registered with
+SEBI, AMFI
+BSE
+— Paperless sign up on web & app
+— Expert recommendations
+— ZERO fees !
+How can you invest in HSBC Mutual Funds in India?
+HSBC Mutual Funds online
+application process makes the entire process hassle-free and time-saving. Following are the steps necessary to invest in one of the leading mutual funds in India.
+Step 1. Log-in to your existing Groww account, or create a new account if you are a first-time investor.
+Step 2. You will have to upload a copy of identity proof issued by the Government of India. Documents like Voter ID, PAN Card, passport, Aadhaar, etc. is accepted.
+Step 3. Submit documents that will work as proof of address.
+Step 4. After completing the KYC paperwork, select a preferred investment period from the available options.
+Step 5. Choose from low, medium, or high-risk investment plans according to your risk appetite.
+Step 6. Select
+from the available options as your preferred investment choice.
+Step 7. Choose whether you want to invest a lump sum amount by selecting the “Invest One Time” option or invest via SIP with “Start SIP”.
+All your
+will reflect in your Groww account within 3 to 4 business days.
+Let's have a closer look
+Now let us jump and check about these top
+mutual fund schemes.
+Fund Performance:
+The fund's annualized returns for the past 3 years & 5 years has been around 19.65% & 20.12%. The HSBC Midcap Fund comes under the Equity category of HSBC Mutual Funds.
+Minimum Investment Amount:
+Lump sum minimum amount for HSBC Midcap Fund is ₹5,000 and for SIP, it is ₹500.
+Min Investment Amt
+₹5,000
+₹18,512Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 11.52% & 16.89%. The HSBC Small Cap Fund comes under the Equity category of HSBC Mutual Funds.
+Lump sum minimum amount for HSBC Small Cap Fund is ₹5,000 and for SIP, it is ₹500.
+₹19,099Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 17.43% & 6.77%. The HSBC Global Emerging Markets Fund comes under the Equity category of HSBC Mutual Funds.
+Lump sum minimum amount for HSBC Global Emerging Markets Fund is ₹5,000 and for SIP, it is ₹500.
+₹405Cr
+The HSBC Multi Cap Fund comes under the Equity category of HSBC Mutual Funds.
+Lump sum minimum amount for HSBC Multi Cap Fund is ₹5,000 and for SIP, it is ₹500.
+₹7,028Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 17.96% & 9.89%. The HSBC Asia Pacific (Ex Japan) Dividend Yield Fund comes under the Equity category of HSBC Mutual Funds.
+Lump sum minimum amount for HSBC Asia Pacific (Ex Japan) Dividend Yield Fund is ₹5,000 and for SIP, it is ₹1,000.
+₹75Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 13.75% & 15.17%. The HSBC Flexi Cap Fund comes under the Equity category of HSBC Mutual Funds.
+Lump sum minimum amount for HSBC Flexi Cap Fund is ₹5,000 and for SIP, it is ₹500.
+₹6,166Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 16.67% & 16.45%. The HSBC Large and Mid Cap Fund comes under the Equity category of HSBC Mutual Funds.
+Lump sum minimum amount for HSBC Large and Mid Cap Fund is ₹5,000 and for SIP, it is ₹500.
+₹6,571Cr
+The HSBC India Export Opportunities Fund comes under the Equity category of HSBC Mutual Funds.
+Lump sum minimum amount for HSBC India Export Opportunities Fund is ₹5,000 and for SIP, it is ₹500.
+₹1,376Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 12.42% & 11.71%. The HSBC Equity Savings Fund comes under the Hybrid category of HSBC Mutual Funds.
+Lump sum minimum amount for HSBC Equity Savings Fund is ₹5,000 and for SIP, it is ₹500.
+₹1,730Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 11.75% & 16.56%. The HSBC Value Fund comes under the Equity category of HSBC Mutual Funds.
+Lump sum minimum amount for HSBC Value Fund is ₹5,000 and for SIP, it is ₹500.
+₹16,072Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 2.23% & 7.34%. The HSBC Brazil Fund comes under the Equity category of HSBC Mutual Funds.
+Lump sum minimum amount for HSBC Brazil Fund is ₹5,000 and for SIP, it is ₹1,000.
+₹262Cr
+The HSBC Multi Asset Allocation Fund comes under the Hybrid category of HSBC Mutual Funds.
+Lump sum minimum amount for HSBC Multi Asset Allocation Fund is ₹5,000 and for SIP, it is ₹500.
+₹3,363Cr
+The HSBC Consumption Fund comes under the Equity category of HSBC Mutual Funds.
+Lump sum minimum amount for HSBC Consumption Fund is ₹5,000 and for SIP, it is ₹500.
+₹1,815Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 11.52% & 9.09%. The HSBC Credit Risk Fund comes under the Debt category of HSBC Mutual Funds.
+Lump sum minimum amount for HSBC Credit Risk Fund is ₹5,000 and for SIP, it is ₹1,000.
+₹435Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 14.12% & 14.03%. The HSBC ELSS Tax Saver Fund comes under the Equity category of HSBC Mutual Funds.
+Lump sum minimum amount for HSBC ELSS Tax Saver Fund is ₹500 and for SIP, it is ₹500.
+₹500
+₹4,220Cr
+View Mutual Funds from Other AMCs
+SEE ALL
+Explore all Mutual Funds on Groww
+AMC
+Vaishnavi Tech Park, South Tower, 3rd Floor
+Sarjapur Main Road, Bellandur, Bengaluru – 560103
+Karnataka
+Contact Us
+Download the App
+About Us
+Media & Press
+Careers
+Help & Support
+Trust & Safety
+Investor Relations
+PRODUCTS
+MTF
+ETF
+Groww Terminal
+915 Terminal
+Stock Screens
+Algo Trading
+Groww Charts
+Groww Digest
+Groww AMC
+PMS
+Bonds
+© 2016-
+2026
+Groww. All rights reserved.
+Version:
+8.3.2
+Share Market
+Funds By Groww
+Calculators
+Miscellaneous
+Top Gainers Stocks
+52 Weeks High Stocks
+Tata Motors
+NHPC
+ITC
+Wipro
+NTPC
+Top Losers Stocks
+52 Weeks Low Stocks
+IREDA
+State Bank of India
+Adani Power
+CDSL
+Cochin Shipyard
+SJVN
+Most Traded Stocks
+Stocks Market Calender
+Tata Steel
+Tata Power
+Bharat Heavy Electricals
+Indian Oil Corporation
+HUDCO
+SAIL
+Stocks Feed
+Suzlon Energy
+Zomato (Eternal)
+Yes Bank
+Infosys
+NBCC
+IRCTC
+Share Market Live Update
+FII DII Activity
+IRFC
+Bharat Electronics
+HDFC Bank
+Vedanta
+Reliance Power
+Jaiprakash Power Ventures
+Stocks Sectors
+NIFTY 50
+NIFTY Midcap 100
+NIFTY 100
+US Tech 100
+NIFTY Realty
+Nikkei index
+SENSEX
+NIFTY Smallcap 100
+NIFTY Auto
+Dow Jones Futures
+NIFTY PSU Bank
+NIFTY FMCG
+NIFTY BANK
+NIFTY MIDCAP 150
+KOSPI Index
+Dow Jones Index
+Gift Nifty
+BSE BANKEX
+India VIX
+NIFTY Pharma
+HANG SENG Index
+BSE 100
+FTSE 100 Index
+S&P 500
+NIFTY NEXT 50
+NIFTY Metal
+DAX Index
+NIFTY Fin Service
+CAC Index
+Nifty Pvt Bank
+NIFTY Bank Options
+SBI Options
+Bajaj Finance Options
+Axis Bank Options
+Hindustan Unilever Options
+NIFTY Bank Futures
+Finnifty Futures
+ITC Futures
+ICICI Bank Futures
+Biocon Futures
+Indusind Bank Futures
+Crude Oil Mini Future Price
+Gold Petal Future Price
+Silver Micro Future Price
+Nickel Future Price
+Natural Gas Mini MCX Option Chain
+Copper MCX Option Chain
+NIFTY 50 Options
+HDFC Bank Options
+Wipro Options
+DLF Options
+REC Options
+Yes Bank Futures
+Zomato Futures
+Ashok Leyland Futures
+HDFC Bank Futures
+UPL Futures
+Adani Enterprises Futures
+Gold Future Price
+Natural Gas Future Price
+Zinc Future Price
+Gold MCX Option Chain
+Gold Mini MCX Option Chain
+Commodities Expiry Calendar
+Bse Sensex Options
+Tata Steel Options
+NTPC Options
+Bajaj Auto Options
+Indusind Bank Options
+Tata Motors Futures
+Infosys Futures
+Asian Paints Futures
+Lupin Futures
+Cipla Futures
+IDFC First Bank Futures
+Gold Mini Future Price
+Natural Gas Mini Future Price
+Copper Future Price
+Crude Oil MCX Option Chain
+Silver MCX Option Chain
+Finnifty Options
+Infosys Options
+Asian Paints Options
+Coal India Options
+Ashok Leyland Options
+Tata Steel Futures
+BSE Sensex Futures
+Wipro Futures
+DLF Futures
+Bajaj Finance Futures
+Piramal Enterprises Futures
+Gold Ten Future Price
+Silver Future Price
+Aluminium Future Price
+Crude Oil Mini MCX Option Chain
+Silver Mini MCX Option Chain
+Tata Motors Options
+ITC Options
+ICICI Bank Options
+Adani Enterprises Options
+NIFTY 50 Futures
+Coal India Futures
+Axis Bank Futures
+Vedanta Futures
+Reliance Industries Futures
+Hindustan Copper Futures
+Crude Oil Future Price
+Gold Guinea Future Price
+Silver Mini Future Price
+Electricity Future Price
+Natural Gas MCX Option Chain
+Zinc MCX Option Chain
+MF Screener
+Debt Mutual Funds
+Best Multicap Mutual funds
+Best Contra Mutual funds
+Best Conservative Hybrid Mutual funds
+SBI Contra Fund
+Nippon India Nifty 500 Momentum 50 Index Fund
+HDFC Balanced Advantage Fund
+Quant Mid Cap Fund
+Bank of India Small Cap Fund
+Quant Multi Asset Fund
+Nippon India
+TATA
+Bandhan
+Edelweiss
+HSBC
+Union
+Quantum
+Shriram
+Compare Mutual Funds
+Best Debt Mutual funds
+Best Large Cap Mutual funds
+Best Value Oriented Mutual funds
+Parag Parikh Flexi Cap Fund
+HDFC Mid Cap Opportunities Fund
+Motilal Oswal Nifty India Defence Index Fund
+ICICI Prudential India Opportunities Fund
+Kotak Small Cap Fund
+Canara Robeco Bluechip Equity Fund
+GrowwMF
+Motilal Oswal
+Aditya Birla
+Axis
+Bank of India
+Bajaj Finserv
+Helios
+ITI
+Trust
+MF Knowledge Centre
+Best Equity Mutual funds
+Best Small Cap Mutual funds
+Best Arbitrage Mutual funds
+Motilal Oswal Midcap Fund
+SBI Small Cap Fund
+HDFC Small Cap Fund
+Kotak Multicap Fund
+ICICI Prudential Infrastructure Fund
+Bandhan Nifty Alpha 50 Index Fund
+SBI
+Quant
+Mirae Asset
+DSP
+Baroda BNP Paribas
+Mahindra Manulife
+Sundaram
+Samco
+Taurus
+Best Hybrid Mutual funds
+Best ELSS Mutual funds
+Best Dividend Yield Mutual funds
+Nippon India Small Cap Fund
+HDFC Flexi Cap Fund
+Tata Small Cap Fund
+Tata Ethical Fund
+Mirae Asset ELSS Tax Saver Fund
+Quant Infrastructure Fund
+HDFC
+PPFAS
+UTI
+Kotak Mahindra
+Zerodha
+Invesco
+Navi
+PGIM
+Mutual Funds Categories
+Best MidCap Mutual funds
+Best Sectoral Mutual funds
+Best Aggressive Hybrid Mutual funds
+Quant Small Cap Fund
+SBI Magnum Children's Benefit Fund
+UTI Nifty 50 Index Fund
+JM Flexicap Fund
+Franklin India Multi Cap Fund
+ICICI Prudential
+LIC
+Canara Robeco
+Whiteoak
+Franklin Templeton
+360 One
+Midcap
+Index
+Bank Nifty
+Nifty IT
+Commodity
+Healthcare
+Defence
+Groww Arbitrage Fund
+Groww ELSS Tax Saver Fund
+Groww Banking & Financial Services Fund
+Groww Gold ETF FOF
+Groww Gold ETF
+Groww Short Duration Fund
+Groww Aggressive Hybrid Fund
+Groww Nifty Smallcap 250 Index Fund
+Groww Multicap Fund
+Groww Nifty India Defence ETF
+Groww Liquid Fund
+Groww Dynamic Bond Fund
+Groww Nifty Non Cyclical Consumer Index Fund
+Groww Nifty India Railways PSU Index Fund
+Groww Nifty India Railways ETF
+Groww Large Cap Fund
+Groww Overnight Fund
+Groww Nifty EV & New Age Automotive ETF FoF
+Groww Nifty 200 ETF FoF
+Groww Value Fund
+Groww Nifty Total Market Index Fund
+Groww Nifty India Defence ETF FoF
+Groww Silver ETF
+RD Calculator
+HRA Calculator
+Home Loan EMI Calculator
+Lumpsum Calculator
+FD Calculator
+Salary Calculator
+ROI Calculator
+Stock Average Calculator
+EPF Calculator
+TDS Calculator
+MF Calculator
+SSY Calculator
+Income Tax Calculator
+EMI Calculator
+Step-Up SIP Calculator
+PPF Calculator
+GST Calculator
+Car Loan EMI Calculator
+What is IPO?
+How to Apply for an IPO
+Open IPOs
+What is Grey Market Premium?
+Upcoming IPOs
+Mainboard IPOs
+Closed IPOs
+SME IPOs
+IPO Subscription Status
+IPO Allotment Status
+NFO
+Minor Demat Account
+Invest in Gold
+Corporate Bonds
+Gold Rates
+Invest in Silver
+HUF Demat Account
+Silver Rates
+Sitemap
+Glossary
+NRI Demat Account
+Others:
+NSE
+MCX
+Terms and Conditions
+Policies and Procedures
+Regulatory & Other Info
+Privacy Policy
+Disclosure
+SMART ODR
+Download Forms
+Information Security Practices
+Investor Charter and Grievance
+Bug Bounty
+Groww Pay - Terms of use
+Groww Pay - Privacy policy
+Groww IFSC

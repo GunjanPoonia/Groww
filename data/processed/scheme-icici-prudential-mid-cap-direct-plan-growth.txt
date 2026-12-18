@@ -1,0 +1,798 @@
+Invest in Stocks
+Invest in stocks, ETFs, IPOs with fast orders. Track returns on your stock holdings and view real-time P&L on your positions.
+Intraday
+Monitor top intraday performers in real time
+ETF Screener
+Get the best of Mutual Funds and flexibility of Stocks
+Track upcoming and ongoing IPOs
+MTFs
+Buy now, pay later
+Stock Screener
+Filter based on RSI, PE ratio and more
+Stock Events
+Dividends, bonus, buybacks and more
+Demat Account
+Begin your stock market journey
+Share Market Today
+Live news updates from stock market
+Trade in Futures & Options
+Trade in F&O using the terminal. View charts, indicators, track your orders , P&L and watchlists in a single space
+Indices
+Track markets across the globe
+Terminal
+Track charts, orders, positions, watchlists in one place
+Option chain
+Analyse chains, view payoffs, create baskets
+Pledge
+Get extra balance for trading
+Commodities
+Trade in Crude Oil, Gold, Silver and more
+API trading
+Set up and execute trades through our API
+Invest in Mutual Funds
+Invest in direct mutual funds at zero charges via lump sump investments or SIPs
+Mutual Fund Houses
+Know about AMCs, funds, fund managers
+NFO’s
+Track all active NFOs in one place
+Mutual Funds by Groww
+Mutual funds by Groww designed for your investment goals
+Start SIP
+Build long-term wealth through disciplined monthly investing.
+Mutual Funds screener
+Filter funds based on risk, fund size and more
+Track Funds
+Import funds and track all investments in a single place
+Compare Funds
+More
+SIP calculator
+Estimate returns on a SIP
+Brokerage calculator
+Estimate charges for your trade/investment
+Margin calculator
+Estimate balance needed to buy/sell a stock
+SWP calculator
+Returns on your systematic withdrawal plan
+Pricing
+Brokerage and charges on Groww
+Blog
+Credit
+Loan against securities and Personal loan
++15.98
+3Y annualised
++0.52
+NAV: 17 Dec '26
+₹380.79
+Min. for SIP
+₹100
+Fund size (AUM)
+₹8,453.30 Cr
+Expense ratio
+1.06%
+Rating
+Return calculator
+Monthly investment
+₹5,000
+Over the past
+Total investment
+Would've become
+Historic returns
+Returns
+1 year
+₹60,000
+₹62,287
+3.81
+3 years
+₹1,80,000
+₹2,11,116
+17.29
+5 years
+₹3,00,000
+₹4,56,943
+52.31
+10 years
+₹6,00,000
+₹15,52,889
+158.81
+Holdings (
+Name
+Sector
+Instruments
+Assets
+Multi Commodity Exchange Of India Ltd
+Financial
+Equity
+6.35%
+Hindustan Petroleum Corporation Ltd
+Energy & Utilities
+5.63%
+Apar Industries Ltd
+Industrials
+4.53%
+BSE Ltd
+4.49%
+Jindal Steel & Power Ltd
+Materials
+3.77%
+Prestige Estates Projects Ltd
+Real Estate
+3.22%
+APL Apollo Tubes Ltd
+2.79%
+PB Fintech Ltd
+2.73%
+Jindal Stainless Ltd
+2.70%
+Bharat Forge Ltd
+Consumer Discretionary
+2.55%
+Muthoot Finance Ltd
+2.47%
+Kei Industries Ltd
+2.40%
+Navin Fluorine International Ltd
+2.35%
+UPL Ltd
+2.33%
+KPR Mills Ltd
+2.20%
+Sona BLW Precision Forgings Ltd
+1.96%
+Nippon Life India Asset Management Ltd
+1.93%
+UNO Minda Ltd
+1.92%
+Repo
+Unspecified
+1.91%
+GE T&D India Ltd
+1.88%
+Dixon Technologies (India) Ltd
+Technology
+1.76%
+Hitachi Energy India Ltd
+1.75%
+Godrej Properties Ltd
+1.69%
+IIFL Wealth Management Ltd
+1.68%
+SRF Ltd
+1.58%
+Vedanta Aluminium Metal Ltd
+1.53%
+Cummins India Ltd
+1.51%
+Gujarat Fluorochemicals Ltd
+1.35%
+Samvardhana Motherson International Ltd
+1.32%
+Escorts Kubota Ltd
+1.31%
+Indusind Bank Ltd
+1.29%
+Schaeffler India Ltd
+1.23%
+Lenskart Solutions Ltd.
+1.18%
+Welspun Corp Ltd
+1.12%
+Oberoi Realty Ltd
+1.07%
+Steel Authority Of India Ltd
+1.05%
+Supreme Industries Ltd
+1.02%
+Vedanta Ltd
+0.97%
+Thermax Ltd
+0.92%
+Polycab India Ltd
+0.86%
+National Aluminium Company Ltd
+0.83%
+Voltas Ltd
+0.81%
+Coromandel International Ltd
+0.80%
+BEML Ltd
+0.78%
+Blue Star Ltd
+0.75%
+Dr. Reddy's Laboratories Ltd
+Healthcare
+0.74%
+Jyoti CNC Automation Ltd.
+0.70%
+Astral Ltd
+0.64%
+Grindwell Norton Ltd
+0.63%
+Deepak Nitrite Ltd
+0.58%
+Ambuja Cements Ltd
+0.57%
+FSN E-Commerce Ventures Ltd
+0.53%
+One 97 Communications Ltd
+0.44%
+Endurance Technologies Ltd
+0.43%
+Aarti Industries Ltd
+0.36%
+SBI Cards & Payments Services Ltd
+0.35%
+Piramal Pharma Ltd
+0.31%
+Indian Railway Catering & Tourism Corporation Ltd
+0.30%
+IRB Infrastructure Developers Ltd
+0.28%
+Ather Energy Ltd.
+0.27%
+Bharat Heavy Electricals Ltd
+0.26%
+Cash Margin
+0.25%
+Neogen Chemicals Ltd
+Atul Ltd
+Syngene International Ltd
+0.22%
+Ratnamani Metals & Tubes Ltd
+0.16%
+JSW Infrastructure Ltd
+MRF Ltd
+Premier Energies Ltd.
+0.15%
+Interglobe Aviation Ltd
+0.13%
+Balkrishna Industries Ltd
+Honeywell Automation India Ltd
+0.12%
+DEWAN HOUSING FINANCE CORP. LTD. EQ
+0.11%
+Carborundum Universal Ltd
+JK Cement Ltd
+0.10%
+Vedanta Iron And Steel Ltd
+0.09%
+PI Industries Ltd
+Hindustan Zinc Ltd
+0.08%
+Astrazeneca Pharma India Ltd
+0.05%
+Tube Investments Of India Ltd
+0.04%
+ACC Ltd
+Kajaria Ceramics Ltd
+0.02%
+Astec Lifesciences Ltd
+0.01%
+Camlin Fine Sciences Ltd
+Bosch Ltd
+0.00%
+Crisil Ltd
+Net Current Assets
+SBI Cards & Payments Services Ltd Futures
+Futures
+-0.16%
+Net Payables
+-0.23%
+Minimum investments
+Min. for 1st investment
+Min. for 2nd investment
+Understand terms
+Annualised returns
+Average of the yearly returns of a mutual fund over a given period.
+Absolute returns
+The total return of a mutual fund over a given period.
+Returns and rankings
+10Y
+All
+Fund returns
++16.0%
++16.9%
++17.3%
++18.8%
+Category average (
+Equity Mid Cap
++13.1%
++15.1%
++17.2%
++18.4%
+Rank (
+A fee payable to a mutual fund house for managing your mutual fund investments. It is the total percentage of a company's fund assets used for administrative, management, advertising, and other expenses.
+Tax
+A percentage of your capital gains payable to the government upon exiting your mutual fund investments. Taxation is categorized as long-term capital gains (LTCG) and short-term capital gains (STCG) depending on your holding period and the type of fund.
+Exit load
+A fee payable to a mutual fund house for exiting a fund (fully or partially) before the completion of a specified period from the date of investment.
+Stamp duty
+A form of tax payable for the purchase or sale of an asset or security.
+18 May 2015
+Exit load of 1% if redeemed within 1 year.
+15 Apr 2014
+Exit load of 1% if redeemed within 18 months
+01 Jan 2013
+Exit load of 1% if redeemed upto 1 year
+Exit load, stamp duty and tax
+Stamp duty on investment:
+0.005% (from July 1st, 2020)
+from July 1st 2020
+Tax implication
+If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.
+Compare similar funds
+Fund Size(Cr)
+Invesco India Mid Cap Fund Direct Growth
++18.99%
++22.98%
+18,790.41
+HSBC Midcap Fund Direct Growth
++23.47%
++19.65%
+18,512.78
+WhiteOak Capital Mid Cap Fund Direct Growth
++14.01%
++17.69%
+8,759.60
+Edelweiss Mid Cap Direct Plan Growth
++7.03%
++15.89%
+20,753.35
+Nippon India Growth Mid Cap Fund Direct Growth
++9.21%
++13.47%
+53,832.19
+Compare
+Fund management
+Education
+Ms. D'Silva is CA and BAF
+Experience
+She joined ICICI Prudential AMC Limited in September 2016.
+Also manages these schemes
+ICICI Prudential Mid Cap Direct Plan Growth
+ICICI Prudential Large & Mid Cap Fund Direct Plan Growth
+ICICI Prudential Balanced Advantage Direct Growth
+ICICI Prudential Value Direct Growth
+ICICI Prudential Banking and Financial Services Direct Plan Growth
+ICICI Prudential Multi Cap Fund Direct Growth
+ICICI Prudential Multi Asset Allocation Fund Direct Growth
+ICICI Prudential Large Cap Fund Direct Growth
+ICICI Prudential Arbitrage Direct Growth
+ICICI Prudential Infrastructure Direct Growth
+ICICI Prudential Focused Fund Direct Growth
+ICICI Prudential Liquid Fund Direct Plan Growth
+ICICI Prudential Conservative Hybrid Fund Direct Growth
+ICICI Prudential Exports and Services Fund Direct Growth
+ICICI Prudential Multi Sector Passive FoF Direct Growth
+ICICI Prudential Dynamic Asset Allocation Active FoF Direct Growth
+ICICI Prudential Aggressive Hybrid Fund Direct Growth
+ICICI Prudential ELSS Tax Saver Fund Direct Growth
+ICICI Prudential Children's Fund Direct Growth
+ICICI Prudential Technology Direct Plan Growth
+ICICI Prudential US Bluechip Equity Direct Plan Growth
+ICICI Prudential Active Momentum Fund Direct Growth
+ICICI Prudential Diversified Equity All Cap Active FoF Direct Growth
+ICICI Prudential Multi Asset Active FoF Direct Growth
+ICICI Prudential Dynamic Asset Allocation Passive FoF Direct Growth
+iSIF Active Asset Allocator Long Short Fund Direct Growth
+ICICI Prudential Equity Savings Fund Direct Growth
+ICICI Prudential Global Stable Equity Fund (FOF) Direct Growth
+ICICI Prudential Dividend Yield Fund Direct Growth
+ICICI Prudential Long Term Wealth Enhancement Fund Direct Growth
+ICICI Prudential Housing Opportunities Fund Direct Growth
+ICICI Prudential Transportation and Logistics Fund Direct Growth
+ICICI Prudential Innovation Fund Direct Growth
+ICICI Prudential Energy Opportunities Fund Direct Growth
+ICICI Prudential MNC Fund Direct Growth
+ICICI Prudential Global Advantage Fund (FOF) Direct Growth
+ICICI Prudential Commodities Fund Direct Growth
+ICICI Prudential Healthcare Fund Direct Growth
+ICICI Prudential Diversified Equity All Cap Omni FoF Direct Growth
+ICICI Prudential Manufacturing Fund Direct Growth
+ICICI Prudential ESG Exclusionary Strategy Fund Direct Growth
+ICICI Prudential Flexi Cap Fund Direct Growth
+ICICI Prudential India Opportunities Fund Direct Growth
+ICICI Prudential Retirement Fund Pure Equity Plan Direct Growth
+ICICI Prudential Retirement Fund Hybrid Aggressive Plan Direct Growth
+ICICI Prudential NASDAQ 100 Index Fund Direct Growth
+ICICI Prudential Retirement Fund Hybrid Conservative Plan Direct Growth
+ICICI Prudential Retirement Fund Pure Debt Plan Direct Growth
+ICICI Prudential Passive Multi Asset FoF Direct Growth
+ICICI Prudential Strategic Metal and Energy Equity FoF Direct Growth
+Mr. Kumar is a PGDM (IIM) and B.Tech in Electrical Engineering (IIT).
+Prior to joining ICICI Prudential Mutual Fund, he has worked with East Bridge Advisors Pvt. Ltd, Nomura Financial Advisory & Securities, Merrill Lynch and Cypress Semiconductors.
+About
+ICICI Prudential Mid Cap Direct Plan Growth is a Equity Mutual Fund Scheme launched by ICICI Prudential Mutual Fund. This scheme was made available to investors on 12 Oct 1993. Sharmila D'Silva is the Current Fund Manager of ICICI Prudential Mid Cap Direct Plan Growth fund. The fund currently has an Asset Under Management(AUM) of ₹11,93,706 Cr and the Latest NAV as of 17 Dec 2026 is ₹380.79.
+The ICICI Prudential Mid Cap Direct Plan Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year.
+Investment Objective
+This scheme aims to generate long term capital appreciation by investing in diversified midcap stocks portfolio. It will predominantly invest in companies with market capitalization falling between the lowest and the highest market capitalisation among the constituents of Nifty Midcap 100 Index.
+Fund benchmark
+NIFTY Midcap 150 Total Return Index
+Scheme Information Document(SID)
+Fund house
+ICICI Prudential Mutual Fund
+Rank (total assets)
+#3 in India
+Total AUM
+₹11,93,705.69 Cr
+Date of Incorporation
+12 Oct 1993
+Phone
+E-mail
+Website
+http://www.icicipruamc.com
+Launch Date
+Address
+One BKC , A Wing ,13th Floor, Bandra Kurla Complex, Mumbai 400051
+Custodian
+SBI SG Global Securities Services Pvt.Ltd.
+Registrar & Transfer Agent
+Cams
+Email
+[email protected]
+www.camsonline.com
+7th Floor, Tower II, Rayala Towers, 158, Anna Salai,
+Vaishnavi Tech Park, South Tower, 3rd Floor
+Sarjapur Main Road, Bellandur, Bengaluru – 560103
+Karnataka
+Contact Us
+Download the App
+GROWW
+About Us
+Media & Press
+Careers
+Help & Support
+Trust & Safety
+Investor Relations
+PRODUCTS
+MTF
+ETF
+Groww Terminal
+915 Terminal
+Stock Screens
+Algo Trading
+Groww Charts
+Groww Digest
+Groww AMC
+PMS
+Bonds
+© 2016-
+2026
+Groww. All rights reserved.
+Version:
+8.3.2
+Share Market
+Funds By Groww
+Calculators
+Miscellaneous
+Top Gainers Stocks
+52 Weeks High Stocks
+Tata Motors
+NHPC
+ITC
+Wipro
+BSE
+NTPC
+Top Losers Stocks
+52 Weeks Low Stocks
+IREDA
+State Bank of India
+Adani Power
+CDSL
+Cochin Shipyard
+SJVN
+Most Traded Stocks
+Stocks Market Calender
+Tata Steel
+Tata Power
+Bharat Heavy Electricals
+Indian Oil Corporation
+HUDCO
+SAIL
+Stocks Feed
+Suzlon Energy
+Zomato (Eternal)
+Yes Bank
+Infosys
+NBCC
+IRCTC
+Share Market Live Update
+FII DII Activity
+IRFC
+Bharat Electronics
+HDFC Bank
+Vedanta
+Reliance Power
+Jaiprakash Power Ventures
+Stocks Sectors
+NIFTY 50
+NIFTY Midcap 100
+NIFTY 100
+US Tech 100
+NIFTY Realty
+Nikkei index
+SENSEX
+NIFTY Smallcap 100
+NIFTY Auto
+Dow Jones Futures
+NIFTY PSU Bank
+NIFTY FMCG
+NIFTY BANK
+NIFTY MIDCAP 150
+KOSPI Index
+Dow Jones Index
+Gift Nifty
+BSE BANKEX
+India VIX
+NIFTY Pharma
+HANG SENG Index
+BSE 100
+FTSE 100 Index
+S&P 500
+NIFTY NEXT 50
+NIFTY Metal
+DAX Index
+NIFTY Fin Service
+CAC Index
+Nifty Pvt Bank
+NIFTY Bank Options
+SBI Options
+Bajaj Finance Options
+Axis Bank Options
+Hindustan Unilever Options
+NIFTY Bank Futures
+Finnifty Futures
+ITC Futures
+ICICI Bank Futures
+Biocon Futures
+Indusind Bank Futures
+Crude Oil Mini Future Price
+Gold Petal Future Price
+Silver Micro Future Price
+Nickel Future Price
+Natural Gas Mini MCX Option Chain
+Copper MCX Option Chain
+NIFTY 50 Options
+HDFC Bank Options
+Wipro Options
+DLF Options
+REC Options
+Yes Bank Futures
+Zomato Futures
+Ashok Leyland Futures
+HDFC Bank Futures
+UPL Futures
+Adani Enterprises Futures
+Gold Future Price
+Natural Gas Future Price
+Zinc Future Price
+Gold MCX Option Chain
+Gold Mini MCX Option Chain
+Commodities Expiry Calendar
+Bse Sensex Options
+Tata Steel Options
+NTPC Options
+Bajaj Auto Options
+Indusind Bank Options
+Tata Motors Futures
+Infosys Futures
+Asian Paints Futures
+Lupin Futures
+Cipla Futures
+IDFC First Bank Futures
+Gold Mini Future Price
+Natural Gas Mini Future Price
+Copper Future Price
+Crude Oil MCX Option Chain
+Silver MCX Option Chain
+Finnifty Options
+Infosys Options
+Asian Paints Options
+Coal India Options
+Ashok Leyland Options
+Tata Steel Futures
+BSE Sensex Futures
+Wipro Futures
+DLF Futures
+Bajaj Finance Futures
+Piramal Enterprises Futures
+Gold Ten Future Price
+Silver Future Price
+Aluminium Future Price
+Crude Oil Mini MCX Option Chain
+Silver Mini MCX Option Chain
+Tata Motors Options
+ITC Options
+ICICI Bank Options
+Adani Enterprises Options
+NIFTY 50 Futures
+Coal India Futures
+Axis Bank Futures
+Vedanta Futures
+Reliance Industries Futures
+Hindustan Copper Futures
+Crude Oil Future Price
+Gold Guinea Future Price
+Silver Mini Future Price
+Electricity Future Price
+Natural Gas MCX Option Chain
+Zinc MCX Option Chain
+MF Screener
+Debt Mutual Funds
+Best Multicap Mutual funds
+Best Contra Mutual funds
+Best Conservative Hybrid Mutual funds
+SBI Contra Fund
+Nippon India Nifty 500 Momentum 50 Index Fund
+HDFC Balanced Advantage Fund
+Quant Mid Cap Fund
+Bank of India Small Cap Fund
+Quant Multi Asset Fund
+Nippon India
+TATA
+Bandhan
+Edelweiss
+HSBC
+Union
+Quantum
+Shriram
+Compare Mutual Funds
+Best Debt Mutual funds
+Best Large Cap Mutual funds
+Best Value Oriented Mutual funds
+Parag Parikh Flexi Cap Fund
+HDFC Mid Cap Opportunities Fund
+Motilal Oswal Nifty India Defence Index Fund
+ICICI Prudential India Opportunities Fund
+Kotak Small Cap Fund
+Canara Robeco Bluechip Equity Fund
+GrowwMF
+Motilal Oswal
+Aditya Birla
+Axis
+Bank of India
+Bajaj Finserv
+Helios
+ITI
+Trust
+MF Knowledge Centre
+Best Equity Mutual funds
+Best Small Cap Mutual funds
+Best Arbitrage Mutual funds
+Motilal Oswal Midcap Fund
+SBI Small Cap Fund
+HDFC Small Cap Fund
+Kotak Multicap Fund
+ICICI Prudential Infrastructure Fund
+Bandhan Nifty Alpha 50 Index Fund
+SBI
+Quant
+Mirae Asset
+DSP
+Baroda BNP Paribas
+Mahindra Manulife
+Sundaram
+Samco
+Taurus
+Best Hybrid Mutual funds
+Best ELSS Mutual funds
+Best Dividend Yield Mutual funds
+Nippon India Small Cap Fund
+HDFC Flexi Cap Fund
+Tata Small Cap Fund
+Tata Ethical Fund
+Mirae Asset ELSS Tax Saver Fund
+Quant Infrastructure Fund
+HDFC
+PPFAS
+UTI
+Kotak Mahindra
+Zerodha
+Invesco
+Navi
+PGIM
+Mutual Funds Categories
+Best MidCap Mutual funds
+Best Sectoral Mutual funds
+Best Aggressive Hybrid Mutual funds
+Quant Small Cap Fund
+SBI Magnum Children's Benefit Fund
+UTI Nifty 50 Index Fund
+JM Flexicap Fund
+HSBC Small Cap Fund
+Franklin India Multi Cap Fund
+ICICI Prudential
+LIC
+Canara Robeco
+Whiteoak
+Franklin Templeton
+360 One
+International
+Silver
+Midcap
+Liquid
+Debt
+Index
+Bank Nifty
+Nifty IT
+Commodity
+Gold
+Defence
+Groww Arbitrage Fund
+Groww ELSS Tax Saver Fund
+Groww Banking & Financial Services Fund
+Groww Gold ETF FOF
+Groww Gold ETF
+Groww Short Duration Fund
+Groww Aggressive Hybrid Fund
+Groww Nifty Smallcap 250 Index Fund
+Groww Multicap Fund
+Groww Nifty India Defence ETF
+Groww Liquid Fund
+Groww Dynamic Bond Fund
+Groww Nifty Non Cyclical Consumer Index Fund
+Groww Nifty India Railways PSU Index Fund
+Groww Nifty India Railways ETF
+Groww Large Cap Fund
+Groww Overnight Fund
+Groww Nifty EV & New Age Automotive ETF FoF
+Groww Nifty 200 ETF FoF
+Groww Value Fund
+Groww Nifty Total Market Index Fund
+Groww Nifty India Defence ETF FoF
+Groww Silver ETF
+RD Calculator
+HRA Calculator
+Home Loan EMI Calculator
+Lumpsum Calculator
+FD Calculator
+Salary Calculator
+ROI Calculator
+Stock Average Calculator
+EPF Calculator
+TDS Calculator
+MF Calculator
+SSY Calculator
+Income Tax Calculator
+EMI Calculator
+Step-Up SIP Calculator
+PPF Calculator
+GST Calculator
+Car Loan EMI Calculator
+What is IPO?
+How to Apply for an IPO
+Open IPOs
+What is Grey Market Premium?
+Upcoming IPOs
+Mainboard IPOs
+Closed IPOs
+SME IPOs
+IPO Subscription Status
+IPO Allotment Status
+NFO
+Minor Demat Account
+Invest in Gold
+Corporate Bonds
+Gold Rates
+Invest in Silver
+HUF Demat Account
+Silver Rates
+Sitemap
+Glossary
+NRI Demat Account
+Others:
+NSE
+MCX
+Terms and Conditions
+Policies and Procedures
+Regulatory & Other Info
+Privacy Policy
+Disclosure
+SMART ODR
+Download Forms
+Information Security Practices
+Investor Charter and Grievance
+Bug Bounty
+Groww Pay - Terms of use
+Groww Pay - Privacy policy
+Groww IFSC
+Others

@@ -1,0 +1,969 @@
+Invest in Stocks
+Invest in stocks, ETFs, IPOs with fast orders. Track returns on your stock holdings and view real-time P&L on your positions.
+Intraday
+Monitor top intraday performers in real time
+ETF Screener
+Get the best of Mutual Funds and flexibility of Stocks
+Track upcoming and ongoing IPOs
+MTFs
+Buy now, pay later
+Stock Screener
+Filter based on RSI, PE ratio and more
+Stock Events
+Dividends, bonus, buybacks and more
+Demat Account
+Begin your stock market journey
+Share Market Today
+Live news updates from stock market
+Trade in Futures & Options
+Trade in F&O using the terminal. View charts, indicators, track your orders , P&L and watchlists in a single space
+Indices
+Track markets across the globe
+Terminal
+Track charts, orders, positions, watchlists in one place
+Option chain
+Analyse chains, view payoffs, create baskets
+Pledge
+Get extra balance for trading
+Commodities
+Trade in Crude Oil, Gold, Silver and more
+API trading
+Set up and execute trades through our API
+Invest in Mutual Funds
+Invest in direct mutual funds at zero charges via lump sump investments or SIPs
+Mutual Fund Houses
+Know about AMCs, funds, fund managers
+NFO’s
+Track all active NFOs in one place
+Mutual Funds by Groww
+Mutual funds by Groww designed for your investment goals
+Start SIP
+Build long-term wealth through disciplined monthly investing.
+Mutual Funds screener
+Filter funds based on risk, fund size and more
+Track Funds
+Import funds and track all investments in a single place
+Compare Funds
+More
+SIP calculator
+Estimate returns on a SIP
+Brokerage calculator
+Estimate charges for your trade/investment
+Margin calculator
+Estimate balance needed to buy/sell a stock
+SWP calculator
+Returns on your systematic withdrawal plan
+Pricing
+Brokerage and charges on Groww
+Blog
+Credit
+Loan against securities and Personal loan
++18.09
+3Y annualised
++0.31
+NAV: 17 Dec '26
+₹56.70
+Min. for SIP
+₹100
+Fund size (AUM)
+₹38,707.51 Cr
+Expense ratio
+0.69%
+Rating
+Return calculator
+Monthly investment
+₹5,000
+Over the past
+Total investment
+Would've become
+Historic returns
+Returns
+6 months
+₹30,000
+₹30,345
+1.15
+1 year
+₹60,000
+₹64,235
+7.06
+3 years
+₹1,80,000
+₹2,12,696
+18.16
+5 years
+₹3,00,000
+₹4,98,731
+66.24
+Holdings (
+271
+Name
+Sector
+Instruments
+Assets
+Reverse Repo
+Unspecified
+9.06%
+Sobha Ltd
+Real Estate
+Equity
+2.91%
+State Bank of India
+Financial
+2.61%
+HDFC Bank Ltd
+2.22%
+Cholamandalam Financial Holdings Ltd
+2.20%
+REC Ltd
+2.01%
+LT Foods Ltd
+Consumer Staples
+1.89%
+Cyient Ltd
+Technology
+1.81%
+The South Indian Bank Ltd
+1.77%
+Power Finance Corporation Ltd
+1.57%
+The Karnataka Bank Ltd
+1.53%
+Jubilant Pharmova Ltd
+Healthcare
+1.51%
+Paradeep Phosphates Ltd
+Materials
+1.31%
+Arvind Ltd
+Consumer Discretionary
+1.30%
+Adani Wilmar Ltd
+1.28%
+PNB Housing Finance Ltd
+1.27%
+Sky Gold Ltd
+1.14%
+Yatharth Hospital & Trauma Care Services Ltd.
+1.13%
+General Insurance Corporation of India Ltd
+1.11%
+EPL Ltd
+1.10%
+Strides Pharma Science Ltd
+1.04%
+Shaily Engineering Plastics Ltd
+1.01%
+Century Textiles & Industries Ltd
+0.93%
+Crompton Greaves Consumer Electricals Ltd
+0.89%
+eClerx Services Ltd
+0.86%
+The Great Eastern Shipping Company Ltd
+Energy & Utilities
+0.82%
+DCB Bank Ltd
+0.81%
+Rashi Peripherals Ltd.
+0.80%
+Godawari Power & Ispat Ltd
+0.79%
+Manappuram Finance Ltd
+Angel One Ltd
+0.77%
+Aptus Value Housing Finance India Ltd
+0.76%
+Mastek Ltd
+0.70%
+Prestige Estates Projects Ltd
+Fedbank Financial Services Ltd.
+P N Gadgil Jewellers Ltd.
+Info Edge (India) Ltd
+Jubilant Ingrevia Ltd
+Godrej Industries Ltd
+Diversified
+0.68%
+ICICI Lombard General Insurance Company Ltd
+0.66%
+Glenmark Pharmaceuticals Ltd
+0.65%
+Piramal Pharma Ltd
+0.61%
+Sundaram-Clayton Ltd
+0.60%
+Repco Home Finance Ltd
+Inox Green Energy Services Ltd
+Industrials
+0.58%
+LIC Housing Finance Ltd
+0.57%
+V2 Retail Ltd
+TARC Ltd
+Nitin Spinners Ltd
+0.55%
+Shilpa Medicare Ltd
+0.51%
+Arvind Smartspaces Ltd
+Kotak Mahindra Bank Ltd
+0.50%
+Saatvik Green Energy Ltd.
+Nazara Technologies Ltd
+0.49%
+Sanathan Textiles Ltd.
+Knowledge Realty Trust
+Real Estate Investment Trusts
+0.47%
+Birla Corporation Ltd
+0.46%
+Hindustan Zinc Ltd
+0.45%
+One 97 Communications Ltd
+PCBL Ltd
+0.44%
+Sterlite Technologies Ltd
+Axis Bank Ltd
+0.42%
+Senco Gold Ltd.
+Vedanta Aluminium Metal Ltd
+Suven Pharmaceuticals Ltd
+0.41%
+Electronics Mart India Ltd
+0.39%
+Indusind Bank Ltd
+0.38%
+Vikram Solar Ltd.
+Deepak Fertilisers & Petrochemicals Corporation Ltd
+0.37%
+RHI Magnesita India Ltd
+Glenmark Life Sciences Ltd
+Meghmani Finechem Ltd
+0.36%
+Apar Industries Ltd
+0.35%
+Pennar Industries Ltd
+0.34%
+Just Dial Ltd
+Aditya Birla Sun Life AMC Ltd
+Kirloskar Ferrous Industries Ltd
+0.33%
+Akums Drugs And Pharmaceuticals Ltd.
+Pace Digitek Ltd.
+National Aluminium Company Ltd
+0.32%
+Redington Ltd
+Swiggy Ltd.
+Tata Communications Ltd
+0.31%
+JSW Cement Ltd.
+Grasim Industries Ltd
+0.30%
+Wockhardt Ltd
+SH Kelkar & Co Ltd
+Afcom Holdings Ltd.
+Sagility India Ltd.
+Elevate Campuses Ltd.
+Neuland Laboratories Ltd
+0.29%
+Sequent Scientific Ltd
+Inox Wind Ltd
+SIS Ltd
+Max Estates Ltd
+Can Fin Homes Ltd
+0.28%
+Emami Ltd
+Kirloskar Oil Engines Ltd
+Skipper Ltd
+Nuvama Wealth Management Ltd
+Vintage Coffee & Beverages Ltd
+TruAlt Bioenergy Ltd.
+CSB Bank Ltd
+0.27%
+Heritage Foods Ltd
+Mahindra Lifespace Developers Ltd
+Hi-Tech Pipes Ltd
+Bank Of Baroda
+0.26%
+Kilburn Engineering Ltd
+E2E Networks Ltd
+Signatureglobal (India) Ltd.
+EFC (I) Ltd
+0.25%
+Marksans Pharma Ltd
+INDO-MIM Ltd.
+NCC Ltd
+0.24%
+Quess Corp Ltd
+Awfis Space Solutions Ltd.
+Onesource Specialty Pharma Ltd
+Edelweiss Financial Services Ltd
+0.23%
+Kolte Patil Developers Ltd
+Eris Lifesciences Ltd
+Updater Services Ltd.
+ACME Solar Holdings Ltd.
+INEOS Styrolution India Ltd
+0.22%
+Ujjivan Small Finance Bank Ltd
+Medplus Health Services Ltd
+HEG Graphite Ltd
+Tilaknagar Industries Ltd
+0.21%
+Oil India Ltd
+Ethos Ltd
+KFin Technologies Ltd
+Clean Max Enviro Energy Solutions Ltd.
+Sansera Engineering Ltd
+0.20%
+Sapphire Foods India Ltd
+Amara Raja Batteries Ltd
+0.19%
+Hindustan Petroleum Corporation Ltd
+The Jammu & Kashmir Bank Ltd
+Steel Authority Of India Ltd
+Krishna Institute Of Medical Sciences Ltd
+Stove Kraft Ltd
+Juniper Hotels Ltd.
+Astrazeneca Pharma India Ltd
+0.18%
+Kewal Kiran Clothing Ltd
+Power Mech Projects Ltd
+SIRCA Paints India Ltd
+Star Health & Allied Insurance Co. Ltd
+Brigade Hotel Ventures Ltd.
+Pondy Oxides & Chemicals Ltd
+0.17%
+Union Bank of India
+Zomato Ltd
+GMM Pfaudler Ltd
+0.16%
+Sudarshan Chemical Industries Ltd
+NTPC Green Energy Ltd.
+Alicon Castalloy Ltd
+0.15%
+KEC International Ltd
+Samvardhana Motherson International Ltd
+NLC India Ltd
+Sunteck Realty Ltd
+VRL Logistics Ltd
+Keystone Realtors Ltd
+Aegis Vopak Terminals Ltd.
+Jyothy Labs Ltd
+0.14%
+Birlasoft Ltd
+Computer Age Management Services Ltd
+Archean Chemical Industries Ltd
+Asset Reconstruction Company (India) Ltd.
+Blue Star Ltd
+0.13%
+CESC Ltd
+Dhanuka Agritech Ltd
+Usha Martin Ltd
+Jupiter Wagons Ltd
+Satin Creditcare Network Ltd
+Krsnaa Diagnostics Ltd
+ideaForge Technology Ltd.
+Apeejay Surrendra Park Hotels Ltd.
+Orchid Pharma Ltd
+0.12%
+Time Technoplast Ltd
+Vishnu Chemicals Ltd
+Narayana Hrudayalaya Ltd
+GPT Healthcare Ltd.
+Bagmane Prime Office REIT
+Aarti Industries Ltd
+0.11%
+The Ramco Cements Ltd
+Metropolis Healthcare Ltd
+UTI Asset Management Company Ltd
+Pine Labs Ltd.
+Varmora Granito Ltd.
+Ellenbarrie Industrial Gases Ltd
+0.10%
+Finolex Cables Ltd
+Zee Entertainment Enterprises Ltd
+Aditya Birla Fashion and Retail Ltd
+Amanta Healthcare Ltd.
+Happiest Minds Technologies Ltd
+Clean Science And Technology Ltd
+Eureka Forbes Ltd
+EPACK Durable Ltd.
+JK Lakshmi Cement Ltd
+0.09%
+Vedant Fashions Ltd
+Landmark Cars Ltd
+Amir Chand Jagdish Kumar (Exports) Ltd.
+Greenply Industries Ltd
+0.08%
+HEG Ltd
+Jindal Saw Ltd
+Voltamp Transformers Ltd
+TD Power Systems Ltd
+Anlon Technology Solutions Ltd.
+L. T. Elevator Ltd.
+Bharat Coking Coal Ltd.
+Laser Power & Infra Ltd.
+Lumino Industries Ltd.
+Bombay Burmah Trading Corporation Ltd
+0.07%
+Kamdhenu Ltd
+Indus Towers Ltd
+Suryoday Small Finance Bank Ltd
+Five-Star Business Finance Ltd
+Greenpanel Industries Ltd
+Flair Writing Industries Ltd.
+Nephrocare Health Services Ltd.
+ESDS Software Solution Ltd.
+Exide Industries Ltd
+0.06%
+Filatex India Ltd
+Rane Holdings Ltd
+Gulf Oil Lubricants India Ltd
+Orient Electric Ltd
+Indiamart Intermesh Ltd
+Windlas Biotech Ltd
+Ventive Hospitality Ltd.
+JM Financial Ltd
+0.05%
+Others Mrgn Money
+Margin Money
+Cash Margin
+Interarch Building Products Ltd.
+Ecos (India) Mobility & Hospitality Ltd.
+Oswal Pumps Ltd.
+OnEMI Technology Solutions Ltd.
+Biocon Ltd
+0.04%
+FDC Ltd
+Safari Industries (India) Ltd
+Moil Ltd
+Bansal Wire Industries Ltd.
+Excelsoft Technologies Ltd.
+Knack Packaging Ltd.
+Arvind Fashions Ltd
+0.03%
+IRM Energy Ltd.
+Innova Captab Ltd.
+Zinka Logistics Solutions Ltd.
+Bluspring Enterprises Ltd
+Digitide Solutions Ltd
+All Time Plastics Ltd.
+Horizon Reclaim (India) Ltd
+Hexagon Nutrition Ltd.
+Jio Platforms Ltd
+Chemplast Sanmar Ltd
+0.02%
+Thirumalai Chemicals Ltd
+Concord Enviro Systems Ltd.
+Finbud Financial Services Ltd.
+Wakefit Innovations Ltd.
+Vedanta Power Ltd
+Kusumgar Ltd.
+TVS Holdings Ltd. (Non-convertible Preference Share) A**
+Non Convertible Debenture
+Butterfly Gandhimathi Appliances Ltd
+0.01%
+Natco Pharma Ltd
+Cash
+Gujarat Gas Ltd
+Affle (India) Ltd
+Yatra Online Ltd.
+Bajel Projects Ltd
+DAM Capital Advisors Ltd.
+GK Energy Ltd.
+GSPL Transmission Ltd
+0.00%
+Emcure Pharmaceuticals Ltd.
+Resco Global Wind Services Pvt. Ltd.
+Net Payables
+-0.48%
+Minimum investments
+Min. for 1st investment
+₹1,000
+Min. for 2nd investment
+Understand terms
+Annualised returns
+Average of the yearly returns of a mutual fund over a given period.
+Absolute returns
+The total return of a mutual fund over a given period.
+Returns and rankings
+All
+Fund returns
++12.8%
++18.1%
++20.3%
++29.0%
+Category average (
+Equity Small Cap
++15.2%
++12.7%
++15.3%
++20.0%
+Rank (
+A fee payable to a mutual fund house for managing your mutual fund investments. It is the total percentage of a company's fund assets used for administrative, management, advertising, and other expenses.
+Tax
+A percentage of your capital gains payable to the government upon exiting your mutual fund investments. Taxation is categorized as long-term capital gains (LTCG) and short-term capital gains (STCG) depending on your holding period and the type of fund.
+Exit load
+A fee payable to a mutual fund house for exiting a fund (fully or partially) before the completion of a specified period from the date of investment.
+Stamp duty
+A form of tax payable for the purchase or sale of an asset or security.
+03 Feb 2020
+Exit load of 1%, if redeemed within 1 year.
+Exit load, stamp duty and tax
+Stamp duty on investment:
+0.005% (from July 1st, 2020)
+from July 1st 2020
+Tax implication
+If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.
+Compare similar funds
+Fund Size(Cr)
+Invesco India Small Cap Fund Direct Growth
++29.26%
++20.94%
+19,297.84
+ITI Small Cap Fund Direct Growth
++28.25%
++19.15%
+3,936.31
+Bandhan Small Cap Fund Direct Growth
++12.80%
++18.09%
+38,707.51
+Quant Small Cap Fund Direct Plan Growth
++13.84%
++11.80%
+35,265.52
+Nippon India Small Cap Fund Direct Growth
++12.02%
++11.01%
+82,507.19
+Compare
+Fund management
+Education
+Mr. Gunwani is a B.Tech. and PGDM.
+Experience
+Prior to joining Bandhan Mutual Fund (formerly IDFC Mutual Fund), he has worked with Nippon India Mutual Fund, ICICI Prudential Mutual Fund as Fund Manager and as Analyst in various organisations: Vicisoft Technologies, Lehman Brothers, Brics Securities , Lucky Securities, SSKI Securities and Prime Securities.
+Also manages these schemes
+Bandhan Large & Mid Cap Fund Direct Growth
+Bandhan Focused Fund Direct Growth
+Bandhan Flexi Cap Fund Direct Growth
+Bandhan Large Cap Fund Direct Growth
+Bandhan Balanced Advantage Fund Direct Growth
+Bandhan Innovation Fund Direct Growth
+Bandhan Contra Fund Direct Growth
+Ms. Behera has done B.Com and MBA (Finance)
+Prior to Bandhan AMC Limited, she was associated with Ocean Dial Asset Management, Elara Securities Pvt Ltd. and Batlivala & Karani Securities Pvt Ltd.
+Bandhan Conservative Hybrid Fund Direct Plan Growth
+Bandhan Infrastructure Fund Direct Plan Growth
+Bandhan ELSS Tax Saver Fund Direct Plan Growth
+Bandhan Arbitrage Fund Direct Growth
+Bandhan Equity Savings Fund Direct Growth
+Bandhan Value Fund Direct Growth
+Bandhan Aggressive Hybrid Fund Direct Growth
+Bandhan US specific Equity Active FoF Direct Growth
+Bandhan Multi Cap Fund Direct Growth
+Bandhan Mid Cap Fund Direct Growth
+Bandhan Transportation and Logistics Fund Direct Growth
+Bandhan Financial Services Fund Direct Growth
+Bandhan Retirement Fund Direct Growth
+Bandhan Multi Asset Allocation Fund Direct Growth
+Bandhan Business Cycle Fund Direct Growth
+Bandhan Healthcare Fund Direct Growth
+Mr. Satra has done B.Com and CA
+Prior to joining Bandhan Mutual Fund, he has worked with various Consultancy Firms as a CA
+Mr. Jain has done CA
+Prior to joining Bandhan Mutual Fund, he was associated with Canara HSBC Life Insurance, Sundaram Mutual Fund and B&K Securities
+About
+Bandhan Small Cap Fund Direct Growth is a Equity Mutual Fund Scheme launched by Bandhan Mutual Fund. This scheme was made available to investors on 20 Dec 1999. Manish Gunwani is the Current Fund Manager of Bandhan Small Cap Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹2,26,107 Cr and the Latest NAV as of 17 Dec 2026 is ₹56.70.
+The Bandhan Small Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹1,000. Exit load of 1%, if redeemed within 1 year.
+Investment Objective
+The Scheme seeks to generate long term capital appreciation by investing predominantly in equities and equity linked securities of small cap segment.
+Fund benchmark
+BSE 250 SmallCap Total Return Index
+Scheme Information Document(SID)
+Fund house
+IDFC Mutual Fund
+Rank (total assets)
+#53 in India
+Total AUM
+₹2,26,106.92 Cr
+Date of Incorporation
+20 Dec 1999
+Phone
+E-mail
+Website
+https://bandhanmutual.com
+Launch Date
+Address
+One World Centre, 6th Floor, Tower 1C,Senapati Bapat Marg, Prabhadevi Mumbai 400013
+Custodian
+Deutsche Bank
+Registrar & Transfer Agent
+Cams
+Email
+[email protected]
+www.camsonline.com
+7th Floor, Tower II, Rayala Towers, 158, Anna Salai,
+Vaishnavi Tech Park, South Tower, 3rd Floor
+Sarjapur Main Road, Bellandur, Bengaluru – 560103
+Karnataka
+Contact Us
+Download the App
+GROWW
+About Us
+Media & Press
+Careers
+Help & Support
+Trust & Safety
+Investor Relations
+PRODUCTS
+MTF
+ETF
+Groww Terminal
+915 Terminal
+Stock Screens
+Algo Trading
+Groww Charts
+Groww Digest
+Groww AMC
+PMS
+Bonds
+© 2016-
+2026
+Groww. All rights reserved.
+Version:
+8.3.2
+Share Market
+Funds By Groww
+Calculators
+Miscellaneous
+Top Gainers Stocks
+52 Weeks High Stocks
+Tata Motors
+NHPC
+ITC
+Wipro
+BSE
+NTPC
+Top Losers Stocks
+52 Weeks Low Stocks
+IREDA
+Adani Power
+CDSL
+Cochin Shipyard
+SJVN
+Most Traded Stocks
+Stocks Market Calender
+Tata Steel
+Tata Power
+Bharat Heavy Electricals
+Indian Oil Corporation
+HUDCO
+SAIL
+Stocks Feed
+Suzlon Energy
+Zomato (Eternal)
+Yes Bank
+Infosys
+NBCC
+IRCTC
+Share Market Live Update
+FII DII Activity
+IRFC
+Bharat Electronics
+HDFC Bank
+Vedanta
+Reliance Power
+Jaiprakash Power Ventures
+Stocks Sectors
+NIFTY 50
+NIFTY Midcap 100
+NIFTY 100
+US Tech 100
+NIFTY Realty
+Nikkei index
+SENSEX
+NIFTY Smallcap 100
+NIFTY Auto
+Dow Jones Futures
+NIFTY PSU Bank
+NIFTY FMCG
+NIFTY BANK
+NIFTY MIDCAP 150
+KOSPI Index
+Dow Jones Index
+Gift Nifty
+BSE BANKEX
+India VIX
+NIFTY Pharma
+HANG SENG Index
+BSE 100
+FTSE 100 Index
+S&P 500
+NIFTY NEXT 50
+NIFTY Metal
+DAX Index
+NIFTY Fin Service
+CAC Index
+Nifty Pvt Bank
+NIFTY Bank Options
+SBI Options
+Bajaj Finance Options
+Axis Bank Options
+Hindustan Unilever Options
+NIFTY Bank Futures
+Finnifty Futures
+ITC Futures
+ICICI Bank Futures
+Biocon Futures
+Indusind Bank Futures
+Crude Oil Mini Future Price
+Gold Petal Future Price
+Silver Micro Future Price
+Nickel Future Price
+Natural Gas Mini MCX Option Chain
+Copper MCX Option Chain
+NIFTY 50 Options
+HDFC Bank Options
+Wipro Options
+DLF Options
+REC Options
+Yes Bank Futures
+Zomato Futures
+Ashok Leyland Futures
+HDFC Bank Futures
+UPL Futures
+Adani Enterprises Futures
+Gold Future Price
+Natural Gas Future Price
+Zinc Future Price
+Gold MCX Option Chain
+Gold Mini MCX Option Chain
+Commodities Expiry Calendar
+Bse Sensex Options
+Tata Steel Options
+NTPC Options
+Bajaj Auto Options
+Indusind Bank Options
+Tata Motors Futures
+Infosys Futures
+Asian Paints Futures
+Lupin Futures
+Cipla Futures
+IDFC First Bank Futures
+Gold Mini Future Price
+Natural Gas Mini Future Price
+Copper Future Price
+Crude Oil MCX Option Chain
+Silver MCX Option Chain
+Finnifty Options
+Infosys Options
+Asian Paints Options
+Coal India Options
+Ashok Leyland Options
+Tata Steel Futures
+BSE Sensex Futures
+Wipro Futures
+DLF Futures
+Bajaj Finance Futures
+Piramal Enterprises Futures
+Gold Ten Future Price
+Silver Future Price
+Aluminium Future Price
+Crude Oil Mini MCX Option Chain
+Silver Mini MCX Option Chain
+Tata Motors Options
+ITC Options
+ICICI Bank Options
+Adani Enterprises Options
+NIFTY 50 Futures
+Coal India Futures
+Axis Bank Futures
+Vedanta Futures
+Reliance Industries Futures
+Hindustan Copper Futures
+Crude Oil Future Price
+Gold Guinea Future Price
+Silver Mini Future Price
+Electricity Future Price
+Natural Gas MCX Option Chain
+Zinc MCX Option Chain
+MF Screener
+Debt Mutual Funds
+Best Multicap Mutual funds
+Best Contra Mutual funds
+Best Conservative Hybrid Mutual funds
+SBI Contra Fund
+Nippon India Nifty 500 Momentum 50 Index Fund
+HDFC Balanced Advantage Fund
+Quant Mid Cap Fund
+Bank of India Small Cap Fund
+Quant Multi Asset Fund
+Nippon India
+TATA
+Bandhan
+Edelweiss
+HSBC
+Union
+Quantum
+Shriram
+Compare Mutual Funds
+Best Debt Mutual funds
+Best Large Cap Mutual funds
+Best Value Oriented Mutual funds
+Parag Parikh Flexi Cap Fund
+HDFC Mid Cap Opportunities Fund
+Motilal Oswal Nifty India Defence Index Fund
+ICICI Prudential India Opportunities Fund
+Kotak Small Cap Fund
+Canara Robeco Bluechip Equity Fund
+GrowwMF
+Motilal Oswal
+Aditya Birla
+Axis
+Bank of India
+Bajaj Finserv
+Helios
+ITI
+Trust
+MF Knowledge Centre
+Best Equity Mutual funds
+Best Small Cap Mutual funds
+Best Arbitrage Mutual funds
+Motilal Oswal Midcap Fund
+SBI Small Cap Fund
+HDFC Small Cap Fund
+Kotak Multicap Fund
+ICICI Prudential Infrastructure Fund
+Bandhan Nifty Alpha 50 Index Fund
+SBI
+Quant
+Mirae Asset
+DSP
+Baroda BNP Paribas
+Mahindra Manulife
+Sundaram
+Samco
+Taurus
+Best Hybrid Mutual funds
+Best ELSS Mutual funds
+Best Dividend Yield Mutual funds
+Nippon India Small Cap Fund
+HDFC Flexi Cap Fund
+Tata Small Cap Fund
+Tata Ethical Fund
+Mirae Asset ELSS Tax Saver Fund
+Quant Infrastructure Fund
+HDFC
+PPFAS
+UTI
+Kotak Mahindra
+Zerodha
+Invesco
+Navi
+PGIM
+Mutual Funds Categories
+Best MidCap Mutual funds
+Best Sectoral Mutual funds
+Best Aggressive Hybrid Mutual funds
+Quant Small Cap Fund
+SBI Magnum Children's Benefit Fund
+UTI Nifty 50 Index Fund
+JM Flexicap Fund
+HSBC Small Cap Fund
+Franklin India Multi Cap Fund
+ICICI Prudential
+LIC
+Canara Robeco
+Whiteoak
+Franklin Templeton
+360 One
+International
+Silver
+Midcap
+Liquid
+Debt
+Index
+Bank Nifty
+Nifty IT
+Commodity
+Gold
+Defence
+Groww Arbitrage Fund
+Groww ELSS Tax Saver Fund
+Groww Banking & Financial Services Fund
+Groww Gold ETF FOF
+Groww Gold ETF
+Groww Short Duration Fund
+Groww Aggressive Hybrid Fund
+Groww Nifty Smallcap 250 Index Fund
+Groww Multicap Fund
+Groww Nifty India Defence ETF
+Groww Liquid Fund
+Groww Dynamic Bond Fund
+Groww Nifty Non Cyclical Consumer Index Fund
+Groww Nifty India Railways PSU Index Fund
+Groww Nifty India Railways ETF
+Groww Large Cap Fund
+Groww Overnight Fund
+Groww Nifty EV & New Age Automotive ETF FoF
+Groww Nifty 200 ETF FoF
+Groww Value Fund
+Groww Nifty Total Market Index Fund
+Groww Nifty India Defence ETF FoF
+Groww Silver ETF
+RD Calculator
+HRA Calculator
+Home Loan EMI Calculator
+Lumpsum Calculator
+FD Calculator
+Salary Calculator
+ROI Calculator
+Stock Average Calculator
+EPF Calculator
+TDS Calculator
+MF Calculator
+SSY Calculator
+Income Tax Calculator
+EMI Calculator
+Step-Up SIP Calculator
+PPF Calculator
+GST Calculator
+Car Loan EMI Calculator
+What is IPO?
+How to Apply for an IPO
+Open IPOs
+What is Grey Market Premium?
+Upcoming IPOs
+Mainboard IPOs
+Closed IPOs
+SME IPOs
+IPO Subscription Status
+IPO Allotment Status
+NFO
+Minor Demat Account
+Invest in Gold
+Corporate Bonds
+Gold Rates
+Invest in Silver
+HUF Demat Account
+Silver Rates
+Sitemap
+Glossary
+NRI Demat Account
+Others:
+NSE
+MCX
+Terms and Conditions
+Policies and Procedures
+Regulatory & Other Info
+Privacy Policy
+Disclosure
+SMART ODR
+Download Forms
+Information Security Practices
+Investor Charter and Grievance
+Bug Bounty
+Groww Pay - Terms of use
+Groww Pay - Privacy policy
+Groww IFSC
+Others

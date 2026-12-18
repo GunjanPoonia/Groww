@@ -1,48 +1,958 @@
 {
   "phase": "chunking",
-  "created_at": "2026-12-18T05:33:50+00:00",
+  "created_at": "2026-12-18T17:25:56+00:00",
   "source_manifest": "data/processed/documents.json",
   "chunk_file": "data/chunks/chunks.jsonl",
   "strategy": "structure_aware_recursive_v1",
   "chunk_size": 700,
   "overlap": 100,
-  "total_chunks": 160,
-  "avg_chunk_chars": 602.29,
-  "min_chunk_chars": 121,
-  "max_chunk_chars": 700,
+  "total_chunks": 4332,
+  "avg_chunk_chars": 606.9,
+  "min_chunk_chars": 104,
+  "max_chunk_chars": 801,
   "per_document": [
     {
-      "doc_id": "hdfc-amc-overview",
+      "doc_id": "amc-360-one-mutual-funds",
+      "chunk_count": 29,
+      "avg_chunk_chars": 622.21,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 704
+    },
+    {
+      "doc_id": "amc-abakkus-mutual-funds",
+      "chunk_count": 28,
+      "avg_chunk_chars": 598.07,
+      "min_chunk_chars": 119,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-aditya-birla-sun-life-mutual-funds",
+      "chunk_count": 40,
+      "avg_chunk_chars": 616.55,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-alphagrep-mutual-funds",
+      "chunk_count": 28,
+      "avg_chunk_chars": 614.25,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-ask-mutual-funds",
+      "chunk_count": 26,
+      "avg_chunk_chars": 607.73,
+      "min_chunk_chars": 136,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-axis-mutual-funds",
+      "chunk_count": 37,
+      "avg_chunk_chars": 607.81,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-bajaj-finserv-mutual-funds",
+      "chunk_count": 35,
+      "avg_chunk_chars": 615.66,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-bandhan-mutual-funds",
+      "chunk_count": 37,
+      "avg_chunk_chars": 602.73,
+      "min_chunk_chars": 137,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-bank-of-india-mutual-funds",
+      "chunk_count": 25,
+      "avg_chunk_chars": 622.44,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-baroda-bnp-paribas-mutual-funds",
       "chunk_count": 38,
-      "avg_chunk_chars": 595.26,
+      "avg_chunk_chars": 610.84,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-canara-robeco-mutual-funds",
+      "chunk_count": 38,
+      "avg_chunk_chars": 611.84,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-capitalmind-mutual-funds",
+      "chunk_count": 27,
+      "avg_chunk_chars": 597.63,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-carnelian-mutual-funds",
+      "chunk_count": 26,
+      "avg_chunk_chars": 618.62,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-choice-mutual-funds",
+      "chunk_count": 27,
+      "avg_chunk_chars": 617.19,
+      "min_chunk_chars": 126,
+      "max_chunk_chars": 714
+    },
+    {
+      "doc_id": "amc-dsp-mutual-funds",
+      "chunk_count": 38,
+      "avg_chunk_chars": 610.24,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-edelweiss-mutual-funds",
+      "chunk_count": 42,
+      "avg_chunk_chars": 613.95,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-franklin-templeton-mutual-funds",
+      "chunk_count": 41,
+      "avg_chunk_chars": 600.44,
+      "min_chunk_chars": 115,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-groww-mutual-funds",
+      "chunk_count": 33,
+      "avg_chunk_chars": 614.24,
+      "min_chunk_chars": 118,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-hdfc-mutual-funds",
+      "chunk_count": 37,
+      "avg_chunk_chars": 604.97,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-helios-mutual-funds",
+      "chunk_count": 21,
+      "avg_chunk_chars": 641.71,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-hsbc-mutual-funds",
+      "chunk_count": 39,
+      "avg_chunk_chars": 616.77,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-icici-prudential-mutual-funds",
+      "chunk_count": 40,
+      "avg_chunk_chars": 614.92,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-invesco-mutual-funds",
+      "chunk_count": 41,
+      "avg_chunk_chars": 605.37,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-iti-mutual-funds",
+      "chunk_count": 36,
+      "avg_chunk_chars": 615.69,
+      "min_chunk_chars": 140,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-jioblackrock-mutual-funds",
+      "chunk_count": 22,
+      "avg_chunk_chars": 608.05,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-jm-financial-mutual-funds",
+      "chunk_count": 39,
+      "avg_chunk_chars": 618.44,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-kotak-mahindra-mutual-funds",
+      "chunk_count": 38,
+      "avg_chunk_chars": 612.32,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-lakshya-mutual-funds",
+      "chunk_count": 25,
+      "avg_chunk_chars": 608.96,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-lic-mutual-funds",
+      "chunk_count": 37,
+      "avg_chunk_chars": 596.03,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-mahindra-manulife-mutual-funds",
+      "chunk_count": 39,
+      "avg_chunk_chars": 612.95,
       "min_chunk_chars": 121,
       "max_chunk_chars": 700
     },
     {
-      "doc_id": "hdfc-large-cap-direct-growth",
+      "doc_id": "amc-mirae-asset-mutual-funds",
+      "chunk_count": 40,
+      "avg_chunk_chars": 612.75,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-monarch-mutual-funds",
+      "chunk_count": 26,
+      "avg_chunk_chars": 600.42,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 716
+    },
+    {
+      "doc_id": "amc-motilal-oswal-mutual-funds",
+      "chunk_count": 39,
+      "avg_chunk_chars": 637.87,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-navi-mutual-funds",
+      "chunk_count": 34,
+      "avg_chunk_chars": 604.41,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-nippon-india-mutual-funds",
+      "chunk_count": 39,
+      "avg_chunk_chars": 610.33,
+      "min_chunk_chars": 109,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-nj-mutual-funds",
+      "chunk_count": 29,
+      "avg_chunk_chars": 597.86,
+      "min_chunk_chars": 110,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-nuvama-mutual-funds",
+      "chunk_count": 24,
+      "avg_chunk_chars": 609.5,
+      "min_chunk_chars": 118,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-pgim-india-mutual-funds",
+      "chunk_count": 37,
+      "avg_chunk_chars": 614.57,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 720
+    },
+    {
+      "doc_id": "amc-ppfas-mutual-funds",
+      "chunk_count": 37,
+      "avg_chunk_chars": 619.92,
+      "min_chunk_chars": 112,
+      "max_chunk_chars": 728
+    },
+    {
+      "doc_id": "amc-quant-mutual-funds",
+      "chunk_count": 40,
+      "avg_chunk_chars": 592.88,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 703
+    },
+    {
+      "doc_id": "amc-quantum-mutual-funds",
+      "chunk_count": 39,
+      "avg_chunk_chars": 617.74,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 704
+    },
+    {
+      "doc_id": "amc-samco-mutual-funds",
+      "chunk_count": 33,
+      "avg_chunk_chars": 603.94,
+      "min_chunk_chars": 136,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-sbi-mutual-funds",
+      "chunk_count": 41,
+      "avg_chunk_chars": 598.78,
+      "min_chunk_chars": 129,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-shriram-mutual-funds",
       "chunk_count": 31,
-      "avg_chunk_chars": 584.13,
+      "avg_chunk_chars": 608.0,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 716
+    },
+    {
+      "doc_id": "amc-sundaram-mutual-funds",
+      "chunk_count": 47,
+      "avg_chunk_chars": 627.28,
       "min_chunk_chars": 141,
       "max_chunk_chars": 700
     },
     {
-      "doc_id": "hdfc-flexi-cap-direct-growth",
+      "doc_id": "amc-tata-mutual-funds",
+      "chunk_count": 36,
+      "avg_chunk_chars": 615.64,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-taurus-mutual-funds",
+      "chunk_count": 36,
+      "avg_chunk_chars": 609.53,
+      "min_chunk_chars": 104,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-the-wealth-company-mutual-funds",
+      "chunk_count": 31,
+      "avg_chunk_chars": 617.03,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-trust-mutual-funds",
+      "chunk_count": 27,
+      "avg_chunk_chars": 626.78,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 709
+    },
+    {
+      "doc_id": "amc-unifi-mutual-funds",
+      "chunk_count": 25,
+      "avg_chunk_chars": 605.12,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-union-mutual-funds",
+      "chunk_count": 39,
+      "avg_chunk_chars": 614.97,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-uti-mutual-funds",
+      "chunk_count": 40,
+      "avg_chunk_chars": 601.1,
+      "min_chunk_chars": 138,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-whiteoak-capital-mutual-funds",
+      "chunk_count": 35,
+      "avg_chunk_chars": 612.29,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 725
+    },
+    {
+      "doc_id": "amc-zerodha-case-mutual-funds",
+      "chunk_count": 35,
+      "avg_chunk_chars": 595.89,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "amc-zerodha-mutual-funds",
       "chunk_count": 32,
-      "avg_chunk_chars": 609.97,
+      "avg_chunk_chars": 624.78,
       "min_chunk_chars": 141,
       "max_chunk_chars": 700
     },
     {
-      "doc_id": "hdfc-elss-tax-saver-direct-growth",
+      "doc_id": "scheme-bandhan-small-cap-fund-direct-growth",
+      "chunk_count": 39,
+      "avg_chunk_chars": 606.92,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 801
+    },
+    {
+      "doc_id": "scheme-invesco-india-small-cap-fund-direct-growth",
+      "chunk_count": 28,
+      "avg_chunk_chars": 626.46,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-nippon-india-small-cap-fund-direct-growth",
+      "chunk_count": 42,
+      "avg_chunk_chars": 596.93,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 754
+    },
+    {
+      "doc_id": "scheme-quant-small-cap-fund-direct-plan-growth",
+      "chunk_count": 35,
+      "avg_chunk_chars": 585.0,
+      "min_chunk_chars": 122,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-groww-small-cap-fund-direct-growth",
+      "chunk_count": 31,
+      "avg_chunk_chars": 590.55,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-axis-small-cap-fund-direct-growth",
+      "chunk_count": 36,
+      "avg_chunk_chars": 582.86,
+      "min_chunk_chars": 105,
+      "max_chunk_chars": 734
+    },
+    {
+      "doc_id": "scheme-motilal-oswal-small-cap-fund-direct-growth",
+      "chunk_count": 36,
+      "avg_chunk_chars": 599.89,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 703
+    },
+    {
+      "doc_id": "scheme-tata-small-cap-fund-direct-growth",
+      "chunk_count": 28,
+      "avg_chunk_chars": 587.71,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 786
+    },
+    {
+      "doc_id": "scheme-bank-of-india-small-cap-fund-direct-growth",
+      "chunk_count": 31,
+      "avg_chunk_chars": 587.87,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 759
+    },
+    {
+      "doc_id": "scheme-iti-small-cap-fund-direct-growth",
+      "chunk_count": 29,
+      "avg_chunk_chars": 606.52,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-hdfc-small-cap-fund-direct-growth",
+      "chunk_count": 33,
+      "avg_chunk_chars": 603.73,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 715
+    },
+    {
+      "doc_id": "scheme-trustmf-small-cap-fund-direct-growth",
+      "chunk_count": 28,
+      "avg_chunk_chars": 614.39,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-canara-robeco-small-cap-fund-direct-growth",
+      "chunk_count": 31,
+      "avg_chunk_chars": 590.65,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-jioblackrock-nifty-smallcap-250-index-fund-direct-growth",
+      "chunk_count": 38,
+      "avg_chunk_chars": 603.92,
+      "min_chunk_chars": 121,
+      "max_chunk_chars": 730
+    },
+    {
+      "doc_id": "scheme-hsbc-small-cap-fund-direct-growth",
+      "chunk_count": 32,
+      "avg_chunk_chars": 589.34,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 701
+    },
+    {
+      "doc_id": "scheme-groww-nifty-smallcap-250-index-fund-direct-growth",
+      "chunk_count": 38,
+      "avg_chunk_chars": 609.66,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 724
+    },
+    {
+      "doc_id": "scheme-invesco-india-mid-cap-fund-direct-growth",
+      "chunk_count": 26,
+      "avg_chunk_chars": 604.73,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-motilal-oswal-most-focused-midcap-30-fund-direct-growth",
+      "chunk_count": 33,
+      "avg_chunk_chars": 614.7,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 769
+    },
+    {
+      "doc_id": "scheme-hdfc-mid-cap-fund-direct-growth",
+      "chunk_count": 31,
+      "avg_chunk_chars": 600.52,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-nippon-india-growth-mid-cap-fund-direct-growth",
+      "chunk_count": 35,
+      "avg_chunk_chars": 579.94,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-hsbc-midcap-fund-direct-growth",
+      "chunk_count": 29,
+      "avg_chunk_chars": 611.72,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-whiteoak-capital-mid-cap-fund-direct-growth",
+      "chunk_count": 36,
+      "avg_chunk_chars": 607.86,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-motilal-oswal-nifty-midcap-150-index-fund-direct-growth",
+      "chunk_count": 38,
+      "avg_chunk_chars": 601.39,
+      "min_chunk_chars": 140,
+      "max_chunk_chars": 771
+    },
+    {
+      "doc_id": "scheme-kotak-mid-cap-fund-direct-growth",
+      "chunk_count": 28,
+      "avg_chunk_chars": 601.86,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-sbi-mid-cap-direct-plan-growth",
+      "chunk_count": 32,
+      "avg_chunk_chars": 585.88,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-quant-mid-cap-fund-direct-growth",
+      "chunk_count": 29,
+      "avg_chunk_chars": 618.17,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 739
+    },
+    {
+      "doc_id": "scheme-axis-midcap-fund-direct-growth",
+      "chunk_count": 32,
+      "avg_chunk_chars": 611.78,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-icici-prudential-mid-cap-direct-plan-growth",
+      "chunk_count": 33,
+      "avg_chunk_chars": 613.39,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-pgim-india-midcap-fund-direct-growth",
+      "chunk_count": 33,
+      "avg_chunk_chars": 598.03,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 751
+    },
+    {
+      "doc_id": "scheme-nippon-india-nifty-midcap-150-index-fund-direct-growth",
+      "chunk_count": 33,
+      "avg_chunk_chars": 580.39,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 713
+    },
+    {
+      "doc_id": "scheme-hdfc-mid-cap-opportunities-fund-direct-growth",
+      "chunk_count": 31,
+      "avg_chunk_chars": 600.52,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-kotak-midcap-fund-direct-growth",
+      "chunk_count": 29,
+      "avg_chunk_chars": 606.03,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-sbi-small-midcap-fund-direct-growth",
+      "chunk_count": 32,
+      "avg_chunk_chars": 587.09,
+      "min_chunk_chars": 136,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-nippon-india-large-cap-fund-direct-growth",
+      "chunk_count": 33,
+      "avg_chunk_chars": 591.36,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-icici-prudential-large-cap-fund-direct-growth",
+      "chunk_count": 33,
+      "avg_chunk_chars": 611.58,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-sbi-nifty-next-50-index-fund-direct-growth",
+      "chunk_count": 26,
+      "avg_chunk_chars": 622.31,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-uti-nifty-next-50-index-fund-direct-growth",
+      "chunk_count": 27,
+      "avg_chunk_chars": 620.48,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-hdfc-nifty-50-index-fund-direct-growth",
+      "chunk_count": 28,
+      "avg_chunk_chars": 618.14,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-navi-nifty-50-index-fund-direct-growth",
+      "chunk_count": 28,
+      "avg_chunk_chars": 595.14,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-sbi-large-cap-direct-plan-growth",
+      "chunk_count": 32,
+      "avg_chunk_chars": 582.06,
+      "min_chunk_chars": 121,
+      "max_chunk_chars": 734
+    },
+    {
+      "doc_id": "scheme-icici-prudential-nifty-next-50-index-fund-direct-growth",
+      "chunk_count": 29,
+      "avg_chunk_chars": 608.1,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-invesco-india-large-cap-fund-direct-growth",
+      "chunk_count": 27,
+      "avg_chunk_chars": 616.63,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-kotak-nifty-next-50-index-fund-direct-growth",
+      "chunk_count": 29,
+      "avg_chunk_chars": 591.03,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-axis-large-cap-fund-direct-growth",
+      "chunk_count": 30,
+      "avg_chunk_chars": 602.93,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-parag-parikh-large-cap-fund-direct-growth",
+      "chunk_count": 29,
+      "avg_chunk_chars": 630.45,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-jioblackrock-nifty-50-index-fund-direct-growth",
+      "chunk_count": 28,
+      "avg_chunk_chars": 594.36,
+      "min_chunk_chars": 121,
+      "max_chunk_chars": 714
+    },
+    {
+      "doc_id": "scheme-nippon-india-nifty-500-momentum-50-index-fund-direct-growth",
+      "chunk_count": 25,
+      "avg_chunk_chars": 618.44,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-canara-robeco-large-cap-fund-direct-growth",
+      "chunk_count": 29,
+      "avg_chunk_chars": 601.69,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-groww-large-cap-fund-direct-growth",
+      "chunk_count": 29,
+      "avg_chunk_chars": 613.9,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 756
+    },
+    {
+      "doc_id": "scheme-jioblackrock-flexi-cap-fund-direct-growth",
+      "chunk_count": 31,
+      "avg_chunk_chars": 602.06,
+      "min_chunk_chars": 121,
+      "max_chunk_chars": 714
+    },
+    {
+      "doc_id": "scheme-icici-prudential-flexi-cap-fund-direct-growth",
+      "chunk_count": 33,
+      "avg_chunk_chars": 609.0,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-iti-flexi-cap-fund-direct-growth",
+      "chunk_count": 29,
+      "avg_chunk_chars": 609.59,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-bank-of-india-flexi-cap-fund-direct-growth",
+      "chunk_count": 28,
+      "avg_chunk_chars": 605.04,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 772
+    },
+    {
+      "doc_id": "scheme-jm-flexi-cap-fund-direct-growth",
+      "chunk_count": 31,
+      "avg_chunk_chars": 608.68,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 776
+    },
+    {
+      "doc_id": "scheme-invesco-india-flexi-cap-fund-direct-growth",
+      "chunk_count": 30,
+      "avg_chunk_chars": 594.57,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-motilal-oswal-most-focused-multicap-35-fund-direct-growth",
+      "chunk_count": 33,
+      "avg_chunk_chars": 615.27,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 769
+    },
+    {
+      "doc_id": "scheme-helios-flexi-cap-fund-direct-growth",
+      "chunk_count": 28,
+      "avg_chunk_chars": 611.46,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-quant-flexi-cap-fund-direct-growth",
+      "chunk_count": 31,
+      "avg_chunk_chars": 597.94,
+      "min_chunk_chars": 105,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-sbi-flexicap-fund-direct-growth",
+      "chunk_count": 31,
+      "avg_chunk_chars": 594.58,
+      "min_chunk_chars": 121,
+      "max_chunk_chars": 702
+    },
+    {
+      "doc_id": "scheme-bajaj-finserv-flexi-cap-fund-direct-growth",
+      "chunk_count": 30,
+      "avg_chunk_chars": 598.67,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-kotak-multicap-fund-direct-growth",
+      "chunk_count": 35,
+      "avg_chunk_chars": 603.26,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-franklin-india-multi-cap-fund-direct-growth",
+      "chunk_count": 31,
+      "avg_chunk_chars": 588.77,
+      "min_chunk_chars": 121,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-groww-multicap-fund-direct-growth",
+      "chunk_count": 31,
+      "avg_chunk_chars": 594.71,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-quant-elss-tax-saver-fund-direct-growth",
+      "chunk_count": 30,
+      "avg_chunk_chars": 591.1,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-sbi-elss-tax-saver-fund-direct-growth",
+      "chunk_count": 28,
+      "avg_chunk_chars": 590.0,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-mirae-asset-elss-tax-saver-fund-direct-growth",
+      "chunk_count": 25,
+      "avg_chunk_chars": 633.0,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-parag-parikh-elss-tax-saver-fund-direct-growth",
+      "chunk_count": 26,
+      "avg_chunk_chars": 649.96,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 760
+    },
+    {
+      "doc_id": "scheme-hdfc-elss-tax-saver-fund-direct-plan-growth",
       "chunk_count": 28,
       "avg_chunk_chars": 625.11,
       "min_chunk_chars": 140,
       "max_chunk_chars": 700
     },
     {
-      "doc_id": "hdfc-mid-cap-direct-growth",
+      "doc_id": "scheme-axis-elss-tax-saver-direct-growth",
+      "chunk_count": 30,
+      "avg_chunk_chars": 580.33,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-bandhan-elss-tax-saver-fund-direct-plan-growth",
+      "chunk_count": 28,
+      "avg_chunk_chars": 590.75,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-dsp-elss-tax-saver-fund-direct-plan-growth",
+      "chunk_count": 24,
+      "avg_chunk_chars": 635.08,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-canara-robeco-elss-tax-saver-fund-direct-growth",
+      "chunk_count": 28,
+      "avg_chunk_chars": 613.39,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-tata-elss-tax-saver-fund-direct-growth",
+      "chunk_count": 25,
+      "avg_chunk_chars": 619.8,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-kotak-taxsaver-direct-growth",
+      "chunk_count": 25,
+      "avg_chunk_chars": 608.56,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-aditya-birla-sun-life-elss-tax-saver-direct-growth",
+      "chunk_count": 27,
+      "avg_chunk_chars": 598.48,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-zerodha-case-elss-tax-saver-nifty-large-midcap-250-index-fund-direct-growth",
+      "chunk_count": 37,
+      "avg_chunk_chars": 579.68,
+      "min_chunk_chars": 138,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-nippon-india-elss-tax-saver-fund-direct-growth",
+      "chunk_count": 30,
+      "avg_chunk_chars": 625.13,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-groww-elss-tax-saver-fund-direct-growth",
+      "chunk_count": 28,
+      "avg_chunk_chars": 636.46,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-hdfc-large-cap-fund-direct-growth",
       "chunk_count": 31,
-      "avg_chunk_chars": 600.52,
+      "avg_chunk_chars": 583.94,
+      "min_chunk_chars": 141,
+      "max_chunk_chars": 700
+    },
+    {
+      "doc_id": "scheme-hdfc-flexi-cap-direct-plan-growth",
+      "chunk_count": 32,
+      "avg_chunk_chars": 609.78,
       "min_chunk_chars": 141,
       "max_chunk_chars": 700
     }

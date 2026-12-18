@@ -1,0 +1,802 @@
+Invest in Stocks
+Invest in stocks, ETFs, IPOs with fast orders. Track returns on your stock holdings and view real-time P&L on your positions.
+Intraday
+Monitor top intraday performers in real time
+ETF Screener
+Get the best of Mutual Funds and flexibility of Stocks
+Track upcoming and ongoing IPOs
+MTFs
+Buy now, pay later
+Stock Screener
+Filter based on RSI, PE ratio and more
+Stock Events
+Dividends, bonus, buybacks and more
+Demat Account
+Begin your stock market journey
+Share Market Today
+Live news updates from stock market
+Trade in Futures & Options
+Trade in F&O using the terminal. View charts, indicators, track your orders , P&L and watchlists in a single space
+Indices
+Track markets across the globe
+Terminal
+Track charts, orders, positions, watchlists in one place
+Option chain
+Analyse chains, view payoffs, create baskets
+Pledge
+Get extra balance for trading
+Commodities
+Trade in Crude Oil, Gold, Silver and more
+API trading
+Set up and execute trades through our API
+Invest in Mutual Funds
+Invest in direct mutual funds at zero charges via lump sump investments or SIPs
+Mutual Fund Houses
+Know about AMCs, funds, fund managers
+NFO’s
+Track all active NFOs in one place
+Mutual Funds by Groww
+Mutual funds by Groww designed for your investment goals
+Start SIP
+Build long-term wealth through disciplined monthly investing.
+Mutual Funds screener
+Filter funds based on risk, fund size and more
+Track Funds
+Import funds and track all investments in a single place
+Compare Funds
+More
+SIP calculator
+Estimate returns on a SIP
+Brokerage calculator
+Estimate charges for your trade/investment
+Margin calculator
+Estimate balance needed to buy/sell a stock
+SWP calculator
+Returns on your systematic withdrawal plan
+Pricing
+Brokerage and charges on Groww
+Blog
+Credit
+Loan against securities and Personal loan
+SWITCH TO DIRECT
+HELP
+0% COMMISSION ON GROWW
+AMC/Fund Houses
+SBI Mutual Fund
+DSP Mutual Fund
+Franklin Templeton Mutual Fund
+Mirae Asset Mutual Fund
+Tata Mutual Fund
+Edelweiss Mutual Fund
+Invesco Mutual Fund
+Sundaram Mutual Fund
+Canara Robeco Mutual Fund
+Motilal Oswal Mutual Fund
+HDFC Mutual Fund
+LIC Mutual Fund
+HSBC Mutual Fund
+PPFAS Mutual Fund
+Baroda BNP Paribas Mutual Fund
+Union Mutual Fund
+ICICI Prudential Mutual Fund
+JM Financial Mutual Fund
+Quantum Mutual Fund
+Navi Mutual Fund
+Taurus Mutual Fund
+Shriram Mutual Fund
+Groww Mutual Fund
+Kotak Mahindra Mutual Fund
+Zerodha CASE Mutual Fund
+Nippon India Mutual Fund
+Aditya Birla Sun Life Mutual Fund
+Bandhan Mutual Fund
+WhiteOak Capital Mutual Fund
+Bajaj Finserv Mutual Fund
+Mahindra Manulife Mutual Fund
+JioBlackRock Mutual Fund
+Quant Mutual Fund
+PGIM India Mutual Fund
+Helios Mutual Fund
+Abakkus Mutual Fund
+ITI Mutual Fund
+TRUST Mutual Fund
+NJ Mutual Fund
+360 ONE Mutual Fund
+Bank of India Mutual Fund
+Samco Mutual Fund
+The Wealth Company Mutual Fund
+Unifi Mutual Fund
+Axis Mutual Fund
+Capitalmind Mutual Fund
+ASK Mutual Fund
+AlphaGrep Mutual Fund
+Choice Mutual Fund
+Monarch Mutual Fund
+Carnelian Mutual Fund
+Lakshya Mutual Fund
+Nuvama Mutual Fund
+UTI Mutual Fund
+Fund Categories
+Debt
+Banking and PSU
+Floater
+Gilt with 10 year Constant Duration
+Long Duration
+Medium to Long Duration
+Money Market
+Overnight
+Short Duration
+Target Maturity
+Corporate Bond
+Low Duration
+Medium Duration
+Dynamic Bond
+Gilt
+Credit Risk
+Liquid
+Ultra Short Duration
+Gold
+Silver
+Hybrid
+Balanced Hybrid
+Best Dynamic Asset Allocation
+Equity Savings
+Multi Asset Allocation
+Aggressive Hybrid
+Conservative Hybrid
+Arbitrage
+Equity
+Multi Cap
+Flexi Cap
+International
+Large & MidCap
+Thematic
+Large Cap
+Mid Cap
+Small Cap
+ELSS
+Dividend Yield
+Sectoral
+Contra
+Value Oriented
+Others
+Infrastructure
+PSU
+Energy
+Consumption
+Banking
+Technology
+Risk
+High
+Moderate
+Low
+Duration
+Medium
+Long
+AUM
+₹8,06,804.86Cr
+No of Schemes
+AMC Age
+31 years
+Nippon India Mutual Funds
+is one of the leading asset management companies in India. It manages assets across managed accounts, mutual funds, pension funds, alternative investments, and offshore funds. Nippon India Mutual Fund’s (NIMF) asset manager is Nippon Life India Asset Management Limited (NAM India). NAM India’s promoters are Reliance Capital Limited and Nippon Life Insurance Company that hold 75.93% of its total issued and paid-up equity share capital.
+Nippon India Mutual Fund is one of India’s top Asset Management Companies. Set up in June 1995 as Reliance Mutual Fund, it was a joint venture between India's Reliance Capital and Japan's Nippon Life Insurance company. In October 2019, Reliance's stake was bought by Nippon, and the fund house was renamed as Nippon India Mutual Fund.
+The company is led by its CEO Sundeep Sikka. Nippon Life India Asset Management Limited works as an investment management firm. The Company provides services like portfolio management, mutual fund investment, financial planning, and advisory services to individuals, institutions, trusts, and private funds.
+Nippon Life Insurance Company (NLI) is Japan’s one of the leading private life insurance company that offers a wide range of financial/traditional insurance products. The asset management operations in Asia are carried out by NLI, through its subsidiary Nissay Asset Management Corporation (“Nissay”), which manages assets globally.
+List of Nippon India Mutual Fund in India
+Fund Name
+Category
+NAV
+Expense Ratio
+1Y Returns
+3Y Returns
+5Y Returns
+7Y Returns
+10Y Returns
+Rating
+Fund Size (in Cr)
+Exit Load
+Nippon India Small Cap Fund
+Very High
+206.46
+0.68
+12.0%
+11.0%
+17.8%
+26.2%
+21.1%
+₹82,507
+Exit load of 1% if redeemed within 1 year.
+Nippon India Multi Asset Allocation Fund
+26.81
+0.47
+5.6%
+15.2%
+14.8%
+₹19,157
+Exit Load for units in excess of 10% of the investment,1% will be charged for redemption within 12 months.
+See more
+Nippon India Large Cap Fund
+107.71
+0.81
+3.4%
+10.7%
+15.3%
+16.1%
+15.7%
+₹59,236
+Exit load of 1% if redeemed within 7 days.
+Nippon India Growth Mid Cap Fund
+4,985.41
+0.77
+9.2%
+13.5%
+18.4%
+22.8%
+19.1%
+₹53,832
+Exit load of 1% if redeemed within 1 months
+Nippon India Multi Cap Fund
+339.68
+0.84
+3.9%
+11.3%
+17.2%
+18.6%
+16.6%
+₹58,200
+For units more than 10% of the investments, an exit load of 1% if redeemed within 12 months.
+Nippon India Silver ETF FoF Fund
+22.68
+0.22
+-26.5%
+24.3%
+₹3,095
+Exit load of 1% if redeemed within 15 days.
+Nippon India Nifty 500 Momentum 50 Index Fund
+8.69
+0.52
+6.6%
+₹1,338
+Nippon India Pharma Fund
+705.25
+0.97
+24.4%
+19.4%
+17.5%
+23.6%
+17.3%
+₹9,887
+Exit load of 1% if redeemed within 1 month.
+Nippon India Power & Infra Fund
+402.75
+1.09
+8.7%
+12.1%
+19.9%
+22.5%
+17.7%
+₹7,985
+Nippon India Liquid Fund
+7,072.38
+0.2
+6.7%
+6.9%
+6.5%
+5.8%
+6.2%
+₹44,504
+Exit load of 0.0070% if redeemed within 1 day, 0.0065% if redeemed within 2 days, 0.0060% if redeemed within 3 days, 0.0055% if redeemed within 4 days, 0.0050% if redeemed within 5 days, 0.0045% if redeemed within 6 days.
+Nippon India Nifty Smallcap 250 Index Fund
+35.80
+0.46
+11.5%
+9.1%
+13.6%
+₹3,377
+Nippon India Nifty Midcap 150 Index Fund
+26.37
+0.4
+4.5%
+₹2,886
+Nippon India Nifty IT Index Fund
+8.87
+0.39
+-14.3%
+₹298
+Nippon India Flexi Cap Fund
+18.61
+0.64
+4.6%
+8.5%
+11.9%
+₹10,062
+Exit load for units in excess of 10% of the investment,1% will be charged for redemption within 365 days
+Nippon India Index Fund
+47.43
+0.14
+0.3%
+7.2%
+9.6%
+12.2%
+13.2%
+₹4,197
+View All
+Returns calculator
+Select a Fund
+Nippon India Small Cap Fund Direct Growth
+Nippon India Multi Asset Allocation Fund Direct Growth
+Nippon India Large Cap Fund Direct Growth
+Nippon India Growth Mid Cap Fund Direct Growth
+Nippon India Multi Cap Fund Direct Growth
+Nippon India Silver ETF FoF Direct Growth
+Nippon India Nifty 500 Momentum 50 Index Fund Direct Growth
+Nippon India Pharma Fund Direct Growth
+Nippon India Power & Infra Fund Direct Growth
+Nippon India Liquid Fund Direct Growth
+Nippon India Nifty Smallcap 250 Index Fund Direct Growth
+Nippon India Nifty Midcap 150 Index Fund Direct Growth
+Nippon India Nifty IT Index Fund Direct Growth
+Nippon India Flexi Cap Fund Direct Growth
+Nippon India Index Fund Nifty 50 Plan Direct Growth
+No Data Available
+Key information
+about Nippon India Mutual Fund
+Mutual fund name
+Asset management company name
+AMC Setup Date
+30 Jun 1995
+AMC Incorporation Date
+Sponsor name
+Nippon Life Insurance Company
+Trustee organisation
+Nippon Life India Trustee Limited
+CIO
+Sailesh Raj Bhan(Chief Investment Officer-Equity), Amit Tripathi(Chief Investment Officer-Debt)
+Mr. Sundeep Sikka
+CEO
+Sundeep Sikka(Managing Director and Chief Executive Officer)
+Compliance Officer
+Mr. Muneesh Sud
+Investor Service Officer
+Mr. Milind Nesarikar
+Total AUM (as of end of last quarter)
+Address
+30th Floor, One Lodha PlaceSenapati Bapat Marg, Lower ParelMumbai Mumbai 400013
+Why invest with
+Groww
+— Registered with
+SEBI, AMFI
+BSE
+— Paperless sign up on web & app
+— Expert recommendations
+— ZERO fees !
+How to invest in Nippon India Mutual Funds?
+Apply for the
+best Nippon India fund
+with Groww in a hassle-free way. Groww shows you all the details of the scheme you are planning to avail of and helps you make the best decision.
+Follow these steps to avail the fund:
+Step 1:Log in to your Groww account. If you do not have a Groww account, you can register for one.
+Step 2: Upload your identification documents. All documents that are part of a KYC is applicable here. You can choose your passport, Voter ID, PAN card, Driving license, Government service ID card (either Central or State governments) and Aadhaar.
+Step 3: Upload your residential proof address using any ID card which has your residence mentioned. Any ID proof you upload must showcase your permanent address too.
+Step 4: Determine the total duration of the investment you want to make.
+Step 5: Determine risk level. It can be high, low or medium. You can take the advice of financial specialists if you are unsure of which option to avail.
+Step 6: Now, select the appropriate
+Nippon India Mutual Fund.
+Step 7: If you are planning to invest in lump-sum, choose “Invest one time.” If you are looking to arrange a SIP, choose the option “Start SIP.”
+Your Nippon India Mutual Fund will be started and the results will be reflected in your Groww account within 4 days.
+Let's have a closer look
+Now let us jump and check about these top
+mutual fund schemes.
+Fund Performance:
+The fund's annualized returns for the past 3 years & 5 years has been around 11.01% & 17.82%. The Nippon India Small Cap Fund comes under the Equity category of Nippon India Mutual Funds.
+Minimum Investment Amount:
+Lump sum minimum amount for Nippon India Small Cap Fund is ₹5,000 and for SIP, it is ₹100.
+Min Investment Amt
+₹5,000
+₹82,507Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 15.15% & 14.75%. The Nippon India Multi Asset Allocation Fund comes under the Hybrid category of Nippon India Mutual Funds.
+Lump sum minimum amount for Nippon India Multi Asset Allocation Fund is ₹5,000 and for SIP, it is ₹100.
+₹19,157Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 10.66% & 15.34%. The Nippon India Large Cap Fund comes under the Equity category of Nippon India Mutual Funds.
+Lump sum minimum amount for Nippon India Large Cap Fund is ₹100 and for SIP, it is ₹100.
+₹100
+₹59,236Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 13.47% & 18.39%. The Nippon India Growth Mid Cap Fund comes under the Equity category of Nippon India Mutual Funds.
+Lump sum minimum amount for Nippon India Growth Mid Cap Fund is ₹100 and for SIP, it is ₹100.
+₹53,832Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 11.28% & 17.2%. The Nippon India Multi Cap Fund comes under the Equity category of Nippon India Mutual Funds.
+Lump sum minimum amount for Nippon India Multi Cap Fund is ₹100 and for SIP, it is ₹100.
+₹58,200Cr
+The Nippon India Silver ETF FoF Fund comes under the Commodities category of Nippon India Mutual Funds.
+Lump sum minimum amount for Nippon India Silver ETF FoF Fund is ₹100 and for SIP, it is ₹100.
+₹3,095Cr
+The Nippon India Nifty 500 Momentum 50 Index Fund comes under the Equity category of Nippon India Mutual Funds.
+Lump sum minimum amount for Nippon India Nifty 500 Momentum 50 Index Fund is ₹1,000 and for SIP, it is ₹100.
+₹1,000
+₹1,338Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 19.45% & 17.46%. The Nippon India Pharma Fund comes under the Equity category of Nippon India Mutual Funds.
+Lump sum minimum amount for Nippon India Pharma Fund is ₹5,000 and for SIP, it is ₹100.
+₹9,887Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 12.05% & 19.87%. The Nippon India Power & Infra Fund comes under the Equity category of Nippon India Mutual Funds.
+Lump sum minimum amount for Nippon India Power & Infra Fund is ₹5,000 and for SIP, it is ₹100.
+₹7,985Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 6.94% & 6.53%. The Nippon India Liquid Fund comes under the Debt category of Nippon India Mutual Funds.
+Lump sum minimum amount for Nippon India Liquid Fund is ₹1,000 and for SIP, it is ₹100.
+₹44,504Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 9.11% & 13.57%. The Nippon India Nifty Smallcap 250 Index Fund comes under the Equity category of Nippon India Mutual Funds.
+Lump sum minimum amount for Nippon India Nifty Smallcap 250 Index Fund is ₹100 and for SIP, it is ₹100.
+₹3,377Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 10.71% & 15.24%. The Nippon India Nifty Midcap 150 Index Fund comes under the Equity category of Nippon India Mutual Funds.
+Lump sum minimum amount for Nippon India Nifty Midcap 150 Index Fund is ₹100 and for SIP, it is ₹100.
+₹2,886Cr
+The Nippon India Nifty IT Index Fund comes under the Equity category of Nippon India Mutual Funds.
+Lump sum minimum amount for Nippon India Nifty IT Index Fund is ₹1,000 and for SIP, it is ₹100.
+₹298Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 8.46% & 11.9%. The Nippon India Flexi Cap Fund comes under the Equity category of Nippon India Mutual Funds.
+Lump sum minimum amount for Nippon India Flexi Cap Fund is ₹500 and for SIP, it is ₹100.
+₹500
+₹10,062Cr
+The fund's annualized returns for the past 3 years & 5 years has been around 7.16% & 9.63%. The Nippon India Index Fund comes under the Equity category of Nippon India Mutual Funds.
+Lump sum minimum amount for Nippon India Index Fund is ₹100 and for SIP, it is ₹100.
+₹4,197Cr
+View Mutual Funds from Other AMCs
+SEE ALL
+Explore all Mutual Funds on Groww
+AMC
+Vaishnavi Tech Park, South Tower, 3rd Floor
+Sarjapur Main Road, Bellandur, Bengaluru – 560103
+Karnataka
+Contact Us
+Download the App
+About Us
+Media & Press
+Careers
+Help & Support
+Trust & Safety
+Investor Relations
+PRODUCTS
+MTF
+ETF
+Groww Terminal
+915 Terminal
+Stock Screens
+Algo Trading
+Groww Charts
+Groww Digest
+Groww AMC
+PMS
+Bonds
+© 2016-
+2026
+Groww. All rights reserved.
+Version:
+8.3.2
+Share Market
+Funds By Groww
+Calculators
+Miscellaneous
+Top Gainers Stocks
+52 Weeks High Stocks
+Tata Motors
+NHPC
+ITC
+Wipro
+NTPC
+Top Losers Stocks
+52 Weeks Low Stocks
+IREDA
+State Bank of India
+Adani Power
+CDSL
+Cochin Shipyard
+SJVN
+Most Traded Stocks
+Stocks Market Calender
+Tata Steel
+Tata Power
+Bharat Heavy Electricals
+Indian Oil Corporation
+HUDCO
+SAIL
+Stocks Feed
+Suzlon Energy
+Zomato (Eternal)
+Yes Bank
+Infosys
+NBCC
+IRCTC
+Share Market Live Update
+FII DII Activity
+IRFC
+Bharat Electronics
+HDFC Bank
+Vedanta
+Reliance Power
+Jaiprakash Power Ventures
+Stocks Sectors
+NIFTY 50
+NIFTY Midcap 100
+NIFTY 100
+US Tech 100
+NIFTY Realty
+Nikkei index
+SENSEX
+NIFTY Smallcap 100
+NIFTY Auto
+Dow Jones Futures
+NIFTY PSU Bank
+NIFTY FMCG
+NIFTY BANK
+NIFTY MIDCAP 150
+KOSPI Index
+Dow Jones Index
+Gift Nifty
+BSE BANKEX
+India VIX
+NIFTY Pharma
+HANG SENG Index
+BSE 100
+FTSE 100 Index
+S&P 500
+NIFTY NEXT 50
+NIFTY Metal
+DAX Index
+NIFTY Fin Service
+CAC Index
+Nifty Pvt Bank
+NIFTY Bank Options
+SBI Options
+Bajaj Finance Options
+Axis Bank Options
+Hindustan Unilever Options
+NIFTY Bank Futures
+Finnifty Futures
+ITC Futures
+ICICI Bank Futures
+Biocon Futures
+Indusind Bank Futures
+Crude Oil Mini Future Price
+Gold Petal Future Price
+Silver Micro Future Price
+Nickel Future Price
+Natural Gas Mini MCX Option Chain
+Copper MCX Option Chain
+NIFTY 50 Options
+HDFC Bank Options
+Wipro Options
+DLF Options
+REC Options
+Yes Bank Futures
+Zomato Futures
+Ashok Leyland Futures
+HDFC Bank Futures
+UPL Futures
+Adani Enterprises Futures
+Gold Future Price
+Natural Gas Future Price
+Zinc Future Price
+Gold MCX Option Chain
+Gold Mini MCX Option Chain
+Commodities Expiry Calendar
+Bse Sensex Options
+Tata Steel Options
+NTPC Options
+Bajaj Auto Options
+Indusind Bank Options
+Tata Motors Futures
+Infosys Futures
+Asian Paints Futures
+Lupin Futures
+Cipla Futures
+IDFC First Bank Futures
+Gold Mini Future Price
+Natural Gas Mini Future Price
+Copper Future Price
+Crude Oil MCX Option Chain
+Silver MCX Option Chain
+Finnifty Options
+Infosys Options
+Asian Paints Options
+Coal India Options
+Ashok Leyland Options
+Tata Steel Futures
+BSE Sensex Futures
+Wipro Futures
+DLF Futures
+Bajaj Finance Futures
+Piramal Enterprises Futures
+Gold Ten Future Price
+Silver Future Price
+Aluminium Future Price
+Crude Oil Mini MCX Option Chain
+Silver Mini MCX Option Chain
+Tata Motors Options
+ITC Options
+ICICI Bank Options
+Adani Enterprises Options
+NIFTY 50 Futures
+Coal India Futures
+Axis Bank Futures
+Vedanta Futures
+Reliance Industries Futures
+Hindustan Copper Futures
+Crude Oil Future Price
+Gold Guinea Future Price
+Silver Mini Future Price
+Electricity Future Price
+Natural Gas MCX Option Chain
+Zinc MCX Option Chain
+MF Screener
+Debt Mutual Funds
+Best Multicap Mutual funds
+Best Contra Mutual funds
+Best Conservative Hybrid Mutual funds
+SBI Contra Fund
+HDFC Balanced Advantage Fund
+Quant Mid Cap Fund
+Bank of India Small Cap Fund
+Quant Multi Asset Fund
+Nippon India
+TATA
+Bandhan
+Edelweiss
+HSBC
+Union
+Quantum
+Shriram
+Compare Mutual Funds
+Best Debt Mutual funds
+Best Large Cap Mutual funds
+Best Value Oriented Mutual funds
+Parag Parikh Flexi Cap Fund
+HDFC Mid Cap Opportunities Fund
+Motilal Oswal Nifty India Defence Index Fund
+ICICI Prudential India Opportunities Fund
+Kotak Small Cap Fund
+Canara Robeco Bluechip Equity Fund
+GrowwMF
+Motilal Oswal
+Aditya Birla
+Axis
+Bank of India
+Bajaj Finserv
+Helios
+ITI
+Trust
+MF Knowledge Centre
+Best Equity Mutual funds
+Best Small Cap Mutual funds
+Best Arbitrage Mutual funds
+Motilal Oswal Midcap Fund
+SBI Small Cap Fund
+HDFC Small Cap Fund
+Kotak Multicap Fund
+ICICI Prudential Infrastructure Fund
+Bandhan Nifty Alpha 50 Index Fund
+SBI
+Quant
+Mirae Asset
+DSP
+Baroda BNP Paribas
+Mahindra Manulife
+Sundaram
+Samco
+Taurus
+Best Hybrid Mutual funds
+Best ELSS Mutual funds
+Best Dividend Yield Mutual funds
+HDFC Flexi Cap Fund
+Tata Small Cap Fund
+Tata Ethical Fund
+Mirae Asset ELSS Tax Saver Fund
+Quant Infrastructure Fund
+HDFC
+PPFAS
+UTI
+Kotak Mahindra
+Zerodha
+Invesco
+Navi
+PGIM
+Mutual Funds Categories
+Best MidCap Mutual funds
+Best Sectoral Mutual funds
+Best Aggressive Hybrid Mutual funds
+Quant Small Cap Fund
+SBI Magnum Children's Benefit Fund
+UTI Nifty 50 Index Fund
+JM Flexicap Fund
+HSBC Small Cap Fund
+Franklin India Multi Cap Fund
+ICICI Prudential
+LIC
+Canara Robeco
+Whiteoak
+Franklin Templeton
+360 One
+Midcap
+Index
+Bank Nifty
+Nifty IT
+Commodity
+Healthcare
+Defence
+Groww Arbitrage Fund
+Groww ELSS Tax Saver Fund
+Groww Banking & Financial Services Fund
+Groww Gold ETF FOF
+Groww Gold ETF
+Groww Short Duration Fund
+Groww Aggressive Hybrid Fund
+Groww Nifty Smallcap 250 Index Fund
+Groww Multicap Fund
+Groww Nifty India Defence ETF
+Groww Liquid Fund
+Groww Dynamic Bond Fund
+Groww Nifty Non Cyclical Consumer Index Fund
+Groww Nifty India Railways PSU Index Fund
+Groww Nifty India Railways ETF
+Groww Large Cap Fund
+Groww Overnight Fund
+Groww Nifty EV & New Age Automotive ETF FoF
+Groww Nifty 200 ETF FoF
+Groww Value Fund
+Groww Nifty Total Market Index Fund
+Groww Nifty India Defence ETF FoF
+Groww Silver ETF
+RD Calculator
+HRA Calculator
+Home Loan EMI Calculator
+Lumpsum Calculator
+FD Calculator
+Salary Calculator
+ROI Calculator
+Stock Average Calculator
+EPF Calculator
+TDS Calculator
+MF Calculator
+SSY Calculator
+Income Tax Calculator
+EMI Calculator
+Step-Up SIP Calculator
+PPF Calculator
+GST Calculator
+Car Loan EMI Calculator
+What is IPO?
+How to Apply for an IPO
+Open IPOs
+What is Grey Market Premium?
+Upcoming IPOs
+Mainboard IPOs
+Closed IPOs
+SME IPOs
+IPO Subscription Status
+IPO Allotment Status
+NFO
+Minor Demat Account
+Invest in Gold
+Corporate Bonds
+Gold Rates
+Invest in Silver
+HUF Demat Account
+Silver Rates
+Sitemap
+Glossary
+NRI Demat Account
+Others:
+NSE
+MCX
+Terms and Conditions
+Policies and Procedures
+Regulatory & Other Info
+Privacy Policy
+Disclosure
+SMART ODR
+Download Forms
+Information Security Practices
+Investor Charter and Grievance
+Bug Bounty
+Groww Pay - Terms of use
+Groww Pay - Privacy policy
+Groww IFSC

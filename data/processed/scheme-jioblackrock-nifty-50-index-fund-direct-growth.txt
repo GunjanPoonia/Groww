@@ -1,0 +1,682 @@
+Invest in Stocks
+Invest in stocks, ETFs, IPOs with fast orders. Track returns on your stock holdings and view real-time P&L on your positions.
+Intraday
+Monitor top intraday performers in real time
+ETF Screener
+Get the best of Mutual Funds and flexibility of Stocks
+Track upcoming and ongoing IPOs
+MTFs
+Buy now, pay later
+Stock Screener
+Filter based on RSI, PE ratio and more
+Stock Events
+Dividends, bonus, buybacks and more
+Demat Account
+Begin your stock market journey
+Share Market Today
+Live news updates from stock market
+Trade in Futures & Options
+Trade in F&O using the terminal. View charts, indicators, track your orders , P&L and watchlists in a single space
+Indices
+Track markets across the globe
+Terminal
+Track charts, orders, positions, watchlists in one place
+Option chain
+Analyse chains, view payoffs, create baskets
+Pledge
+Get extra balance for trading
+Commodities
+Trade in Crude Oil, Gold, Silver and more
+API trading
+Set up and execute trades through our API
+Invest in Mutual Funds
+Invest in direct mutual funds at zero charges via lump sump investments or SIPs
+Mutual Fund Houses
+Know about AMCs, funds, fund managers
+NFO’s
+Track all active NFOs in one place
+Mutual Funds by Groww
+Mutual funds by Groww designed for your investment goals
+Start SIP
+Build long-term wealth through disciplined monthly investing.
+Mutual Funds screener
+Filter funds based on risk, fund size and more
+Track Funds
+Import funds and track all investments in a single place
+Compare Funds
+More
+SIP calculator
+Estimate returns on a SIP
+Brokerage calculator
+Estimate charges for your trade/investment
+Margin calculator
+Estimate balance needed to buy/sell a stock
+SWP calculator
+Returns on your systematic withdrawal plan
+Pricing
+Brokerage and charges on Groww
+Blog
+Credit
+Loan against securities and Personal loan
+NAV: 18 Dec '26
+₹10.45
+Min. for SIP
+₹500
+Fund size (AUM)
+₹318.99 Cr
+Expense ratio
+0.20%
+Rating
+Return calculator
+Monthly investment
+₹5,000
+Over the past
+Total investment
+Would've become
+Historic returns
+Returns
+3 months
+₹15,000
+₹15,758
+5.05
+6 months
+₹30,000
+₹31,686
+5.62
+1 year
+₹60,000
+₹63,614
+6.02
+Holdings (
+Name
+Sector
+Instruments
+Assets
+HDFC Bank Ltd
+Financial
+Equity
+11.09%
+ICICI Bank Ltd
+9.99%
+Reliance Industries Ltd
+Energy & Utilities
+7.65%
+Bharti Airtel Ltd
+Technology
+5.40%
+Larsen & Toubro Ltd
+Industrials
+4.07%
+State Bank of India
+3.98%
+Infosys Ltd
+3.46%
+Axis Bank Ltd
+3.31%
+Kotak Mahindra Bank Ltd
+3.12%
+Mahindra & Mahindra Ltd
+Consumer Discretionary
+2.59%
+Bajaj Finance Ltd
+2.48%
+ITC Ltd
+Consumer Staples
+Zomato Ltd
+2.29%
+Tata Consultancy Services Ltd
+2.20%
+Sun Pharmaceutical Industries Ltd
+Healthcare
+1.73%
+Titan Company Ltd
+1.61%
+Hindustan Unilever Ltd
+1.58%
+Maruti Suzuki India Ltd
+1.49%
+BSE Ltd
+1.37%
+NTPC Ltd
+1.32%
+Ultratech Cement Ltd
+Materials
+1.26%
+HCL Technologies Ltd
+1.25%
+Bharat Electronics Ltd
+1.22%
+Adani Ports and Special Economic Zone Ltd
+1.20%
+Tata Steel Ltd
+1.14%
+Hindalco Industries Ltd
+1.11%
+Shriram Transport Finance Company Ltd
+1.09%
+JSW Steel Ltd
+1.06%
+Interglobe Aviation Ltd
+Power Grid Corporation of India Ltd
+1.05%
+Grasim Industries Ltd
+1.01%
+Tech Mahindra Ltd
+1.00%
+Bajaj Auto Ltd
+0.95%
+Asian Paints Ltd
+Eicher Motors Ltd
+0.92%
+Trent Ltd
+0.91%
+Bajaj Finserv Ltd
+Nestle India Ltd
+0.79%
+Coal India Ltd
+0.77%
+Apollo Hospitals Enterprise Ltd
+Adani Enterprises Ltd
+0.74%
+Oil & Natural Gas Corporation Ltd
+0.72%
+SBI Life Insurance Company Ltd
+0.70%
+Dr. Reddy's Laboratories Ltd
+0.69%
+Cipla Ltd
+0.68%
+Max Healthcare Institute Ltd
+0.65%
+Jio Financial Services Limited
+0.61%
+Tata Consumer Products Ltd
+0.60%
+HDFC Life Insurance Co Ltd
+0.53%
+Tata Motors Ltd
+0.45%
+Repo
+Unspecified
+0.29%
+Net Payables
+-0.26%
+Minimum investments
+Min. for 1st investment
+Min. for 2nd investment
+Understand terms
+Annualised returns
+Average of the yearly returns of a mutual fund over a given period.
+Absolute returns
+The total return of a mutual fund over a given period.
+Returns and rankings
+All
+Fund returns
++10.3%
++7.2%
++0.3%
++4.2%
+Category average (
+Equity Large Cap
++8.3%
++6.4%
++3.4%
++199.6%
+Rank (
+A fee payable to a mutual fund house for managing your mutual fund investments. It is the total percentage of a company's fund assets used for administrative, management, advertising, and other expenses.
+Tax
+A percentage of your capital gains payable to the government upon exiting your mutual fund investments. Taxation is categorized as long-term capital gains (LTCG) and short-term capital gains (STCG) depending on your holding period and the type of fund.
+Exit load
+A fee payable to a mutual fund house for exiting a fund (fully or partially) before the completion of a specified period from the date of investment.
+Stamp duty
+A form of tax payable for the purchase or sale of an asset or security.
+17 Aug 2026
+05 Aug 2025
+Exit load, stamp duty and tax
+Nil
+Stamp duty on investment:
+0.005% (from July 1st, 2020)
+from July 1st 2020
+Tax implication
+If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.
+Compare similar funds
+Fund Size(Cr)
+Invesco India Large Cap Fund Direct Growth
++11.71%
++13.79%
+2,355.46
+Bandhan Large Cap Fund Direct Growth
++7.65%
++12.20%
+2,473.86
+Nippon India Large Cap Fund Direct Growth
++3.38%
++10.66%
+59,236.23
+DSP Large Cap Fund Direct Growth
++2.09%
++10.46%
+7,740.28
+HDFC Large Cap Fund Direct Growth
++2.61%
++7.79%
+41,863.23
+Compare
+Fund management
+Education
+Mr. Mehta has done MBA and CFA
+Experience
+Prior to joining Jio BlackRock AMC, he was associated with Bajaj Finserv AMC, Aditya Birla Sun Life AMC Ltd, Baroda BNP Paribas Asset Management India Pvt. Ltd and First Global Stockbroking Pvt. Ltd
+Also manages these schemes
+JioBlackRock Nifty 50 Index Fund Direct Growth
+JioBlackRock Nifty Smallcap 250 Index Fund Direct Growth
+JioBlackRock Nifty Midcap 150 Index Fund Direct Growth
+JioBlackRock Nifty Next 50 Index Fund Direct Growth
+JioBlackRock Arbitrage Fund Direct Growth
+JioBlackRock Income Plus Arbitrage Omni FoF Direct Growth
+PGDBA from K.C. College of Management Studies, Bachelor in Commerce from Mumbai University
+Prior to joining the JioBlackRock AMC, he was associated with Jio Financial Services, Aditya Birla Sun Life Insurance Company, BOI AXA Investment Managers Pvt Ltd, Zyfin Capital Advisors Pvt Ltd, Daiwa Asset Management (India) Pvt Ltd.
+CFA, BA in Biological Sciences.
+Prior to joining the JioBlackRock AMC, she was associated with Jio Financial Services, BlackRock Financial Management Inc. Los Angeles Capital Management
+JioBlackRock Flexi Cap Fund Direct Growth
+JioBlackRock Sector Rotation Fund Direct Growth
+JioBlackRock Large Cap Fund Direct Growth
+JioBlackRock Balanced Advantage Fund Direct Growth
+JioBlackRock Life Cycle Fund 2056 Direct Growth
+Prism Hybrid Long Short Fund Direct Growth
+About
+JioBlackRock Nifty 50 Index Fund Direct Growth is a Equity Mutual Fund Scheme launched by JioBlackRock Mutual Fund. This scheme was made available to investors on 26 May 2025. Haresh Mehta is the Current Fund Manager of JioBlackRock Nifty 50 Index Fund Direct Growth fund. The fund currently has an Asset Under Management(AUM) of ₹18,893 Cr and the Latest NAV as of 18 Dec 2026 is ₹10.45.
+The JioBlackRock Nifty 50 Index Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹500. Minimum Lumpsum Investment is ₹500.
+Investment Objective
+The scheme seeks to passive investment in equity and equity related securities replicating the composition of Nifty 50 Index, subject to tracking errors.
+Fund benchmark
+NIFTY 50 Total Return Index
+Scheme Information Document(SID)
+Fund house
+JioBlackRock Mutual Fund
+Rank (total assets)
+#57 in India
+Total AUM
+₹18,892.55 Cr
+Date of Incorporation
+26 May 2025
+Phone
++91 22-69987700/22-35207700
+E-mail
+Website
+https://www.jioblackrockamc.com
+Launch Date
+Address
+Unit No. 1301, 13th Floor, Altimus Building, Plot No. 130,Worli Estate, Pandurang Budhkar Marg,WorliMumbai, Maharashtra Mumbai 400018
+Custodian
+Hongkong & Shanghai Banking Corporation
+Registrar & Transfer Agent
+Cams
+Email
+[email protected]
+www.camsonline.com
+7th Floor, Tower II, Rayala Towers, 158, Anna Salai,
+Vaishnavi Tech Park, South Tower, 3rd Floor
+Sarjapur Main Road, Bellandur, Bengaluru – 560103
+Karnataka
+Contact Us
+Download the App
+GROWW
+About Us
+Media & Press
+Careers
+Help & Support
+Trust & Safety
+Investor Relations
+PRODUCTS
+MTF
+ETF
+Groww Terminal
+915 Terminal
+Stock Screens
+Algo Trading
+Groww Charts
+Groww Digest
+Groww AMC
+PMS
+Bonds
+© 2016-
+2026
+Groww. All rights reserved.
+Version:
+8.3.2
+Share Market
+Funds By Groww
+Calculators
+Miscellaneous
+Top Gainers Stocks
+52 Weeks High Stocks
+Tata Motors
+NHPC
+ITC
+Wipro
+BSE
+NTPC
+Top Losers Stocks
+52 Weeks Low Stocks
+IREDA
+Adani Power
+CDSL
+Cochin Shipyard
+SJVN
+Most Traded Stocks
+Stocks Market Calender
+Tata Steel
+Tata Power
+Bharat Heavy Electricals
+Indian Oil Corporation
+HUDCO
+SAIL
+Stocks Feed
+Suzlon Energy
+Zomato (Eternal)
+Yes Bank
+Infosys
+NBCC
+IRCTC
+Share Market Live Update
+FII DII Activity
+IRFC
+Bharat Electronics
+HDFC Bank
+Vedanta
+Reliance Power
+Jaiprakash Power Ventures
+Stocks Sectors
+NIFTY 50
+NIFTY Midcap 100
+NIFTY 100
+US Tech 100
+NIFTY Realty
+Nikkei index
+SENSEX
+NIFTY Smallcap 100
+NIFTY Auto
+Dow Jones Futures
+NIFTY PSU Bank
+NIFTY FMCG
+NIFTY BANK
+NIFTY MIDCAP 150
+KOSPI Index
+Dow Jones Index
+Gift Nifty
+BSE BANKEX
+India VIX
+NIFTY Pharma
+HANG SENG Index
+BSE 100
+FTSE 100 Index
+S&P 500
+NIFTY NEXT 50
+NIFTY Metal
+DAX Index
+NIFTY Fin Service
+CAC Index
+Nifty Pvt Bank
+NIFTY Bank Options
+SBI Options
+Bajaj Finance Options
+Axis Bank Options
+Hindustan Unilever Options
+NIFTY Bank Futures
+Finnifty Futures
+ITC Futures
+ICICI Bank Futures
+Biocon Futures
+Indusind Bank Futures
+Crude Oil Mini Future Price
+Gold Petal Future Price
+Silver Micro Future Price
+Nickel Future Price
+Natural Gas Mini MCX Option Chain
+Copper MCX Option Chain
+NIFTY 50 Options
+HDFC Bank Options
+Wipro Options
+DLF Options
+REC Options
+Yes Bank Futures
+Zomato Futures
+Ashok Leyland Futures
+HDFC Bank Futures
+UPL Futures
+Adani Enterprises Futures
+Gold Future Price
+Natural Gas Future Price
+Zinc Future Price
+Gold MCX Option Chain
+Gold Mini MCX Option Chain
+Commodities Expiry Calendar
+Bse Sensex Options
+Tata Steel Options
+NTPC Options
+Bajaj Auto Options
+Indusind Bank Options
+Tata Motors Futures
+Infosys Futures
+Asian Paints Futures
+Lupin Futures
+Cipla Futures
+IDFC First Bank Futures
+Gold Mini Future Price
+Natural Gas Mini Future Price
+Copper Future Price
+Crude Oil MCX Option Chain
+Silver MCX Option Chain
+Finnifty Options
+Infosys Options
+Asian Paints Options
+Coal India Options
+Ashok Leyland Options
+Tata Steel Futures
+BSE Sensex Futures
+Wipro Futures
+DLF Futures
+Bajaj Finance Futures
+Piramal Enterprises Futures
+Gold Ten Future Price
+Silver Future Price
+Aluminium Future Price
+Crude Oil Mini MCX Option Chain
+Silver Mini MCX Option Chain
+Tata Motors Options
+ITC Options
+ICICI Bank Options
+Adani Enterprises Options
+NIFTY 50 Futures
+Coal India Futures
+Axis Bank Futures
+Vedanta Futures
+Reliance Industries Futures
+Hindustan Copper Futures
+Crude Oil Future Price
+Gold Guinea Future Price
+Silver Mini Future Price
+Electricity Future Price
+Natural Gas MCX Option Chain
+Zinc MCX Option Chain
+MF Screener
+Debt Mutual Funds
+Best Multicap Mutual funds
+Best Contra Mutual funds
+Best Conservative Hybrid Mutual funds
+SBI Contra Fund
+Nippon India Nifty 500 Momentum 50 Index Fund
+HDFC Balanced Advantage Fund
+Quant Mid Cap Fund
+Bank of India Small Cap Fund
+Quant Multi Asset Fund
+Nippon India
+TATA
+Bandhan
+Edelweiss
+HSBC
+Union
+Quantum
+Shriram
+Compare Mutual Funds
+Best Debt Mutual funds
+Best Large Cap Mutual funds
+Best Value Oriented Mutual funds
+Parag Parikh Flexi Cap Fund
+HDFC Mid Cap Opportunities Fund
+Motilal Oswal Nifty India Defence Index Fund
+ICICI Prudential India Opportunities Fund
+Kotak Small Cap Fund
+Canara Robeco Bluechip Equity Fund
+GrowwMF
+Motilal Oswal
+Aditya Birla
+Axis
+Bank of India
+Bajaj Finserv
+Helios
+ITI
+Trust
+MF Knowledge Centre
+Best Equity Mutual funds
+Best Small Cap Mutual funds
+Best Arbitrage Mutual funds
+Motilal Oswal Midcap Fund
+SBI Small Cap Fund
+HDFC Small Cap Fund
+Kotak Multicap Fund
+ICICI Prudential Infrastructure Fund
+Bandhan Nifty Alpha 50 Index Fund
+SBI
+Quant
+Mirae Asset
+DSP
+Baroda BNP Paribas
+Mahindra Manulife
+Sundaram
+Samco
+Taurus
+Best Hybrid Mutual funds
+Best ELSS Mutual funds
+Best Dividend Yield Mutual funds
+Nippon India Small Cap Fund
+HDFC Flexi Cap Fund
+Tata Small Cap Fund
+Tata Ethical Fund
+Mirae Asset ELSS Tax Saver Fund
+Quant Infrastructure Fund
+HDFC
+PPFAS
+UTI
+Kotak Mahindra
+Zerodha
+Invesco
+Navi
+PGIM
+Mutual Funds Categories
+Best MidCap Mutual funds
+Best Sectoral Mutual funds
+Best Aggressive Hybrid Mutual funds
+Quant Small Cap Fund
+SBI Magnum Children's Benefit Fund
+UTI Nifty 50 Index Fund
+JM Flexicap Fund
+HSBC Small Cap Fund
+Franklin India Multi Cap Fund
+ICICI Prudential
+LIC
+Canara Robeco
+Whiteoak
+Franklin Templeton
+360 One
+International
+Silver
+Midcap
+Liquid
+Debt
+Index
+Bank Nifty
+Nifty IT
+Commodity
+Gold
+Defence
+Groww Arbitrage Fund
+Groww ELSS Tax Saver Fund
+Groww Banking & Financial Services Fund
+Groww Gold ETF FOF
+Groww Gold ETF
+Groww Short Duration Fund
+Groww Aggressive Hybrid Fund
+Groww Nifty Smallcap 250 Index Fund
+Groww Multicap Fund
+Groww Nifty India Defence ETF
+Groww Liquid Fund
+Groww Dynamic Bond Fund
+Groww Nifty Non Cyclical Consumer Index Fund
+Groww Nifty India Railways PSU Index Fund
+Groww Nifty India Railways ETF
+Groww Large Cap Fund
+Groww Overnight Fund
+Groww Nifty EV & New Age Automotive ETF FoF
+Groww Nifty 200 ETF FoF
+Groww Value Fund
+Groww Nifty Total Market Index Fund
+Groww Nifty India Defence ETF FoF
+Groww Silver ETF
+RD Calculator
+HRA Calculator
+Home Loan EMI Calculator
+Lumpsum Calculator
+FD Calculator
+Salary Calculator
+ROI Calculator
+Stock Average Calculator
+EPF Calculator
+TDS Calculator
+MF Calculator
+SSY Calculator
+Income Tax Calculator
+EMI Calculator
+Step-Up SIP Calculator
+PPF Calculator
+GST Calculator
+Car Loan EMI Calculator
+What is IPO?
+How to Apply for an IPO
+Open IPOs
+What is Grey Market Premium?
+Upcoming IPOs
+Mainboard IPOs
+Closed IPOs
+SME IPOs
+IPO Subscription Status
+IPO Allotment Status
+NFO
+Minor Demat Account
+Invest in Gold
+Corporate Bonds
+Gold Rates
+Invest in Silver
+HUF Demat Account
+Silver Rates
+Sitemap
+Glossary
+NRI Demat Account
+Others:
+NSE
+MCX
+Terms and Conditions
+Policies and Procedures
+Regulatory & Other Info
+Privacy Policy
+Disclosure
+SMART ODR
+Download Forms
+Information Security Practices
+Investor Charter and Grievance
+Bug Bounty
+Groww Pay - Terms of use
+Groww Pay - Privacy policy
+Groww IFSC
+Others

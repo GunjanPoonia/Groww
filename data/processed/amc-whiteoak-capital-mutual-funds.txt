@@ -1,0 +1,761 @@
+Invest in Stocks
+Invest in stocks, ETFs, IPOs with fast orders. Track returns on your stock holdings and view real-time P&L on your positions.
+Intraday
+Monitor top intraday performers in real time
+ETF Screener
+Get the best of Mutual Funds and flexibility of Stocks
+Track upcoming and ongoing IPOs
+MTFs
+Buy now, pay later
+Stock Screener
+Filter based on RSI, PE ratio and more
+Stock Events
+Dividends, bonus, buybacks and more
+Demat Account
+Begin your stock market journey
+Share Market Today
+Live news updates from stock market
+Trade in Futures & Options
+Trade in F&O using the terminal. View charts, indicators, track your orders , P&L and watchlists in a single space
+Indices
+Track markets across the globe
+Terminal
+Track charts, orders, positions, watchlists in one place
+Option chain
+Analyse chains, view payoffs, create baskets
+Pledge
+Get extra balance for trading
+Commodities
+Trade in Crude Oil, Gold, Silver and more
+API trading
+Set up and execute trades through our API
+Invest in Mutual Funds
+Invest in direct mutual funds at zero charges via lump sump investments or SIPs
+Mutual Fund Houses
+Know about AMCs, funds, fund managers
+NFO’s
+Track all active NFOs in one place
+Mutual Funds by Groww
+Mutual funds by Groww designed for your investment goals
+Start SIP
+Build long-term wealth through disciplined monthly investing.
+Mutual Funds screener
+Filter funds based on risk, fund size and more
+Track Funds
+Import funds and track all investments in a single place
+Compare Funds
+More
+SIP calculator
+Estimate returns on a SIP
+Brokerage calculator
+Estimate charges for your trade/investment
+Margin calculator
+Estimate balance needed to buy/sell a stock
+SWP calculator
+Returns on your systematic withdrawal plan
+Pricing
+Brokerage and charges on Groww
+Blog
+Credit
+Loan against securities and Personal loan
+SWITCH TO DIRECT
+HELP
+0% COMMISSION ON GROWW
+AMC/Fund Houses
+SBI Mutual Fund
+DSP Mutual Fund
+Franklin Templeton Mutual Fund
+Mirae Asset Mutual Fund
+Tata Mutual Fund
+Edelweiss Mutual Fund
+Invesco Mutual Fund
+Sundaram Mutual Fund
+Canara Robeco Mutual Fund
+Motilal Oswal Mutual Fund
+HDFC Mutual Fund
+LIC Mutual Fund
+HSBC Mutual Fund
+PPFAS Mutual Fund
+Baroda BNP Paribas Mutual Fund
+Union Mutual Fund
+ICICI Prudential Mutual Fund
+JM Financial Mutual Fund
+Quantum Mutual Fund
+Navi Mutual Fund
+Taurus Mutual Fund
+Shriram Mutual Fund
+Groww Mutual Fund
+Kotak Mahindra Mutual Fund
+Zerodha CASE Mutual Fund
+Nippon India Mutual Fund
+Aditya Birla Sun Life Mutual Fund
+Bandhan Mutual Fund
+WhiteOak Capital Mutual Fund
+Bajaj Finserv Mutual Fund
+Mahindra Manulife Mutual Fund
+JioBlackRock Mutual Fund
+Quant Mutual Fund
+PGIM India Mutual Fund
+Helios Mutual Fund
+Abakkus Mutual Fund
+ITI Mutual Fund
+TRUST Mutual Fund
+NJ Mutual Fund
+360 ONE Mutual Fund
+Bank of India Mutual Fund
+Samco Mutual Fund
+The Wealth Company Mutual Fund
+Unifi Mutual Fund
+Axis Mutual Fund
+Capitalmind Mutual Fund
+ASK Mutual Fund
+AlphaGrep Mutual Fund
+Choice Mutual Fund
+Monarch Mutual Fund
+Carnelian Mutual Fund
+Lakshya Mutual Fund
+Nuvama Mutual Fund
+UTI Mutual Fund
+Fund Categories
+Debt
+Banking and PSU
+Floater
+Gilt with 10 year Constant Duration
+Long Duration
+Medium to Long Duration
+Money Market
+Overnight
+Short Duration
+Target Maturity
+Corporate Bond
+Low Duration
+Medium Duration
+Dynamic Bond
+Gilt
+Credit Risk
+Liquid
+Ultra Short Duration
+Gold
+Silver
+Hybrid
+Balanced Hybrid
+Best Dynamic Asset Allocation
+Equity Savings
+Multi Asset Allocation
+Aggressive Hybrid
+Conservative Hybrid
+Arbitrage
+Equity
+Multi Cap
+Flexi Cap
+International
+Large & MidCap
+Thematic
+Large Cap
+Mid Cap
+Small Cap
+ELSS
+Dividend Yield
+Sectoral
+Contra
+Value Oriented
+Others
+Infrastructure
+PSU
+Energy
+Consumption
+Banking
+Technology
+Risk
+High
+Moderate
+Low
+Duration
+Medium
+Long
+WhiteOak Mutual Funds
+AUM
+₹53,629.99Cr
+No of Schemes
+AMC Age
+8 years
+Mr. Prashant Khemka founded White Oak AMC, an investment management and advisory firm, in June 2017 with the goal of creating a performance-driven organization with a strong investment culture. White Oak has received some of the greatest Foreign Portfolio Investment inflows into India over the previous three years, with operations in India, Singapore, Mauritius, the United Kingdom, and Switzerland.
+The company operates on the below-mentioned principles:
+White Oak offers a strong performance-first mentality that is centered on a straightforward stock selection process and sound risk management.
+The team keeps a balanced portfolio to guarantee that alpha production is captured by stock selection abilities while consciously eschewing market timing, sector rotation, and other top-down macro bets, which contribute little or no value.
+White Oak has research teams in India and Singapore, as well as sales and distribution centers in Switzerland and the United Kingdom. Prashant Khemka, the former CIO of Goldman Sachs Asset Management's India Equity and Global Emerging Markets Equity businesses, launched White Oak Capital.
+List of WhiteOak Mutual Funds in India
+Fund Name
+Category
+NAV
+Expense Ratio
+1Y Returns
+3Y Returns
+5Y Returns
+7Y Returns
+10Y Returns
+Rating
+Fund Size (in Cr)
+Exit Load
+WhiteOak Capital Mid Cap Fund
+Very High
+23.83
+0.98
+14.0%
+17.7%
+₹8,759
+WhiteOak Capital Multi Asset Allocation Fund
+16.76
+0.63
+7.0%
+14.9%
+₹9,797
+WhiteOak Capital Pharma and Healthcare Fund
+19.93
+1.03
+40.6%
+₹1,071
+WhiteOak Capital Multi Cap Fund
+17.63
+0.91
+11.0%
+15.8%
+₹4,930
+WhiteOak Capital Flexi Cap Fund
+20.21
+0.85
+9.1%
+13.3%
+₹10,762
+WhiteOak Capital Diversified Equity Small Cap Active FoF Fund
+10.36
+0.25
+₹118
+Exit load of 1%, if redeemed within 1 year.
+WhiteOak Capital Arbitrage Fund
+11.73
+2.19
+7.2%
+₹3,365
+Exit Load for units in excess of 10% of the investment,0.25% will be charged for redemption within 7 days.
+See more
+WhiteOak Capital Large Cap Fund
+17.05
+0.92
+6.2%
+12.8%
+₹1,439
+WhiteOak Capital Special Opportunities Fund
+15.83
+1.45
+17.8%
+₹2,271
+WhiteOak Capital Large & Mid Cap Fund
+15.25
+0.9
+9.9%
+₹2,707
+WhiteOak Capital Dividend Yield Fund
+10.12
+1.29
+₹563
+WhiteOak Capital Aggressive Hybrid Fund
+11.00
+0.99
+₹752
+WhiteOak Capital Balanced Advantage Fund
+16.43
+0.84
+7.6%
+11.6%
+₹2,430
+WhiteOak Capital ELSS Tax Saver Fund
+20.30
+9.2%
+14.3%
+₹532
+WhiteOak Capital Balanced Hybrid Fund
+14.47
+0.71
+6.4%
+10.5%
+₹312
+View All
+Returns calculator
+Select a Fund
+WhiteOak Capital Mid Cap Fund Direct Growth
+WhiteOak Capital Multi Asset Allocation Fund Direct Growth
+WhiteOak Capital Pharma and Healthcare Fund Direct Growth
+WhiteOak Capital Multi Cap Fund Direct Growth
+WhiteOak Capital Flexi Cap Fund Direct Growth
+WhiteOak Capital Diversified Equity Small Cap Active FoF Direct Growth
+WhiteOak Capital Arbitrage Fund Direct Growth
+WhiteOak Capital Large Cap Fund Direct Growth
+WhiteOak Capital Special Opportunities Fund Direct Growth
+WhiteOak Capital Large & Mid Cap Fund Direct Growth
+WhiteOak Capital Dividend Yield Fund Direct Growth
+WhiteOak Capital Aggressive Hybrid Fund Direct Growth
+WhiteOak Capital Balanced Advantage Fund Direct Growth
+WhiteOak Capital ELSS Tax Saver Fund Direct Growth
+WhiteOak Capital Balanced Hybrid Fund Direct Growth
+No Data Available
+Key information
+about WhiteOak Capital Mutual Fund
+Mutual fund name
+Asset management company name
+AMC Setup Date
+03 Jul 2018
+AMC Incorporation Date
+Sponsor name
+GPL Finance and Investments Private Limited
+Trustee organisation
+WhiteOak Capital Trustee Limited
+CIO
+Ramesh Mantri(Chief Investment Officer)
+Mr. Aashish P Somaiyaa
+CEO
+Aashish P Somaiyaa(Chief Executive Officer)
+Compliance Officer
+Mr. Prannav Shah, Mr. Vikas Pandya
+Investor Service Officer
+Ms. Vasudha Shah
+Total AUM (as of end of last quarter)
+Address
+Unit No. B4, 6th Floor,Cnergy, Appasaheb Marathe Marg,Prabhadevi Mumbai 400025
+Why invest with
+Groww
+— Registered with
+SEBI, AMFI
+BSE
+— Paperless sign up on web & app
+— Expert recommendations
+— ZERO fees !
+How to Invest in WhiteOak Mutual Funds
+The basic benefit of investing in mutual funds is the exposure to various shares of fixed income tools. There are several methods of investing in a White Oak Fund, and they are:
+Offline Method -
+It is the traditional method of investing in a mutual fund, and it enlists the help of sub-brokers, agents, and consultants to help the investor choose the right plan. A mutual fund offline application form is available to form a White Oak portfolio.
+The following are the requirements for investing in a mutual fund scheme:
+- Bank Account - it needs to be in your name with MICR and IFSC details.
+- KYC Compliance
+- PAN Card
+Online Method -
+You can invest in mutual funds online with most mutual fund companies. You could either have the chance to invest through Whiteoak Capital Mutual Funds' official portal and application. All you need to accomplish now is to follow the instructions below:
+- To complete the procedure, KYC documents might be used.
+- The provided information will be checked and verified.
+- You can place orders and buy funds after this.
+However, you could also invest in White Oak Mutual Funds through Groww.
+Let's have a closer look
+Now let us jump and check about these top
+mutual fund schemes.
+Fund Performance:
+The WhiteOak Capital Mid Cap Fund comes under the Equity category of WhiteOak Capital Mutual Funds.
+Minimum Investment Amount:
+Lump sum minimum amount for WhiteOak Capital Mid Cap Fund is ₹500 and for SIP, it is ₹100.
+Min Investment Amt
+₹500
+₹8,759Cr
+The WhiteOak Capital Multi Asset Allocation Fund comes under the Hybrid category of WhiteOak Capital Mutual Funds.
+Lump sum minimum amount for WhiteOak Capital Multi Asset Allocation Fund is ₹500 and for SIP, it is ₹100.
+₹9,797Cr
+The WhiteOak Capital Pharma and Healthcare Fund comes under the Equity category of WhiteOak Capital Mutual Funds.
+Lump sum minimum amount for WhiteOak Capital Pharma and Healthcare Fund is ₹500 and for SIP, it is ₹100.
+₹1,071Cr
+The WhiteOak Capital Multi Cap Fund comes under the Equity category of WhiteOak Capital Mutual Funds.
+Lump sum minimum amount for WhiteOak Capital Multi Cap Fund is ₹500 and for SIP, it is ₹100.
+₹4,930Cr
+The WhiteOak Capital Flexi Cap Fund comes under the Equity category of WhiteOak Capital Mutual Funds.
+Lump sum minimum amount for WhiteOak Capital Flexi Cap Fund is ₹500 and for SIP, it is ₹100.
+₹10,762Cr
+The WhiteOak Capital Diversified Equity Small Cap Active FoF Fund comes under the Equity category of WhiteOak Capital Mutual Funds.
+Lump sum minimum amount for WhiteOak Capital Diversified Equity Small Cap Active FoF Fund is ₹100 and for SIP, it is ₹100.
+₹100
+₹118Cr
+The WhiteOak Capital Arbitrage Fund comes under the Hybrid category of WhiteOak Capital Mutual Funds.
+Lump sum minimum amount for WhiteOak Capital Arbitrage Fund is ₹500 and for SIP, it is ₹100.
+₹3,365Cr
+The WhiteOak Capital Large Cap Fund comes under the Equity category of WhiteOak Capital Mutual Funds.
+Lump sum minimum amount for WhiteOak Capital Large Cap Fund is ₹500 and for SIP, it is ₹100.
+₹1,439Cr
+The WhiteOak Capital Special Opportunities Fund comes under the Equity category of WhiteOak Capital Mutual Funds.
+Lump sum minimum amount for WhiteOak Capital Special Opportunities Fund is ₹500 and for SIP, it is ₹100.
+₹2,271Cr
+The WhiteOak Capital Large & Mid Cap Fund comes under the Equity category of WhiteOak Capital Mutual Funds.
+Lump sum minimum amount for WhiteOak Capital Large & Mid Cap Fund is ₹500 and for SIP, it is ₹100.
+₹2,707Cr
+The WhiteOak Capital Dividend Yield Fund comes under the Equity category of WhiteOak Capital Mutual Funds.
+Lump sum minimum amount for WhiteOak Capital Dividend Yield Fund is ₹100 and for SIP, it is ₹100.
+₹563Cr
+The WhiteOak Capital Aggressive Hybrid Fund comes under the Hybrid category of WhiteOak Capital Mutual Funds.
+Lump sum minimum amount for WhiteOak Capital Aggressive Hybrid Fund is ₹100 and for SIP, it is ₹100.
+₹752Cr
+The WhiteOak Capital Balanced Advantage Fund comes under the Hybrid category of WhiteOak Capital Mutual Funds.
+Lump sum minimum amount for WhiteOak Capital Balanced Advantage Fund is ₹500 and for SIP, it is ₹100.
+₹2,430Cr
+The WhiteOak Capital ELSS Tax Saver Fund comes under the Equity category of WhiteOak Capital Mutual Funds.
+Lump sum minimum amount for WhiteOak Capital ELSS Tax Saver Fund is ₹500 and for SIP, it is ₹500.
+₹532Cr
+The WhiteOak Capital Balanced Hybrid Fund comes under the Hybrid category of WhiteOak Capital Mutual Funds.
+Lump sum minimum amount for WhiteOak Capital Balanced Hybrid Fund is ₹500 and for SIP, it is ₹100.
+₹312Cr
+View Mutual Funds from Other AMCs
+SEE ALL
+Explore all Mutual Funds on Groww
+AMC
+Vaishnavi Tech Park, South Tower, 3rd Floor
+Sarjapur Main Road, Bellandur, Bengaluru – 560103
+Karnataka
+Contact Us
+Download the App
+About Us
+Media & Press
+Careers
+Help & Support
+Trust & Safety
+Investor Relations
+PRODUCTS
+MTF
+ETF
+Groww Terminal
+915 Terminal
+Stock Screens
+Algo Trading
+Groww Charts
+Groww Digest
+Groww AMC
+PMS
+Bonds
+© 2016-
+2026
+Groww. All rights reserved.
+Version:
+8.3.2
+Share Market
+Funds By Groww
+Calculators
+Miscellaneous
+Top Gainers Stocks
+52 Weeks High Stocks
+Tata Motors
+NHPC
+ITC
+Wipro
+NTPC
+Top Losers Stocks
+52 Weeks Low Stocks
+IREDA
+State Bank of India
+Adani Power
+CDSL
+Cochin Shipyard
+SJVN
+Most Traded Stocks
+Stocks Market Calender
+Tata Steel
+Tata Power
+Bharat Heavy Electricals
+Indian Oil Corporation
+HUDCO
+SAIL
+Stocks Feed
+Suzlon Energy
+Zomato (Eternal)
+Yes Bank
+Infosys
+NBCC
+IRCTC
+Share Market Live Update
+FII DII Activity
+IRFC
+Bharat Electronics
+HDFC Bank
+Vedanta
+Reliance Power
+Jaiprakash Power Ventures
+Stocks Sectors
+NIFTY 50
+NIFTY Midcap 100
+NIFTY 100
+US Tech 100
+NIFTY Realty
+Nikkei index
+SENSEX
+NIFTY Smallcap 100
+NIFTY Auto
+Dow Jones Futures
+NIFTY PSU Bank
+NIFTY FMCG
+NIFTY BANK
+NIFTY MIDCAP 150
+KOSPI Index
+Dow Jones Index
+Gift Nifty
+BSE BANKEX
+India VIX
+NIFTY Pharma
+HANG SENG Index
+BSE 100
+FTSE 100 Index
+S&P 500
+NIFTY NEXT 50
+NIFTY Metal
+DAX Index
+NIFTY Fin Service
+CAC Index
+Nifty Pvt Bank
+NIFTY Bank Options
+SBI Options
+Bajaj Finance Options
+Axis Bank Options
+Hindustan Unilever Options
+NIFTY Bank Futures
+Finnifty Futures
+ITC Futures
+ICICI Bank Futures
+Biocon Futures
+Indusind Bank Futures
+Crude Oil Mini Future Price
+Gold Petal Future Price
+Silver Micro Future Price
+Nickel Future Price
+Natural Gas Mini MCX Option Chain
+Copper MCX Option Chain
+NIFTY 50 Options
+HDFC Bank Options
+Wipro Options
+DLF Options
+REC Options
+Yes Bank Futures
+Zomato Futures
+Ashok Leyland Futures
+HDFC Bank Futures
+UPL Futures
+Adani Enterprises Futures
+Gold Future Price
+Natural Gas Future Price
+Zinc Future Price
+Gold MCX Option Chain
+Gold Mini MCX Option Chain
+Commodities Expiry Calendar
+Bse Sensex Options
+Tata Steel Options
+NTPC Options
+Bajaj Auto Options
+Indusind Bank Options
+Tata Motors Futures
+Infosys Futures
+Asian Paints Futures
+Lupin Futures
+Cipla Futures
+IDFC First Bank Futures
+Gold Mini Future Price
+Natural Gas Mini Future Price
+Copper Future Price
+Crude Oil MCX Option Chain
+Silver MCX Option Chain
+Finnifty Options
+Infosys Options
+Asian Paints Options
+Coal India Options
+Ashok Leyland Options
+Tata Steel Futures
+BSE Sensex Futures
+Wipro Futures
+DLF Futures
+Bajaj Finance Futures
+Piramal Enterprises Futures
+Gold Ten Future Price
+Silver Future Price
+Aluminium Future Price
+Crude Oil Mini MCX Option Chain
+Silver Mini MCX Option Chain
+Tata Motors Options
+ITC Options
+ICICI Bank Options
+Adani Enterprises Options
+NIFTY 50 Futures
+Coal India Futures
+Axis Bank Futures
+Vedanta Futures
+Reliance Industries Futures
+Hindustan Copper Futures
+Crude Oil Future Price
+Gold Guinea Future Price
+Silver Mini Future Price
+Electricity Future Price
+Natural Gas MCX Option Chain
+Zinc MCX Option Chain
+MF Screener
+Debt Mutual Funds
+Best Multicap Mutual funds
+Best Contra Mutual funds
+Best Conservative Hybrid Mutual funds
+SBI Contra Fund
+Nippon India Nifty 500 Momentum 50 Index Fund
+HDFC Balanced Advantage Fund
+Quant Mid Cap Fund
+Bank of India Small Cap Fund
+Quant Multi Asset Fund
+Nippon India
+TATA
+Bandhan
+Edelweiss
+HSBC
+Union
+Quantum
+Shriram
+Compare Mutual Funds
+Best Debt Mutual funds
+Best Large Cap Mutual funds
+Best Value Oriented Mutual funds
+Parag Parikh Flexi Cap Fund
+HDFC Mid Cap Opportunities Fund
+Motilal Oswal Nifty India Defence Index Fund
+ICICI Prudential India Opportunities Fund
+Kotak Small Cap Fund
+Canara Robeco Bluechip Equity Fund
+GrowwMF
+Motilal Oswal
+Aditya Birla
+Axis
+Bank of India
+Bajaj Finserv
+Helios
+ITI
+Trust
+MF Knowledge Centre
+Best Equity Mutual funds
+Best Small Cap Mutual funds
+Best Arbitrage Mutual funds
+Motilal Oswal Midcap Fund
+SBI Small Cap Fund
+HDFC Small Cap Fund
+Kotak Multicap Fund
+ICICI Prudential Infrastructure Fund
+Bandhan Nifty Alpha 50 Index Fund
+SBI
+Quant
+Mirae Asset
+DSP
+Baroda BNP Paribas
+Mahindra Manulife
+Sundaram
+Samco
+Taurus
+Best Hybrid Mutual funds
+Best ELSS Mutual funds
+Best Dividend Yield Mutual funds
+Nippon India Small Cap Fund
+HDFC Flexi Cap Fund
+Tata Small Cap Fund
+Tata Ethical Fund
+Mirae Asset ELSS Tax Saver Fund
+Quant Infrastructure Fund
+HDFC
+PPFAS
+UTI
+Kotak Mahindra
+Zerodha
+Invesco
+Navi
+PGIM
+Mutual Funds Categories
+Best MidCap Mutual funds
+Best Sectoral Mutual funds
+Best Aggressive Hybrid Mutual funds
+Quant Small Cap Fund
+SBI Magnum Children's Benefit Fund
+UTI Nifty 50 Index Fund
+JM Flexicap Fund
+HSBC Small Cap Fund
+Franklin India Multi Cap Fund
+ICICI Prudential
+LIC
+Canara Robeco
+Whiteoak
+Franklin Templeton
+360 One
+Midcap
+Index
+Bank Nifty
+Nifty IT
+Commodity
+Healthcare
+Defence
+Groww Arbitrage Fund
+Groww ELSS Tax Saver Fund
+Groww Banking & Financial Services Fund
+Groww Gold ETF FOF
+Groww Gold ETF
+Groww Short Duration Fund
+Groww Aggressive Hybrid Fund
+Groww Nifty Smallcap 250 Index Fund
+Groww Multicap Fund
+Groww Nifty India Defence ETF
+Groww Liquid Fund
+Groww Dynamic Bond Fund
+Groww Nifty Non Cyclical Consumer Index Fund
+Groww Nifty India Railways PSU Index Fund
+Groww Nifty India Railways ETF
+Groww Large Cap Fund
+Groww Overnight Fund
+Groww Nifty EV & New Age Automotive ETF FoF
+Groww Nifty 200 ETF FoF
+Groww Value Fund
+Groww Nifty Total Market Index Fund
+Groww Nifty India Defence ETF FoF
+Groww Silver ETF
+RD Calculator
+HRA Calculator
+Home Loan EMI Calculator
+Lumpsum Calculator
+FD Calculator
+Salary Calculator
+ROI Calculator
+Stock Average Calculator
+EPF Calculator
+TDS Calculator
+MF Calculator
+SSY Calculator
+Income Tax Calculator
+EMI Calculator
+Step-Up SIP Calculator
+PPF Calculator
+GST Calculator
+Car Loan EMI Calculator
+What is IPO?
+How to Apply for an IPO
+Open IPOs
+What is Grey Market Premium?
+Upcoming IPOs
+Mainboard IPOs
+Closed IPOs
+SME IPOs
+IPO Subscription Status
+IPO Allotment Status
+NFO
+Minor Demat Account
+Invest in Gold
+Corporate Bonds
+Gold Rates
+Invest in Silver
+HUF Demat Account
+Silver Rates
+Sitemap
+Glossary
+NRI Demat Account
+Others:
+NSE
+MCX
+Terms and Conditions
+Policies and Procedures
+Regulatory & Other Info
+Privacy Policy
+Disclosure
+SMART ODR
+Download Forms
+Information Security Practices
+Investor Charter and Grievance
+Bug Bounty
+Groww Pay - Terms of use
+Groww Pay - Privacy policy
+Groww IFSC
