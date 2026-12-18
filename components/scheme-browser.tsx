@@ -12,14 +12,26 @@ const CATEGORY_LABELS: Record<string, string> = {
   elss: "ELSS",
 };
 
+type FactKey = "exit-load" | "expense-ratio" | "min-sip" | "lock-in" | "riskometer" | "benchmark";
+
+const FACT_TYPES: Array<{ key: FactKey; label: string; question: (title: string) => string }> = [
+  { key: "exit-load", label: "Exit Load", question: (title) => `What is the exit load of ${title}?` },
+  { key: "expense-ratio", label: "Expense Ratio", question: (title) => `What is the expense ratio of ${title}?` },
+  { key: "min-sip", label: "Min SIP", question: (title) => `What is the minimum SIP for ${title}?` },
+  { key: "lock-in", label: "Lock-in", question: (title) => `What is the lock-in period for ${title}?` },
+  { key: "riskometer", label: "Riskometer", question: (title) => `What is the riskometer of ${title}?` },
+  { key: "benchmark", label: "Benchmark", question: (title) => `What is the benchmark of ${title}?` },
+];
+
 type SchemeBrowserProps = {
   schemes: SourceConfig[];
-  onSelect: (title: string) => void;
+  onSelect: (question: string) => void;
 };
 
 export function SchemeBrowser({ schemes, onSelect }: SchemeBrowserProps) {
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("all");
+  const [factKey, setFactKey] = useState<FactKey>("exit-load");
 
   const categories = useMemo(() => {
     const counts = new Map<string, number>();
@@ -56,9 +68,24 @@ export function SchemeBrowser({ schemes, onSelect }: SchemeBrowserProps) {
       </summary>
 
       <div className="scheme-browser-body">
+        <div className="scheme-fact-row">
+          <span className="scheme-fact-label">Ask about</span>
+          <div className="scheme-fact-chips" role="group" aria-label="Choose which fact to ask about">
+            {FACT_TYPES.map((fact) => (
+              <button
+                key={fact.key}
+                type="button"
+                className={`scheme-fact-chip${factKey === fact.key ? " is-active" : ""}`}
+                aria-pressed={factKey === fact.key}
+                onClick={() => setFactKey(fact.key)}
+              >
+                {fact.label}
+              </button>
+            ))}
+          </div>
+        </div>
         <p className="scheme-browser-hint">
-          Click a scheme to draft an exit-load question, then edit it to ask about another fact. The corpus also
-          includes official AMC overview pages.
+          Click a scheme to draft the question. Official AMC overview pages are also covered.
         </p>
 
         <label className="scheme-search">
@@ -89,7 +116,13 @@ export function SchemeBrowser({ schemes, onSelect }: SchemeBrowserProps) {
           <ul className="scheme-list">
             {filtered.map((scheme) => (
               <li key={scheme.id}>
-                <button type="button" className="scheme-item" onClick={() => onSelect(scheme.title)}>
+                <button
+                  type="button"
+                  className="scheme-item"
+                  onClick={() =>
+                    onSelect(FACT_TYPES.find((fact) => fact.key === factKey)!.question(scheme.title))
+                  }
+                >
                   <span className="scheme-title">{scheme.title}</span>
                   <span className="scheme-category">
                     {CATEGORY_LABELS[scheme.subCategory ?? "other"] ?? "Other"}

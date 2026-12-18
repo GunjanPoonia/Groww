@@ -56,8 +56,8 @@ export function AskForm({ schemes }: { schemes: SourceConfig[] }) {
     inputRef.current?.focus();
   }
 
-  function selectScheme(title: string): void {
-    setQuestion(`What is the exit load of ${title}?`);
+  function selectScheme(question: string): void {
+    setQuestion(question);
     setResult(null);
     setError("");
     setView("empty");
