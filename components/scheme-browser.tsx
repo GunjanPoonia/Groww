@@ -32,6 +32,23 @@ export function SchemeBrowser({ schemes, onSelect }: SchemeBrowserProps) {
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("all");
   const [factKey, setFactKey] = useState<FactKey>("exit-load");
+  const [lastSchemeTitle, setLastSchemeTitle] = useState<string | null>(null);
+
+  function draftQuestion(nextFactKey: FactKey, title: string): string {
+    return FACT_TYPES.find((fact) => fact.key === nextFactKey)!.question(title);
+  }
+
+  function handleFactChange(nextFactKey: FactKey): void {
+    setFactKey(nextFactKey);
+    if (lastSchemeTitle) {
+      onSelect(draftQuestion(nextFactKey, lastSchemeTitle));
+    }
+  }
+
+  function handleSchemeSelect(title: string): void {
+    setLastSchemeTitle(title);
+    onSelect(draftQuestion(factKey, title));
+  }
 
   const categories = useMemo(() => {
     const counts = new Map<string, number>();
@@ -77,7 +94,7 @@ export function SchemeBrowser({ schemes, onSelect }: SchemeBrowserProps) {
                 type="button"
                 className={`scheme-fact-chip${factKey === fact.key ? " is-active" : ""}`}
                 aria-pressed={factKey === fact.key}
-                onClick={() => setFactKey(fact.key)}
+                onClick={() => handleFactChange(fact.key)}
               >
                 {fact.label}
               </button>
@@ -119,9 +136,7 @@ export function SchemeBrowser({ schemes, onSelect }: SchemeBrowserProps) {
                 <button
                   type="button"
                   className="scheme-item"
-                  onClick={() =>
-                    onSelect(FACT_TYPES.find((fact) => fact.key === factKey)!.question(scheme.title))
-                  }
+                  onClick={() => handleSchemeSelect(scheme.title)}
                 >
                   <span className="scheme-title">{scheme.title}</span>
                   <span className="scheme-category">

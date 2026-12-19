@@ -33,6 +33,10 @@ function normalizeText(value: string): string {
   return value
     .toLowerCase()
     .replace(/[^a-z0-9\s]/g, " ")
+    .replace(/\bsmallcap\b/g, "small cap")
+    .replace(/\bmidcap\b/g, "mid cap")
+    .replace(/\blargecap\b/g, "large cap")
+    .replace(/\bflexicap\b/g, "flexi cap")
     .replace(/\s+/g, " ")
     .trim();
 }
@@ -78,11 +82,16 @@ const schemeTokens = [
   "hdfc",
   "mid cap",
   "large cap",
+  "small cap",
   "flexi cap",
   "elss",
   "tax saver",
   "amc",
   "mutual fund",
+  "fund",
+  "index",
+  "etf",
+  "fof",
 ];
 
 function hasAny(value: string, patterns: RegExp[]): boolean {
@@ -129,11 +138,23 @@ export function classifyQuestion(input: string): GuardrailResult {
 
   if (amcAlias && !hasConfiguredScheme) {
     const isUnconfigured = unconfiguredAmcAliases.has(amcAlias);
-    const asksAmcOverview = /\bamc\b/.test(lower);
+    const asksAmcOverview = /\bamc\b/.test(lower) && !/\b(fund|scheme|plan|index|etf|fof)\b/.test(lower);
     const asksSchemeDetail =
-      /\b(fund|scheme|plan|nav|expense|exit|sip|lock|benchmark|riskometer|ratio)\b/.test(lower);
+      /\b(fund|scheme|plan|nav|expense|exit|sip|lock|benchmark|riskometer|ratio|index|etf|fof)\b/.test(lower);
 
-    if (isUnconfigured || (asksSchemeDetail && !asksAmcOverview)) {
+    if (isUnconfigured) {
+      return {
+        classification: "OUT_OF_SCOPE",
+        safeQuestion,
+        refused: true,
+        needsClarification: false,
+        reason: "Requested scheme or AMC is not present in the configured official source set.",
+      };
+    }
+
+    // For configured AMCs, only block when the user is clearly asking for a scheme-detail
+    // but no configured scheme title matched (likely a scheme outside the corpus).
+    if (asksSchemeDetail && !asksAmcOverview) {
       return {
         classification: "OUT_OF_SCOPE",
         safeQuestion,
@@ -144,7 +165,7 @@ export function classifyQuestion(input: string): GuardrailResult {
     }
   }
 
-  const mentionsScheme = schemeTokens.some((token) => lower.includes(token));
+  const mentionsScheme = hasConfiguredScheme || schemeTokens.some((token) => lower.includes(token));
   if (!mentionsScheme) {
     return {
       classification: "FACTUAL_NOT_FOUND",

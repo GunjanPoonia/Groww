@@ -48,13 +48,21 @@ const extractors: Record<FactKey, Extractor> = {
   },
 
   exit_load: (text) => {
+    const nil =
+      text.match(/exit\s+load\s*[:=-]?\s*(nil|na|n\.a\.?|not applicable)\b/i) ??
+      text.match(/exit\s+load[,\s]+stamp\s+duty\s+and\s+tax\s+(nil)\b/i);
+    if (nil) return `Exit load: ${normalize(nil[1])}.`;
+
     const match =
       text.match(
-        /exit\s+load\s+of\s+([^.]{1,120}?)(?=\.\s|$|investment\s+objective|exit\s+load[,\s]+stamp|tax\s+implication|fund\s+management)/i,
-      ) ?? text.match(/exit\s+load[,\s]+stamp\s+duty\s+and\s+tax\s+(nil)/i);
+        /exit\s+load\s*(?:of|is|:|-)\s*([0-9][\s\S]{0,160}?)(?=\.(?:\s+[A-Z(]|$)|\s+(?:Investment Objective|Minimum|Lock-?in|Benchmark|Fund Management|Fund manager|Exit load,?\s*stamp|Tax Implication|Stamp Duty|Expense Ratio|Riskometer|NAV)\b|$)/i,
+      ) ??
+      text.match(
+        /exit\s+load[^.\n]{0,40}?(\d+(?:\.\d+)?%[\s\S]{0,160}?)(?=\.(?:\s+[A-Z(]|$)|\s+(?:Investment Objective|Minimum|Lock-?in|Benchmark|Fund Management|Fund manager|Exit load,?\s*stamp|Tax Implication|Stamp Duty|Expense Ratio|Riskometer|NAV)\b|$)/i,
+      );
     if (!match) return null;
-    const detail = normalize(match[1] ?? match[2]).replace(/[.\s]+$/, "");
-    return `Exit load: ${detail}.`;
+    const detail = normalize(match[1]).replace(/[.\s]+$/, "").trim();
+    return detail ? `Exit load: ${detail}.` : null;
   },
 
   lock_in: (text) => {

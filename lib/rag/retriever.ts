@@ -2,6 +2,7 @@ import { embedQuery } from "../embeddings/client";
 import { config } from "../config";
 import { logEvent } from "../logger";
 import { canonicalUrl, sources, type SourceConfig } from "../sources";
+import { detectFactKey } from "./fact-extractor";
 import { keywordScore } from "./scoring";
 import type { RetrievedChunk, RetrievalResult, SourceCitation } from "./types";
 import { queryChunks } from "../vector/chroma";
@@ -14,6 +15,10 @@ function normalizeMatchText(value: string): string {
   return value
     .toLowerCase()
     .replace(/[^a-z0-9\s]/g, " ")
+    .replace(/\bsmallcap\b/g, "small cap")
+    .replace(/\bmidcap\b/g, "mid cap")
+    .replace(/\blargecap\b/g, "large cap")
+    .replace(/\bflexicap\b/g, "flexi cap")
     .replace(/\s+/g, " ")
     .trim();
 }
@@ -64,14 +69,40 @@ function preferNamedScheme(
   return preferred.length > 0 ? preferred : chunks;
 }
 
+const factSignals: Record<NonNullable<ReturnType<typeof detectFactKey>>, RegExp[]> = {
+  expense_ratio: [/expense\s+ratio/i],
+  exit_load: [/exit\s+load/i],
+  lock_in: [/lock[-\s]?in/i],
+  minimum_sip: [/minimum\s+sip|min\.?\s+sip|sip\s+investment/i],
+  minimum_investment: [/minimum\s+(?:lumpsum|investment)|min\.?\s+investment/i],
+  riskometer: [/riskometer|very\s+high\s+risk|high\s+risk|moderate\s+risk|low\s+risk/i],
+  benchmark: [/benchmark|total\s+return\s+index/i],
+  fund_manager: [/fund\s+manager|managed\s+by/i],
+  nav: [/\bnav\b|net\s+asset\s+value/i],
+};
+
 function rerankByQuestion(question: string, chunks: RetrievedChunk[]): RetrievedChunk[] {
-  return [...chunks]
-    .map((chunk) => ({
-      chunk,
-      score: keywordScore(chunk.text, question) + (chunk.similarity ?? 0) * 2,
-    }))
-    .sort((a, b) => b.score - a.score || (b.chunk.similarity ?? 0) - (a.chunk.similarity ?? 0))
-    .map((item) => item.chunk);
+  const factKey = detectFactKey(question);
+  const ranked = [...chunks]
+    .map((chunk) => {
+      const hasFactSignal = Boolean(factKey && factSignals[factKey].some((pattern) => pattern.test(chunk.text)));
+      return {
+        chunk,
+        hasFactSignal,
+        score: keywordScore(chunk.text, question) + (chunk.similarity ?? 0) * 2 + (hasFactSignal ? 4 : 0),
+      };
+    })
+    .sort((a, b) => b.score - a.score || (b.chunk.similarity ?? 0) - (a.chunk.similarity ?? 0));
+
+  if (factKey) {
+    const signalChunks = ranked.filter((item) => item.hasFactSignal).map((item) => item.chunk);
+    if (signalChunks.length > 0) {
+      const rest = ranked.filter((item) => !item.hasFactSignal).map((item) => item.chunk);
+      return [...signalChunks, ...rest];
+    }
+  }
+
+  return ranked.map((item) => item.chunk);
 }
 
 export async function retrieve(question: string): Promise<RetrievalResult> {
